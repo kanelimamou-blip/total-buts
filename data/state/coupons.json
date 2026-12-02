@@ -154472,13 +154472,13 @@
  },
  "2026-12-03": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-04": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -155710,7 +155710,7 @@
  },
  "2026-12-05": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -157822,7 +157822,7 @@
  },
  "2026-12-06": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -160024,7 +160024,7 @@
  },
  "2026-12-07": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -160926,7 +160926,7 @@
  },
  "2026-12-08": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -161120,14 +161120,24 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261208|I2|Ascoli|Juve Stabia",
+      "id": "20261208|UCL|Manchester United|RB Leipzig",
       "market": "dnb1",
       "team": null,
-      "odds": 1.26,
+      "odds": 1.25,
       "odds_source": "estimée",
-      "p_win": 0.529,
-      "p_push": 0.292,
-      "min_odds": 1.38
+      "p_win": 0.617,
+      "p_push": 0.183,
+      "min_odds": 1.37
+     },
+     {
+      "id": "20261208|I2|Sampdoria|Modena",
+      "market": "X2",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.733,
+      "p_push": 0.0,
+      "min_odds": 1.41
      },
      {
       "id": "20261208|UCL|AS Roma|Sporting CP",
@@ -161135,25 +161145,15 @@
       "team": null,
       "odds": 1.3,
       "odds_source": "estimée",
-      "p_win": 0.724,
+      "p_win": 0.725,
       "p_push": 0.0,
       "min_odds": 1.42
-     },
-     {
-      "id": "20261208|UCL|Barcelona|Manchester City",
-      "market": "1X",
-      "team": null,
-      "odds": 1.32,
-      "odds_source": "estimée",
-      "p_win": 0.716,
-      "p_push": 0.0,
-      "min_odds": 1.44
      }
     ],
-    "odds": 2.16,
-    "p_win": 0.274,
-    "p_not_lose": 0.426,
-    "ev": -0.233,
+    "odds": 2.1,
+    "p_win": 0.328,
+    "p_not_lose": 0.425,
+    "ev": -0.235,
     "reliability": 1.06,
     "priority": 6,
     "level": "moyenne"
@@ -161210,24 +161210,24 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261208|I2|Benevento|Padova",
+      "id": "20261208|I2|Ascoli|Juve Stabia",
       "market": "1X",
       "team": null,
-      "odds": 1.15,
+      "odds": 1.14,
       "odds_source": "estimée",
-      "p_win": 0.821,
+      "p_win": 0.826,
       "p_push": 0.0,
-      "min_odds": 1.26
+      "min_odds": 1.25
      },
      {
-      "id": "20261208|I2|Sampdoria|Modena",
-      "market": "X2",
+      "id": "20261208|UCL|Barcelona|Manchester City",
+      "market": "dnb1",
       "team": null,
-      "odds": 1.29,
+      "odds": 1.46,
       "odds_source": "estimée",
-      "p_win": 0.733,
-      "p_push": 0.0,
-      "min_odds": 1.41
+      "p_win": 0.522,
+      "p_push": 0.193,
+      "min_odds": 1.59
      },
      {
       "id": "20261208|UCL|Viking FK|Feyenoord Rotterdam",
@@ -161240,11 +161240,11 @@
       "min_odds": 1.47
      }
     ],
-    "odds": 2.0,
-    "p_win": 0.421,
-    "p_not_lose": 0.421,
-    "ev": -0.242,
-    "reliability": 1.045,
+    "odds": 2.25,
+    "p_win": 0.301,
+    "p_not_lose": 0.413,
+    "ev": -0.238,
+    "reliability": 1.06,
     "priority": 8,
     "level": "moyenne"
    },
@@ -161304,61 +161304,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261208|UCL|Aston Villa|Paris Saint-Germain",
-      "market": "a05",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.841,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20261208|UCL|Villarreal|Sabah FK",
-      "market": "ht05",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.822,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20261208|UCL|Napoli|Club Brugge",
-      "market": "ht05",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.804,
-      "p_push": 0.0,
-      "min_odds": 1.28
-     },
-     {
-      "id": "20261208|UCL|Barcelona|Manchester City",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.46,
-      "odds_source": "estimée",
-      "p_win": 0.523,
-      "p_push": 0.193,
-      "min_odds": 1.59
-     }
-    ],
-    "odds": 2.2,
-    "p_win": 0.291,
-    "p_not_lose": 0.398,
-    "ev": -0.279,
-    "reliability": 1.074,
-    "priority": 10,
-    "level": "basse"
-   },
-   {
     "kind": "mix",
     "label": "Coupon mix",
     "scope": "Toutes ligues",
@@ -161390,8 +161335,63 @@
     "p_not_lose": 0.455,
     "ev": -0.172,
     "reliability": 0.837,
-    "priority": 11,
+    "priority": 10,
     "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261208|UCL|Aston Villa|Paris Saint-Germain",
+      "market": "a05",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.841,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20261208|UCL|Napoli|Club Brugge",
+      "market": "ht05",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.804,
+      "p_push": 0.0,
+      "min_odds": 1.28
+     },
+     {
+      "id": "20261208|UCL|Manchester United|RB Leipzig",
+      "market": "1X",
+      "team": null,
+      "odds": 1.18,
+      "odds_source": "estimée",
+      "p_win": 0.798,
+      "p_push": 0.0,
+      "min_odds": 1.29
+     },
+     {
+      "id": "20261208|UCL|Barcelona|Manchester City",
+      "market": "h15",
+      "team": null,
+      "odds": 1.3,
+      "odds_source": "estimée",
+      "p_win": 0.723,
+      "p_push": 0.0,
+      "min_odds": 1.42
+     }
+    ],
+    "odds": 2.01,
+    "p_win": 0.39,
+    "p_not_lose": 0.39,
+    "ev": -0.295,
+    "reliability": 1.074,
+    "priority": 11,
+    "level": "basse"
    },
    {
     "kind": "dc",
@@ -161400,43 +161400,43 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261208|E1|Wrexham|Charlton",
+      "id": "20261208|I2|Benevento|Padova",
       "market": "1X",
       "team": null,
-      "odds": 1.16,
+      "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.815,
+      "p_win": 0.821,
       "p_push": 0.0,
       "min_odds": 1.26
      },
      {
-      "id": "20261208|UCL|Manchester United|RB Leipzig",
-      "market": "dnb1",
+      "id": "20261208|UCL|AEK Athens|Galatasaray",
+      "market": "X2",
       "team": null,
-      "odds": 1.25,
+      "odds": 1.36,
       "odds_source": "estimée",
-      "p_win": 0.617,
-      "p_push": 0.183,
-      "min_odds": 1.37
+      "p_win": 0.693,
+      "p_push": 0.0,
+      "min_odds": 1.49
      },
      {
-      "id": "20261208|UCL|Napoli|Club Brugge",
-      "market": "1X",
+      "id": "20261208|I2|Carrarese|Pisa",
+      "market": "X2",
       "team": null,
-      "odds": 1.51,
+      "odds": 1.38,
       "odds_source": "estimée",
-      "p_win": 0.625,
+      "p_win": 0.681,
       "p_push": 0.0,
-      "min_odds": 1.65
+      "min_odds": 1.51
      }
     ],
-    "odds": 2.19,
-    "p_win": 0.314,
-    "p_not_lose": 0.407,
-    "ev": -0.237,
-    "reliability": 0.995,
+    "odds": 2.16,
+    "p_win": 0.387,
+    "p_not_lose": 0.387,
+    "ev": -0.254,
+    "reliability": 1.045,
     "priority": 12,
-    "level": "moyenne"
+    "level": "basse"
    },
    {
     "kind": "buts15",
@@ -161535,6 +161535,16 @@
     "stake_pct": 1.5,
     "legs": [
      {
+      "id": "20261208|E1|Wrexham|Charlton",
+      "market": "1X",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.815,
+      "p_push": 0.0,
+      "min_odds": 1.26
+     },
+     {
       "id": "20261208|E1|Swansea|Bolton",
       "market": "1X",
       "team": null,
@@ -161545,33 +161555,23 @@
       "min_odds": 1.27
      },
      {
-      "id": "20261208|UCL|AEK Athens|Galatasaray",
-      "market": "X2",
+      "id": "20261208|UCL|Napoli|Club Brugge",
+      "market": "1X",
       "team": null,
-      "odds": 1.36,
+      "odds": 1.51,
       "odds_source": "estimée",
-      "p_win": 0.693,
+      "p_win": 0.625,
       "p_push": 0.0,
-      "min_odds": 1.49
-     },
-     {
-      "id": "20261208|I2|Carrarese|Pisa",
-      "market": "X2",
-      "team": null,
-      "odds": 1.38,
-      "odds_source": "estimée",
-      "p_win": 0.681,
-      "p_push": 0.0,
-      "min_odds": 1.51
+      "min_odds": 1.65
      }
     ],
-    "odds": 2.2,
-    "p_win": 0.382,
-    "p_not_lose": 0.382,
-    "ev": -0.252,
-    "reliability": 0.981,
+    "odds": 2.05,
+    "p_win": 0.413,
+    "p_not_lose": 0.413,
+    "ev": -0.241,
+    "reliability": 0.916,
     "priority": 15,
-    "level": "basse"
+    "level": "moyenne"
    },
    {
     "kind": "autres",
@@ -161590,14 +161590,14 @@
       "min_odds": 1.36
      },
      {
-      "id": "20261208|UCL|Manchester United|RB Leipzig",
-      "market": "1X",
+      "id": "20261208|UCL|Villarreal|Sabah FK",
+      "market": "ht05",
       "team": null,
-      "odds": 1.18,
+      "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.798,
+      "p_win": 0.822,
       "p_push": 0.0,
-      "min_odds": 1.29
+      "min_odds": 1.25
      },
      {
       "id": "20261208|I2|Vicenza|Mantova",
@@ -161610,23 +161610,23 @@
       "min_odds": 1.3
      },
      {
-      "id": "20261208|E1|Blackburn|Norwich",
-      "market": "sh05",
+      "id": "20261208|E1|QPR|Wolves",
+      "market": "u35",
       "team": null,
-      "odds": 1.22,
+      "odds": 1.24,
       "odds_source": "estimée",
-      "p_win": 0.77,
+      "p_win": 0.762,
       "p_push": 0.0,
-      "min_odds": 1.34
+      "min_odds": 1.35
      }
     ],
-    "odds": 2.14,
-    "p_win": 0.291,
-    "p_not_lose": 0.395,
-    "ev": -0.28,
+    "odds": 2.12,
+    "p_win": 0.296,
+    "p_not_lose": 0.403,
+    "ev": -0.272,
     "reliability": 0.945,
     "priority": 16,
-    "level": "basse"
+    "level": "moyenne"
    },
    {
     "kind": "buts15",
@@ -161815,12 +161815,12 @@
       "min_odds": 1.25
      },
      {
-      "id": "20261208|E1|Millwall|Sheffield United",
-      "market": "h05",
+      "id": "20261208|E1|Blackburn|Norwich",
+      "market": "sh05",
       "team": null,
-      "odds": 1.23,
+      "odds": 1.22,
       "odds_source": "estimée",
-      "p_win": 0.766,
+      "p_win": 0.77,
       "p_push": 0.0,
       "min_odds": 1.34
      },
@@ -161835,10 +161835,10 @@
       "min_odds": 4.55
      }
     ],
-    "odds": 5.85,
-    "p_win": 0.143,
-    "p_not_lose": 0.143,
-    "ev": -0.303,
+    "odds": 5.8,
+    "p_win": 0.144,
+    "p_not_lose": 0.144,
+    "ev": -0.305,
     "reliability": 0.916,
     "priority": 21,
     "level": "basse"
@@ -162253,7 +162253,7 @@
  },
  "2026-12-09": {
   "frozen": false,
-  "created": "2026-12-02T11:21+00:00",
+  "created": "2026-12-02T12:18+00:00",
   "coupons": [
    {
     "kind": "buts20",
