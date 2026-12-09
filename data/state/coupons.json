@@ -193302,8 +193302,53 @@
  },
  "2026-12-10": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261210|UEL|AZ Alkmaar|SK Sturm Graz",
+      "market": "h15",
+      "team": null,
+      "odds": 1.52,
+      "odds_source": "estimée",
+      "p_win": 0.623,
+      "p_push": 0.0,
+      "min_odds": 1.65
+     },
+     {
+      "id": "20261210|UEL|Levski Sofia|Lillestrom",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.494,
+      "p_push": 0.327,
+      "min_odds": 1.4
+     },
+     {
+      "id": "20261210|UEL|NK Celje|Olympiacos",
+      "market": "X2",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.817,
+      "p_push": 0.0,
+      "min_odds": 1.26
+     }
+    ],
+    "odds": 2.24,
+    "p_win": 0.251,
+    "p_not_lose": 0.418,
+    "ev": -0.234,
+    "reliability": 1.065,
+    "priority": 1,
+    "level": "moyenne"
+   },
    {
     "kind": "buts15",
     "label": "Coupon +1,5",
@@ -193366,7 +193411,7 @@
     "p_not_lose": 0.416,
     "ev": -0.219,
     "reliability": 1.065,
-    "priority": 1,
+    "priority": 2,
     "level": "moyenne"
    },
    {
@@ -193383,7 +193428,7 @@
       "odds_source": "estimée",
       "p_win": 0.814,
       "p_push": 0.0,
-      "min_odds": 1.27
+      "min_odds": 1.26
      },
      {
       "id": "20261210|UEL|Marseille|Celta Vigo",
@@ -193411,41 +193456,6 @@
     "p_not_lose": 0.447,
     "ev": -0.194,
     "reliability": 0.993,
-    "priority": 2,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.41,
-      "odds_source": "estimée",
-      "p_win": 0.503,
-      "p_push": 0.249,
-      "min_odds": 1.54
-     },
-     {
-      "id": "20261210|UEL|AFC Bournemouth|Viktoria Plzen",
-      "market": "h15",
-      "team": null,
-      "odds": 1.58,
-      "odds_source": "estimée",
-      "p_win": 0.597,
-      "p_push": 0.0,
-      "min_odds": 1.73
-     }
-    ],
-    "odds": 2.23,
-    "p_win": 0.3,
-    "p_not_lose": 0.449,
-    "ev": -0.187,
-    "reliability": 0.958,
     "priority": 3,
     "level": "moyenne"
    },
@@ -193555,51 +193565,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261210|UEL|Ararat-Armenia|NEC Nijmegen",
-      "market": "a15",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.844,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.33,
-      "odds_source": "estimée",
-      "p_win": 0.524,
-      "p_push": 0.259,
-      "min_odds": 1.46
-     },
-     {
-      "id": "20261210|UEL|AZ Alkmaar|SK Sturm Graz",
-      "market": "h15",
-      "team": null,
-      "odds": 1.51,
-      "odds_source": "estimée",
-      "p_win": 0.623,
-      "p_push": 0.0,
-      "min_odds": 1.65
-     }
-    ],
-    "odds": 2.25,
-    "p_win": 0.276,
-    "p_not_lose": 0.412,
-    "ev": -0.238,
-    "reliability": 0.993,
-    "priority": 7,
-    "level": "moyenne"
-   },
-   {
     "kind": "favoris",
     "label": "Ticket favoris",
     "scope": "Toutes ligues",
@@ -193641,7 +193606,7 @@
     "p_not_lose": 0.409,
     "ev": -0.248,
     "reliability": 1.065,
-    "priority": 8,
+    "priority": 7,
     "level": "moyenne"
    },
    {
@@ -193696,7 +193661,7 @@
     "p_not_lose": 0.446,
     "ev": -0.195,
     "reliability": 1.011,
-    "priority": 9,
+    "priority": 8,
     "level": "moyenne"
    },
    {
@@ -193741,7 +193706,7 @@
     "p_not_lose": 0.457,
     "ev": -0.171,
     "reliability": 0.993,
-    "priority": 10,
+    "priority": 9,
     "level": "moyenne"
    },
    {
@@ -193776,6 +193741,51 @@
     "p_not_lose": 0.435,
     "ev": -0.202,
     "reliability": 1.065,
+    "priority": 10,
+    "level": "moyenne"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|SK Brann|Braga",
+      "market": "dnb2",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.582,
+      "p_push": 0.236,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20261210|UEL|Marseille|Celta Vigo",
+      "market": "1X",
+      "team": null,
+      "odds": 1.3,
+      "odds_source": "estimée",
+      "p_win": 0.728,
+      "p_push": 0.0,
+      "min_odds": 1.42
+     },
+     {
+      "id": "20261210|UEL|Lech Poznan|Ferencvaros",
+      "market": "X2",
+      "team": null,
+      "odds": 1.32,
+      "odds_source": "estimée",
+      "p_win": 0.717,
+      "p_push": 0.0,
+      "min_odds": 1.44
+     }
+    ],
+    "odds": 2.13,
+    "p_win": 0.304,
+    "p_not_lose": 0.427,
+    "ev": -0.228,
+    "reliability": 0.993,
     "priority": 11,
     "level": "moyenne"
    },
@@ -193815,51 +193825,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261210|UECL|SK Brann|Braga",
-      "market": "dnb2",
-      "team": null,
-      "odds": 1.24,
-      "odds_source": "estimée",
-      "p_win": 0.581,
-      "p_push": 0.236,
-      "min_odds": 1.35
-     },
-     {
-      "id": "20261210|UEL|Marseille|Celta Vigo",
-      "market": "1X",
-      "team": null,
-      "odds": 1.3,
-      "odds_source": "estimée",
-      "p_win": 0.728,
-      "p_push": 0.0,
-      "min_odds": 1.42
-     },
-     {
-      "id": "20261210|UEL|Lech Poznan|Ferencvaros",
-      "market": "X2",
-      "team": null,
-      "odds": 1.32,
-      "odds_source": "estimée",
-      "p_win": 0.717,
-      "p_push": 0.0,
-      "min_odds": 1.44
-     }
-    ],
-    "odds": 2.13,
-    "p_win": 0.303,
-    "p_not_lose": 0.426,
-    "ev": -0.229,
-    "reliability": 0.993,
-    "priority": 13,
-    "level": "moyenne"
-   },
-   {
     "kind": "mix",
     "label": "Coupon mix",
     "scope": "Toutes ligues",
@@ -193891,42 +193856,7 @@
     "p_not_lose": 0.41,
     "ev": -0.192,
     "reliability": 0.99,
-    "priority": 14,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261210|UEL|RB Salzburg|Sparta Prague",
-      "market": "h05",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.844,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20261210|UEL|NK Celje|Olympiacos",
-      "market": "a15",
-      "team": null,
-      "odds": 1.96,
-      "odds_source": "estimée",
-      "p_win": 0.482,
-      "p_push": 0.0,
-      "min_odds": 2.13
-     }
-    ],
-    "odds": 2.2,
-    "p_win": 0.407,
-    "p_not_lose": 0.407,
-    "ev": -0.204,
-    "reliability": 1.065,
-    "priority": 15,
+    "priority": 13,
     "level": "moyenne"
    },
    {
@@ -193976,12 +193906,12 @@
       "min_odds": 1.37
      },
      {
-      "id": "20261210|UECL|SC Freiburg|Panathinaikos",
+      "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
       "market": "1X",
       "team": null,
       "odds": 1.2,
       "odds_source": "estimée",
-      "p_win": 0.787,
+      "p_win": 0.786,
       "p_push": 0.0,
       "min_odds": 1.31
      }
@@ -193989,9 +193919,9 @@
     "odds": 2.22,
     "p_win": 0.19,
     "p_not_lose": 0.384,
-    "ev": -0.307,
+    "ev": -0.308,
     "reliability": 1.022,
-    "priority": 16,
+    "priority": 14,
     "level": "basse"
    },
    {
@@ -194026,7 +193956,7 @@
     "p_not_lose": 0.46,
     "ev": -0.167,
     "reliability": 0.85,
-    "priority": 17,
+    "priority": 15,
     "level": "moyenne"
    },
    {
@@ -194071,7 +194001,7 @@
     "p_not_lose": 0.455,
     "ev": -0.177,
     "reliability": 0.922,
-    "priority": 18,
+    "priority": 16,
     "level": "moyenne"
    },
    {
@@ -194116,7 +194046,7 @@
     "p_not_lose": 0.426,
     "ev": -0.231,
     "reliability": 0.993,
-    "priority": 19,
+    "priority": 17,
     "level": "moyenne"
    },
    {
@@ -194151,7 +194081,7 @@
       "team": null,
       "odds": 1.31,
       "odds_source": "estimée",
-      "p_win": 0.72,
+      "p_win": 0.721,
       "p_push": 0.0,
       "min_odds": 1.43
      }
@@ -194159,9 +194089,44 @@
     "odds": 2.03,
     "p_win": 0.413,
     "p_not_lose": 0.413,
-    "ev": -0.247,
+    "ev": -0.246,
     "reliability": 0.943,
-    "priority": 20,
+    "priority": 18,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261210|UEL|AFC Bournemouth|Viktoria Plzen",
+      "market": "h15",
+      "team": null,
+      "odds": 1.58,
+      "odds_source": "estimée",
+      "p_win": 0.597,
+      "p_push": 0.0,
+      "min_odds": 1.73
+     },
+     {
+      "id": "20261210|UECL|Riga FC|Atalanta",
+      "market": "ht05",
+      "team": null,
+      "odds": 1.35,
+      "odds_source": "estimée",
+      "p_win": 0.698,
+      "p_push": 0.0,
+      "min_odds": 1.48
+     }
+    ],
+    "odds": 2.13,
+    "p_win": 0.417,
+    "p_not_lose": 0.417,
+    "ev": -0.206,
+    "reliability": 0.958,
+    "priority": 19,
     "level": "moyenne"
    },
    {
@@ -194196,7 +194161,7 @@
     "p_not_lose": 0.432,
     "ev": -0.198,
     "reliability": 0.958,
-    "priority": 21,
+    "priority": 20,
     "level": "moyenne"
    },
    {
@@ -194217,13 +194182,13 @@
      },
      {
       "id": "20261210|UECL|F.C. København|FC Lugano",
-      "market": "dnb1",
+      "market": "1X",
       "team": null,
-      "odds": 1.26,
+      "odds": 1.18,
       "odds_source": "estimée",
-      "p_win": 0.604,
-      "p_push": 0.194,
-      "min_odds": 1.38
+      "p_win": 0.797,
+      "p_push": 0.0,
+      "min_odds": 1.29
      },
      {
       "id": "20261210|UEL|AC Milan|Sunderland",
@@ -194246,11 +194211,66 @@
       "min_odds": 1.37
      }
     ],
-    "odds": 2.21,
-    "p_win": 0.231,
-    "p_not_lose": 0.398,
-    "ev": -0.274,
+    "odds": 2.07,
+    "p_win": 0.305,
+    "p_not_lose": 0.397,
+    "ev": -0.284,
     "reliability": 1.011,
+    "priority": 21,
+    "level": "basse"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261210|UECL|Getafe|Inter D'Escaldes",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.576,
+      "p_push": 0.275,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20261210|UEL|Ararat-Armenia|NEC Nijmegen",
+      "market": "a15",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.844,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20261210|UEL|RB Salzburg|Sparta Prague",
+      "market": "h05",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.844,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20261210|UECL|Brighton & Hove Albion|AS Monaco",
+      "market": "u35",
+      "team": null,
+      "odds": 1.43,
+      "odds_source": "estimée",
+      "p_win": 0.659,
+      "p_push": 0.0,
+      "min_odds": 1.56
+     }
+    ],
+    "odds": 2.13,
+    "p_win": 0.27,
+    "p_not_lose": 0.399,
+    "ev": -0.273,
+    "reliability": 0.958,
     "priority": 22,
     "level": "basse"
    },
@@ -194261,98 +194281,53 @@
     "stake_pct": 1.0,
     "legs": [
      {
-      "id": "20261210|UECL|Brighton & Hove Albion|AS Monaco",
+      "id": "20261210|UECL|Iberia 1999|Red Star Belgrade",
       "market": "u35",
       "team": null,
-      "odds": 1.43,
+      "odds": 1.12,
       "odds_source": "estimée",
-      "p_win": 0.658,
+      "p_win": 0.845,
       "p_push": 0.0,
-      "min_odds": 1.56
+      "min_odds": 1.22
      },
      {
-      "id": "20261210|UECL|Lincoln Red Imps|FC Midtjylland",
-      "market": "ht05",
+      "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
+      "market": "dnb1",
       "team": null,
-      "odds": 1.15,
+      "odds": 1.41,
       "odds_source": "estimée",
-      "p_win": 0.821,
-      "p_push": 0.0,
-      "min_odds": 1.25
+      "p_win": 0.503,
+      "p_push": 0.249,
+      "min_odds": 1.54
      },
      {
       "id": "20261210|UECL|KuPS Kuopio|CSKA Sofia",
-      "market": "dnb2",
+      "market": "a05",
       "team": null,
-      "odds": 1.34,
+      "odds": 1.18,
       "odds_source": "estimée",
-      "p_win": 0.512,
-      "p_push": 0.272,
-      "min_odds": 1.46
+      "p_win": 0.801,
+      "p_push": 0.0,
+      "min_odds": 1.29
+     },
+     {
+      "id": "20261210|UECL|AGF|FC Twente",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.792,
+      "p_push": 0.0,
+      "min_odds": 1.3
      }
     ],
-    "odds": 2.2,
-    "p_win": 0.277,
-    "p_not_lose": 0.424,
-    "ev": -0.234,
+    "odds": 2.22,
+    "p_win": 0.27,
+    "p_not_lose": 0.403,
+    "ev": -0.273,
     "reliability": 0.85,
     "priority": 23,
     "level": "moyenne"
-   },
-   {
-    "kind": "large3",
-    "label": "Ticket large · cote 3 à 5",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261210|UECL|Brighton & Hove Albion|AS Monaco",
-      "market": "u45",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.824,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20261210|UECL|Riga FC|Atalanta",
-      "market": "o20",
-      "team": null,
-      "odds": 1.43,
-      "odds_source": "estimée",
-      "p_win": 0.491,
-      "p_push": 0.276,
-      "min_odds": 1.52
-     },
-     {
-      "id": "20261210|UEL|Lyon|Union St.-Gilloise",
-      "market": "o20",
-      "team": null,
-      "odds": 1.63,
-      "odds_source": "estimée",
-      "p_win": 0.435,
-      "p_push": 0.271,
-      "min_odds": 1.73
-     },
-     {
-      "id": "20261210|UEL|AC Milan|Sunderland",
-      "market": "o20",
-      "team": null,
-      "odds": 1.82,
-      "odds_source": "estimée",
-      "p_win": 0.384,
-      "p_push": 0.278,
-      "min_odds": 1.93
-     }
-    ],
-    "odds": 4.88,
-    "p_win": 0.068,
-    "p_not_lose": 0.295,
-    "ev": -0.231,
-    "reliability": 0.957,
-    "priority": 24,
-    "level": "basse"
    },
    {
     "kind": "large3",
@@ -194371,51 +194346,6 @@
       "min_odds": 1.19
      },
      {
-      "id": "20261210|UECL|F.C. København|FC Lugano",
-      "market": "o45",
-      "team": null,
-      "odds": 2.53,
-      "odds_source": "estimée",
-      "p_win": 0.373,
-      "p_push": 0.0,
-      "min_odds": 2.76
-     },
-     {
-      "id": "20261210|UEL|Levski Sofia|Lillestrom",
-      "market": "o05",
-      "team": null,
-      "odds": 1.14,
-      "odds_source": "estimée",
-      "p_win": 0.831,
-      "p_push": 0.0,
-      "min_odds": 1.24
-     }
-    ],
-    "odds": 3.23,
-    "p_win": 0.221,
-    "p_not_lose": 0.276,
-    "ev": -0.246,
-    "reliability": 0.993,
-    "priority": 25,
-    "level": "basse"
-   },
-   {
-    "kind": "large3",
-    "label": "Ticket large · cote 3 à 5",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261210|UEL|NK Celje|Olympiacos",
-      "market": "X2",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.817,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     },
-     {
       "id": "20261210|UECL|Lincoln Red Imps|FC Midtjylland",
       "market": "o45",
       "team": null,
@@ -194426,12 +194356,12 @@
       "min_odds": 3.0
      }
     ],
-    "odds": 3.15,
-    "p_win": 0.281,
-    "p_not_lose": 0.281,
-    "ev": -0.235,
+    "odds": 3.07,
+    "p_win": 0.246,
+    "p_not_lose": 0.307,
+    "ev": -0.202,
     "reliability": 0.958,
-    "priority": 26,
+    "priority": 24,
     "level": "basse"
    },
    {
@@ -194451,6 +194381,71 @@
       "min_odds": 1.75
      },
      {
+      "id": "20261210|UECL|Brighton & Hove Albion|AS Monaco",
+      "market": "o20",
+      "team": null,
+      "odds": 1.3,
+      "odds_source": "estimée",
+      "p_win": 0.553,
+      "p_push": 0.257,
+      "min_odds": 1.38
+     },
+     {
+      "id": "20261210|UEL|Lyon|Union St.-Gilloise",
+      "market": "u35",
+      "team": null,
+      "odds": 1.22,
+      "odds_source": "estimée",
+      "p_win": 0.776,
+      "p_push": 0.0,
+      "min_odds": 1.33
+     },
+     {
+      "id": "20261210|UEL|AC Milan|Sunderland",
+      "market": "o20",
+      "team": null,
+      "odds": 1.83,
+      "odds_source": "estimée",
+      "p_win": 0.384,
+      "p_push": 0.278,
+      "min_odds": 1.93
+     }
+    ],
+    "odds": 4.79,
+    "p_win": 0.069,
+    "p_not_lose": 0.295,
+    "ev": -0.231,
+    "reliability": 0.957,
+    "priority": 25,
+    "level": "basse"
+   },
+   {
+    "kind": "large3",
+    "label": "Ticket large · cote 3 à 5",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
+      "market": "h05",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.84,
+      "p_push": 0.0,
+      "min_odds": 1.23
+     },
+     {
+      "id": "20261210|UEL|Levski Sofia|Lillestrom",
+      "market": "o20",
+      "team": null,
+      "odds": 2.65,
+      "odds_source": "estimée",
+      "p_win": 0.265,
+      "p_push": 0.277,
+      "min_odds": 2.81
+     },
+     {
       "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
       "market": "o20",
       "team": null,
@@ -194461,30 +194456,55 @@
       "min_odds": 1.54
      },
      {
-      "id": "20261210|UECL|Mjällby AIF|Pafos",
-      "market": "o20",
-      "team": null,
-      "odds": 1.77,
-      "odds_source": "estimée",
-      "p_win": 0.385,
-      "p_push": 0.298,
-      "min_odds": 1.88
-     },
-     {
-      "id": "20261210|UECL|KuPS Kuopio|CSKA Sofia",
+      "id": "20261210|UEL|NK Celje|Olympiacos",
       "market": "a05",
       "team": null,
-      "odds": 1.18,
+      "odds": 1.16,
       "odds_source": "estimée",
-      "p_win": 0.801,
+      "p_win": 0.81,
       "p_push": 0.0,
-      "min_odds": 1.29
+      "min_odds": 1.27
      }
     ],
-    "odds": 5.0,
-    "p_win": 0.062,
-    "p_not_lose": 0.296,
-    "ev": -0.231,
+    "odds": 4.99,
+    "p_win": 0.087,
+    "p_not_lose": 0.281,
+    "ev": -0.266,
+    "reliability": 0.958,
+    "priority": 26,
+    "level": "basse"
+   },
+   {
+    "kind": "large3",
+    "label": "Ticket large · cote 3 à 5",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|F.C. København|FC Lugano",
+      "market": "o45",
+      "team": null,
+      "odds": 2.53,
+      "odds_source": "estimée",
+      "p_win": 0.373,
+      "p_push": 0.0,
+      "min_odds": 2.76
+     },
+     {
+      "id": "20261210|UECL|SC Freiburg|Panathinaikos",
+      "market": "o20",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.56,
+      "p_push": 0.256,
+      "min_odds": 1.37
+     }
+    ],
+    "odds": 3.26,
+    "p_win": 0.209,
+    "p_not_lose": 0.304,
+    "ev": -0.2,
     "reliability": 0.85,
     "priority": 27,
     "level": "basse"
@@ -194523,7 +194543,7 @@
       "odds_source": "estimée",
       "p_win": 0.561,
       "p_push": 0.0,
-      "min_odds": 1.84
+      "min_odds": 1.83
      }
     ],
     "odds": 3.01,
@@ -194532,76 +194552,6 @@
     "ev": -0.277,
     "reliability": 0.872,
     "priority": 28,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261210|UECL|Egnatia|Kauno Zalgiris",
-      "market": "1",
-      "team": "Egnatia",
-      "odds": 1.63,
-      "odds_source": "estimée",
-      "p_win": 0.579,
-      "p_push": 0.0,
-      "min_odds": 1.78
-     },
-     {
-      "id": "20261210|UEL|Levski Sofia|Lillestrom",
-      "market": "1",
-      "team": "Levski Sofia",
-      "odds": 2.0,
-      "odds_source": "estimée",
-      "p_win": 0.472,
-      "p_push": 0.0,
-      "min_odds": 2.18
-     }
-    ],
-    "odds": 3.26,
-    "p_win": 0.273,
-    "p_not_lose": 0.273,
-    "ev": -0.233,
-    "reliability": 0.958,
-    "priority": 29,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261210|UECL|Getafe|Inter D'Escaldes",
-      "market": "1",
-      "team": "Getafe",
-      "odds": 1.68,
-      "odds_source": "estimée",
-      "p_win": 0.562,
-      "p_push": 0.0,
-      "min_odds": 1.83
-     },
-     {
-      "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
-      "market": "1",
-      "team": "Kairat Almaty",
-      "odds": 1.83,
-      "odds_source": "estimée",
-      "p_win": 0.517,
-      "p_push": 0.0,
-      "min_odds": 1.99
-     }
-    ],
-    "odds": 3.07,
-    "p_win": 0.291,
-    "p_not_lose": 0.291,
-    "ev": -0.227,
-    "reliability": 0.85,
-    "priority": 30,
     "level": "basse"
    },
    {
@@ -194646,7 +194596,7 @@
     "p_not_lose": 0.246,
     "ev": -0.283,
     "reliability": 0.85,
-    "priority": 31,
+    "priority": 29,
     "level": "basse"
    },
    {
@@ -194656,14 +194606,14 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
+      "id": "20261210|UECL|Egnatia|Kauno Zalgiris",
       "market": "1",
-      "team": "Heart of Midlothian",
-      "odds": 1.89,
+      "team": "Egnatia",
+      "odds": 1.63,
       "odds_source": "estimée",
-      "p_win": 0.5,
+      "p_win": 0.579,
       "p_push": 0.0,
-      "min_odds": 2.06
+      "min_odds": 1.78
      },
      {
       "id": "20261210|UECL|Mjällby AIF|Pafos",
@@ -194676,12 +194626,157 @@
       "min_odds": 2.58
      }
     ],
-    "odds": 4.46,
-    "p_win": 0.2,
-    "p_not_lose": 0.199,
-    "ev": -0.248,
+    "odds": 3.85,
+    "p_win": 0.231,
+    "p_not_lose": 0.231,
+    "ev": -0.243,
     "reliability": 0.85,
+    "priority": 30,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|Sint-Truidense|Ajax Amsterdam",
+      "market": "o20",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.587,
+      "p_push": 0.247,
+      "min_odds": 1.32
+     },
+     {
+      "id": "20261210|UEL|Lyon|Union St.-Gilloise",
+      "market": "o20",
+      "team": null,
+      "odds": 1.63,
+      "odds_source": "estimée",
+      "p_win": 0.435,
+      "p_push": 0.271,
+      "min_odds": 1.73
+     },
+     {
+      "id": "20261210|UEL|Real Sociedad|Torreense",
+      "market": "u35",
+      "team": null,
+      "odds": 3.18,
+      "odds_source": "estimée",
+      "p_win": 0.297,
+      "p_push": 0.0,
+      "min_odds": 3.47
+     }
+    ],
+    "odds": 6.48,
+    "p_win": 0.076,
+    "p_not_lose": 0.175,
+    "ev": -0.239,
+    "reliability": 0.993,
+    "priority": 31,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|Getafe|Inter D'Escaldes",
+      "market": "o20",
+      "team": null,
+      "odds": 1.87,
+      "odds_source": "estimée",
+      "p_win": 0.365,
+      "p_push": 0.299,
+      "min_odds": 1.98
+     },
+     {
+      "id": "20261210|UECL|KuPS Kuopio|CSKA Sofia",
+      "market": "o20",
+      "team": null,
+      "odds": 1.57,
+      "odds_source": "estimée",
+      "p_win": 0.441,
+      "p_push": 0.288,
+      "min_odds": 1.66
+     },
+     {
+      "id": "20261210|UEL|Ararat-Armenia|NEC Nijmegen",
+      "market": "u35",
+      "team": null,
+      "odds": 2.52,
+      "odds_source": "estimée",
+      "p_win": 0.374,
+      "p_push": 0.0,
+      "min_odds": 2.75
+     }
+    ],
+    "odds": 7.4,
+    "p_win": 0.06,
+    "p_not_lose": 0.181,
+    "ev": -0.238,
+    "reliability": 0.922,
     "priority": 32,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
+      "market": "h05",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.824,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     },
+     {
+      "id": "20261210|UECL|Lincoln Red Imps|FC Midtjylland",
+      "market": "u35",
+      "team": null,
+      "odds": 2.04,
+      "odds_source": "estimée",
+      "p_win": 0.461,
+      "p_push": 0.0,
+      "min_odds": 2.23
+     },
+     {
+      "id": "20261210|UECL|FC Thun|KAA Gent",
+      "market": "o20",
+      "team": null,
+      "odds": 1.65,
+      "odds_source": "estimée",
+      "p_win": 0.416,
+      "p_push": 0.293,
+      "min_odds": 1.75
+     },
+     {
+      "id": "20261210|UECL|Iberia 1999|Red Star Belgrade",
+      "market": "o20",
+      "team": null,
+      "odds": 2.06,
+      "odds_source": "estimée",
+      "p_win": 0.33,
+      "p_push": 0.302,
+      "min_odds": 2.18
+     }
+    ],
+    "odds": 7.97,
+    "p_win": 0.052,
+    "p_not_lose": 0.17,
+    "ev": -0.28,
+    "reliability": 0.85,
+    "priority": 33,
     "level": "basse"
    },
    {
@@ -194726,7 +194821,7 @@
       "team": null,
       "odds": 1.47,
       "odds_source": "estimée",
-      "p_win": 0.663,
+      "p_win": 0.662,
       "p_push": 0.0,
       "min_odds": 1.55
      },
@@ -194754,9 +194849,9 @@
     "odds": 12.0,
     "p_win": 0.07,
     "p_not_lose": 0.07,
-    "ev": -0.309,
+    "ev": -0.31,
     "reliability": 0.957,
-    "priority": 33,
+    "priority": 34,
     "level": "basse"
    },
    {
@@ -194801,7 +194896,7 @@
       "team": null,
       "odds": 1.47,
       "odds_source": "estimée",
-      "p_win": 0.663,
+      "p_win": 0.662,
       "p_push": 0.0,
       "min_odds": 1.55
      },
@@ -194837,21 +194932,21 @@
      },
      {
       "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
-      "market": "1",
-      "team": "Heart of Midlothian",
-      "odds": 1.89,
+      "market": "h15",
+      "team": null,
+      "odds": 1.84,
       "odds_source": "estimée",
-      "p_win": 0.5,
+      "p_win": 0.514,
       "p_push": 0.0,
-      "min_odds": 2.06
+      "min_odds": 2.0
      }
     ],
-    "odds": 32.21,
-    "p_win": 0.024,
-    "p_not_lose": 0.024,
+    "odds": 31.36,
+    "p_win": 0.025,
+    "p_not_lose": 0.025,
     "ev": -0.375,
     "reliability": 0.931,
-    "priority": 34,
+    "priority": 35,
     "level": "basse"
    },
    {
@@ -194896,7 +194991,7 @@
       "team": null,
       "odds": 1.47,
       "odds_source": "estimée",
-      "p_win": 0.663,
+      "p_win": 0.662,
       "p_push": 0.0,
       "min_odds": 1.55
      },
@@ -194932,13 +195027,13 @@
      },
      {
       "id": "20261210|UECL|Heart of Midlothian|Borac Banja Luka",
-      "market": "1",
-      "team": "Heart of Midlothian",
-      "odds": 1.89,
+      "market": "h15",
+      "team": null,
+      "odds": 1.84,
       "odds_source": "estimée",
-      "p_win": 0.5,
+      "p_win": 0.514,
       "p_push": 0.0,
-      "min_odds": 2.06
+      "min_odds": 2.0
      },
      {
       "id": "20261210|UECL|Kairat Almaty|Universitatea Craiova",
@@ -194951,12 +195046,12 @@
       "min_odds": 1.99
      }
     ],
-    "odds": 58.94,
-    "p_win": 0.012,
-    "p_not_lose": 0.012,
+    "odds": 57.38,
+    "p_win": 0.013,
+    "p_not_lose": 0.013,
     "ev": -0.411,
     "reliability": 0.922,
-    "priority": 35,
+    "priority": 36,
     "level": "basse"
    },
    {
@@ -194974,6 +195069,16 @@
       "p_win": 0.542,
       "p_push": 0.0,
       "min_odds": 1.9
+     },
+     {
+      "id": "20261210|UEL|Anderlecht|TSG Hoffenheim",
+      "market": "1",
+      "team": "Anderlecht",
+      "odds": 2.38,
+      "odds_source": "estimée",
+      "p_win": 0.397,
+      "p_push": 0.0,
+      "min_odds": 2.6
      },
      {
       "id": "20261210|UECL|Sint-Truidense|Ajax Amsterdam",
@@ -195016,26 +195121,6 @@
       "min_odds": 1.55
      },
      {
-      "id": "20261210|UEL|AC Milan|Sunderland",
-      "market": "o15",
-      "team": null,
-      "odds": 1.47,
-      "odds_source": "estimée",
-      "p_win": 0.663,
-      "p_push": 0.0,
-      "min_odds": 1.55
-     },
-     {
-      "id": "20261210|UEL|Anderlecht|TSG Hoffenheim",
-      "market": "1",
-      "team": "Anderlecht",
-      "odds": 2.38,
-      "odds_source": "estimée",
-      "p_win": 0.396,
-      "p_push": 0.0,
-      "min_odds": 2.6
-     },
-     {
       "id": "20261210|UECL|AGF|FC Twente",
       "market": "2",
       "team": "FC Twente",
@@ -195056,6 +195141,16 @@
       "min_odds": 2.58
      },
      {
+      "id": "20261210|UEL|AC Milan|Sunderland",
+      "market": "o15",
+      "team": null,
+      "odds": 1.47,
+      "odds_source": "estimée",
+      "p_win": 0.662,
+      "p_push": 0.0,
+      "min_odds": 1.55
+     },
+     {
       "id": "20261210|UECL|FC Thun|KAA Gent",
       "market": "2",
       "team": "KAA Gent",
@@ -195071,7 +195166,7 @@
     "p_not_lose": 0.001,
     "ev": -0.496,
     "reliability": 0.936,
-    "priority": 36,
+    "priority": 37,
     "level": "basse"
    }
   ],
@@ -195079,7 +195174,7 @@
  },
  "2026-12-11": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
    {
     "kind": "dc",
@@ -196236,7 +196331,7 @@
  },
  "2026-12-12": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -198493,7 +198588,7 @@
  },
  "2026-12-13": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -200810,7 +200905,7 @@
  },
  "2026-12-14": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -201417,7 +201512,7 @@
  },
  "2026-12-15": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -201574,7 +201669,7 @@
  },
  "2026-12-16": {
   "frozen": false,
-  "created": "2026-12-09T17:02+00:00",
+  "created": "2026-12-09T17:57+00:00",
   "coupons": [],
   "odds_fixed": true
  }
