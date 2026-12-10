@@ -194453,7 +194453,10 @@
       "odds_source": "estimée",
       "p_win": 0.766,
       "p_push": 0.0,
-      "min_odds": 1.34
+      "min_odds": 1.34,
+      "goals": 3,
+      "score": "0-3",
+      "result": "won"
      }
     ],
     "odds": 2.0,
@@ -195234,7 +195237,10 @@
       "odds_source": "estimée",
       "p_win": 0.828,
       "p_push": 0.0,
-      "min_odds": 1.24
+      "min_odds": 1.24,
+      "goals": 3,
+      "score": "0-3",
+      "result": "lost"
      },
      {
       "id": "20261210|UECL|Trabzonspor|Jablonec",
@@ -195378,6 +195384,108 @@
     "level": "basse"
    },
    {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "3 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UECL|KuPS Kuopio|CSKA Sofia",
+      "market": "a05",
+      "team": "CSKA Sofia",
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.732,
+      "p_push": 0.0,
+      "min_odds": 1.41,
+      "live_minute": 12,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|Getafe|Inter D'Escaldes",
+      "market": "h05",
+      "team": "Getafe",
+      "odds": 1.27,
+      "odds_source": "estimée",
+      "p_win": 0.727,
+      "p_push": 0.0,
+      "min_odds": 1.42,
+      "live_minute": 12,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UEL|AZ Alkmaar|SK Sturm Graz",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.723,
+      "p_push": 0.0,
+      "min_odds": 1.42,
+      "live_minute": 13,
+      "live_score": "0-0"
+     }
+    ],
+    "odds": 2.05,
+    "p_win": 0.385,
+    "p_not_lose": 0.385,
+    "ev": -0.293,
+    "reliability": 1.0,
+    "priority": 28,
+    "level": "basse"
+   },
+   {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "3 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UEL|Marseille|Celta Vigo",
+      "market": "1X",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.723,
+      "p_push": 0.0,
+      "min_odds": 1.43,
+      "live_minute": 12,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|SC Freiburg|Panathinaikos",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.721,
+      "p_push": 0.0,
+      "min_odds": 1.43,
+      "live_minute": 13,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|Iberia 1999|Red Star Belgrade",
+      "market": "X2",
+      "team": null,
+      "odds": 1.31,
+      "odds_source": "estimée",
+      "p_win": 0.706,
+      "p_push": 0.0,
+      "min_odds": 1.46,
+      "live_minute": 12,
+      "live_score": "0-0"
+     }
+    ],
+    "odds": 2.15,
+    "p_win": 0.368,
+    "p_not_lose": 0.368,
+    "ev": -0.294,
+    "reliability": 1.0,
+    "priority": 29,
+    "level": "basse"
+   },
+   {
     "kind": "tendance",
     "label": "Coupon tendances",
     "scope": "Équipes qui marquent plus que prévu",
@@ -195419,7 +195527,7 @@
     "p_not_lose": 0.422,
     "ev": -0.232,
     "reliability": 1.0,
-    "priority": 28,
+    "priority": 30,
     "level": "moyenne"
    },
    {
@@ -195454,7 +195562,7 @@
     "p_not_lose": 0.277,
     "ev": -0.208,
     "reliability": 1.065,
-    "priority": 29,
+    "priority": 31,
     "level": "basse"
    },
    {
@@ -195489,7 +195597,7 @@
     "p_not_lose": 0.305,
     "ev": -0.197,
     "reliability": 0.958,
-    "priority": 30,
+    "priority": 32,
     "level": "basse"
    },
    {
@@ -195544,7 +195652,58 @@
     "p_not_lose": 0.35,
     "ev": -0.29,
     "reliability": 1.065,
-    "priority": 31,
+    "priority": 33,
+    "level": "basse"
+   },
+   {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "3 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UEL|Jagiellonia Bialystok|Crystal Palace",
+      "market": "o15",
+      "team": null,
+      "odds": 1.34,
+      "odds_source": "estimée",
+      "p_win": 0.691,
+      "p_push": 0.0,
+      "min_odds": 1.49,
+      "live_minute": 13,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|Riga FC|Atalanta",
+      "market": "o15",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.682,
+      "p_push": 0.0,
+      "min_odds": 1.51,
+      "live_minute": 12,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|Lincoln Red Imps|FC Midtjylland",
+      "market": "a15",
+      "team": "FC Midtjylland",
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.681,
+      "p_push": 0.0,
+      "min_odds": 1.51,
+      "live_minute": 13,
+      "live_score": "0-0"
+     }
+    ],
+    "odds": 2.48,
+    "p_win": 0.321,
+    "p_not_lose": 0.321,
+    "ev": -0.299,
+    "reliability": 1.0,
+    "priority": 34,
     "level": "basse"
    },
    {
@@ -195579,7 +195738,7 @@
     "p_not_lose": 0.287,
     "ev": -0.232,
     "reliability": 0.958,
-    "priority": 32,
+    "priority": 35,
     "level": "basse"
    },
    {
@@ -195624,7 +195783,7 @@
     "p_not_lose": 0.332,
     "ev": -0.259,
     "reliability": 1.0,
-    "priority": 33,
+    "priority": 36,
     "level": "basse"
    },
    {
@@ -195689,7 +195848,7 @@
     "p_not_lose": 0.322,
     "ev": -0.339,
     "reliability": 1.073,
-    "priority": 34,
+    "priority": 37,
     "level": "basse"
    },
    {
@@ -195754,7 +195913,7 @@
     "p_not_lose": 0.33,
     "ev": -0.336,
     "reliability": 1.037,
-    "priority": 35,
+    "priority": 38,
     "level": "basse"
    },
    {
@@ -195809,7 +195968,7 @@
     "p_not_lose": 0.334,
     "ev": -0.301,
     "reliability": 1.014,
-    "priority": 36,
+    "priority": 39,
     "level": "basse"
    },
    {
@@ -195875,7 +196034,70 @@
     "ev": -0.277,
     "reliability": 0.999,
     "target": 5.0,
-    "priority": 37,
+    "priority": 40,
+    "level": "basse"
+   },
+   {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "4 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261210|UEL|Anderlecht|TSG Hoffenheim",
+      "market": "o15",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.74,
+      "p_push": 0.0,
+      "min_odds": 1.39,
+      "live_minute": 13,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UECL|SK Brann|Braga",
+      "market": "u35",
+      "team": null,
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.737,
+      "p_push": 0.0,
+      "min_odds": 1.4,
+      "live_minute": 13,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UEL|NK Celje|Olympiacos",
+      "market": "a05",
+      "team": "Olympiacos",
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.735,
+      "p_push": 0.0,
+      "min_odds": 1.4,
+      "live_minute": 13,
+      "live_score": "0-0"
+     },
+     {
+      "id": "20261210|UEL|Omonia Nicosia|Celtic",
+      "market": "1",
+      "team": "Omonia Nicosia",
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.733,
+      "p_push": 0.0,
+      "min_odds": 1.4,
+      "live_minute": 13,
+      "live_score": "1-0"
+     }
+    ],
+    "odds": 2.5,
+    "p_win": 0.294,
+    "p_not_lose": 0.294,
+    "ev": -0.353,
+    "reliability": 1.0,
+    "priority": 41,
     "level": "basse"
    },
    {
@@ -195930,7 +196152,7 @@
     "p_not_lose": 0.324,
     "ev": -0.299,
     "reliability": 1.02,
-    "priority": 38,
+    "priority": 42,
     "level": "basse"
    },
    {
@@ -195996,7 +196218,7 @@
     "ev": -0.278,
     "reliability": 0.986,
     "target": 5.0,
-    "priority": 39,
+    "priority": 43,
     "level": "basse"
    },
    {
@@ -196062,7 +196284,7 @@
     "ev": -0.278,
     "reliability": 0.986,
     "target": 5.0,
-    "priority": 40,
+    "priority": 44,
     "level": "basse"
    },
    {
@@ -196117,7 +196339,7 @@
     "p_not_lose": 0.294,
     "ev": -0.232,
     "reliability": 0.85,
-    "priority": 41,
+    "priority": 45,
     "level": "basse"
    },
    {
@@ -196152,7 +196374,7 @@
     "p_not_lose": 0.27,
     "ev": -0.232,
     "reliability": 0.958,
-    "priority": 42,
+    "priority": 46,
     "level": "basse"
    },
    {
@@ -196179,7 +196401,10 @@
       "odds_source": "estimée",
       "p_win": 0.522,
       "p_push": 0.0,
-      "min_odds": 1.97
+      "min_odds": 1.97,
+      "goals": 3,
+      "score": "0-3",
+      "result": "lost"
      }
     ],
     "odds": 3.04,
@@ -196187,7 +196412,7 @@
     "p_not_lose": 0.294,
     "ev": -0.226,
     "reliability": 0.85,
-    "priority": 43,
+    "priority": 47,
     "level": "basse"
    },
    {
@@ -196222,7 +196447,7 @@
     "p_not_lose": 0.203,
     "ev": -0.246,
     "reliability": 0.85,
-    "priority": 44,
+    "priority": 48,
     "level": "basse"
    },
    {
@@ -196267,7 +196492,7 @@
     "p_not_lose": 0.166,
     "ev": -0.27,
     "reliability": 0.85,
-    "priority": 45,
+    "priority": 49,
     "level": "basse"
    },
    {
@@ -196363,7 +196588,7 @@
     "ev": -0.357,
     "reliability": 0.999,
     "target": 10.0,
-    "priority": 46,
+    "priority": 50,
     "level": "basse"
    },
    {
@@ -196459,7 +196684,7 @@
     "ev": -0.358,
     "reliability": 0.976,
     "target": 10.0,
-    "priority": 47,
+    "priority": 51,
     "level": "basse"
    },
    {
@@ -196555,7 +196780,7 @@
     "ev": -0.36,
     "reliability": 0.974,
     "target": 10.0,
-    "priority": 48,
+    "priority": 52,
     "level": "basse"
    },
    {
@@ -196671,7 +196896,7 @@
     "ev": -0.423,
     "reliability": 0.964,
     "target": 20.0,
-    "priority": 49,
+    "priority": 53,
     "level": "basse"
    },
    {
@@ -196787,7 +197012,7 @@
     "ev": -0.425,
     "reliability": 0.961,
     "target": 20.0,
-    "priority": 50,
+    "priority": 54,
     "level": "basse"
    },
    {
@@ -196903,7 +197128,7 @@
     "ev": -0.425,
     "reliability": 0.977,
     "target": 20.0,
-    "priority": 51,
+    "priority": 55,
     "level": "basse"
    },
    {
@@ -197039,7 +197264,7 @@
     "ev": -0.455,
     "reliability": 0.97,
     "target": 50.0,
-    "priority": 52,
+    "priority": 56,
     "level": "basse"
    },
    {
@@ -197185,7 +197410,7 @@
     "ev": -0.472,
     "reliability": 0.969,
     "target": 50.0,
-    "priority": 53,
+    "priority": 57,
     "level": "basse"
    },
    {
@@ -197331,7 +197556,7 @@
     "ev": -0.47,
     "reliability": 0.962,
     "target": 50.0,
-    "priority": 54,
+    "priority": 58,
     "level": "basse"
    },
    {
@@ -197497,7 +197722,7 @@
     "ev": -0.502,
     "reliability": 0.974,
     "target": 100.0,
-    "priority": 55,
+    "priority": 59,
     "level": "basse"
    },
    {
@@ -197663,7 +197888,7 @@
     "ev": -0.499,
     "reliability": 0.968,
     "target": 100.0,
-    "priority": 56,
+    "priority": 60,
     "level": "basse"
    },
    {
@@ -197829,7 +198054,7 @@
     "ev": -0.5,
     "reliability": 0.956,
     "target": 100.0,
-    "priority": 57,
+    "priority": 61,
     "level": "basse"
    },
    {
@@ -197904,7 +198129,7 @@
     "p_not_lose": 0.071,
     "ev": -0.31,
     "reliability": 0.957,
-    "priority": 58,
+    "priority": 62,
     "level": "basse"
    },
    {
@@ -197999,7 +198224,7 @@
     "p_not_lose": 0.036,
     "ev": -0.352,
     "reliability": 0.931,
-    "priority": 59,
+    "priority": 63,
     "level": "basse"
    },
    {
@@ -198114,7 +198339,7 @@
     "p_not_lose": 0.013,
     "ev": -0.411,
     "reliability": 0.914,
-    "priority": 60,
+    "priority": 64,
     "level": "basse"
    },
    {
@@ -198219,7 +198444,7 @@
     "p_not_lose": 0.001,
     "ev": -0.495,
     "reliability": 0.946,
-    "priority": 61,
+    "priority": 65,
     "level": "basse"
    }
   ],
@@ -198230,7 +198455,7 @@
  },
  "2026-12-11": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [
    {
     "kind": "dc",
@@ -199397,7 +199622,7 @@
  },
  "2026-12-12": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -201724,7 +201949,7 @@
  },
  "2026-12-13": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -203926,7 +204151,7 @@
  },
  "2026-12-14": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -204448,7 +204673,7 @@
  },
  "2026-12-15": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -204611,7 +204836,7 @@
  },
  "2026-12-17": {
   "frozen": false,
-  "created": "2026-12-10T17:01+00:00",
+  "created": "2026-12-10T17:56+00:00",
   "coupons": [],
   "odds_fixed": true
  }
