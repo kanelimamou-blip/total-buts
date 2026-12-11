@@ -205725,7 +205725,7 @@
  },
  "2026-12-12": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -205968,41 +205968,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261212|N1|Heerenveen|Go Ahead Eagles",
-      "market": "1",
-      "team": "Heerenveen",
-      "odds": 1.67,
-      "odds_source": "marché",
-      "p_win": 0.532,
-      "p_push": 0.0,
-      "min_odds": 1.94
-     },
-     {
-      "id": "20261212|E3|Chesterfield|Grimsby",
-      "market": "o20",
-      "team": null,
-      "odds": 1.28,
-      "odds_source": "estimée",
-      "p_win": 0.58,
-      "p_push": 0.238,
-      "min_odds": 1.35
-     }
-    ],
-    "odds": 2.14,
-    "p_win": 0.309,
-    "p_not_lose": 0.435,
-    "ev": -0.216,
-    "reliability": 0.948,
-    "priority": 7,
-    "level": "moyenne"
-   },
-   {
     "kind": "autres",
     "label": "Autres paris",
     "scope": "Toutes ligues",
@@ -206034,6 +205999,41 @@
     "p_not_lose": 0.445,
     "ev": -0.187,
     "reliability": 0.917,
+    "priority": 7,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261212|N1|Heerenveen|Go Ahead Eagles",
+      "market": "1",
+      "team": "Heerenveen",
+      "odds": 1.67,
+      "odds_source": "marché",
+      "p_win": 0.532,
+      "p_push": 0.0,
+      "min_odds": 1.94
+     },
+     {
+      "id": "20261212|E3|Chesterfield|Grimsby",
+      "market": "o20",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.58,
+      "p_push": 0.238,
+      "min_odds": 1.35
+     }
+    ],
+    "odds": 2.14,
+    "p_win": 0.309,
+    "p_not_lose": 0.435,
+    "ev": -0.216,
+    "reliability": 0.948,
     "priority": 8,
     "level": "moyenne"
    },
@@ -206078,43 +206078,8 @@
     "p_win": 0.234,
     "p_not_lose": 0.431,
     "ev": -0.223,
-    "reliability": 0.902,
+    "reliability": 0.9,
     "priority": 9,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261212|D1|FC Koln|RB Leipzig",
-      "market": "2",
-      "team": "RB Leipzig",
-      "odds": 1.86,
-      "odds_source": "marché",
-      "p_win": 0.508,
-      "p_push": 0.0,
-      "min_odds": 2.03
-     },
-     {
-      "id": "20261212|I2|Cesena|Palermo",
-      "market": "o15",
-      "team": null,
-      "odds": 1.18,
-      "odds_source": "estimée",
-      "p_win": 0.823,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     }
-    ],
-    "odds": 2.19,
-    "p_win": 0.418,
-    "p_not_lose": 0.418,
-    "ev": -0.182,
-    "reliability": 0.972,
-    "priority": 10,
     "level": "moyenne"
    },
    {
@@ -206158,7 +206123,42 @@
     "p_win": 0.343,
     "p_not_lose": 0.423,
     "ev": -0.204,
-    "reliability": 0.932,
+    "reliability": 0.931,
+    "priority": 10,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261212|D1|FC Koln|RB Leipzig",
+      "market": "2",
+      "team": "RB Leipzig",
+      "odds": 1.86,
+      "odds_source": "marché",
+      "p_win": 0.508,
+      "p_push": 0.0,
+      "min_odds": 2.03
+     },
+     {
+      "id": "20261212|I2|Cesena|Palermo",
+      "market": "o15",
+      "team": null,
+      "odds": 1.18,
+      "odds_source": "estimée",
+      "p_win": 0.823,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     }
+    ],
+    "odds": 2.19,
+    "p_win": 0.418,
+    "p_not_lose": 0.418,
+    "ev": -0.182,
+    "reliability": 0.972,
     "priority": 11,
     "level": "moyenne"
    },
@@ -206193,7 +206193,7 @@
     "p_win": 0.326,
     "p_not_lose": 0.419,
     "ev": -0.235,
-    "reliability": 0.957,
+    "reliability": 0.956,
     "priority": 12,
     "level": "moyenne"
    },
@@ -206603,9 +206603,54 @@
     "p_win": 0.16,
     "p_not_lose": 0.368,
     "ev": -0.337,
-    "reliability": 0.959,
+    "reliability": 0.958,
     "priority": 20,
     "level": "basse"
+   },
+   {
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "Serie A",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261212|I1|Como|Bologna",
+      "market": "o15",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.777,
+      "p_push": 0.0,
+      "min_odds": 1.33
+     },
+     {
+      "id": "20261212|I1|Lecce|Sassuolo",
+      "market": "o15",
+      "team": null,
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.754,
+      "p_push": 0.0,
+      "min_odds": 1.37
+     },
+     {
+      "id": "20261212|I1|Cagliari|Venezia",
+      "market": "o15",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.699,
+      "p_push": 0.0,
+      "min_odds": 1.47
+     }
+    ],
+    "odds": 2.14,
+    "p_win": 0.41,
+    "p_not_lose": 0.41,
+    "ev": -0.216,
+    "reliability": 0.973,
+    "priority": 21,
+    "level": "moyenne"
    },
    {
     "kind": "dc",
@@ -206659,51 +206704,6 @@
     "p_not_lose": 0.402,
     "ev": -0.276,
     "reliability": 1.016,
-    "priority": 21,
-    "level": "moyenne"
-   },
-   {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "Serie A",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261212|I1|Como|Bologna",
-      "market": "o15",
-      "team": null,
-      "odds": 1.25,
-      "odds_source": "estimée",
-      "p_win": 0.777,
-      "p_push": 0.0,
-      "min_odds": 1.33
-     },
-     {
-      "id": "20261212|I1|Lecce|Sassuolo",
-      "market": "o15",
-      "team": null,
-      "odds": 1.26,
-      "odds_source": "estimée",
-      "p_win": 0.754,
-      "p_push": 0.0,
-      "min_odds": 1.37
-     },
-     {
-      "id": "20261212|I1|Cagliari|Venezia",
-      "market": "o15",
-      "team": null,
-      "odds": 1.36,
-      "odds_source": "estimée",
-      "p_win": 0.699,
-      "p_push": 0.0,
-      "min_odds": 1.47
-     }
-    ],
-    "odds": 2.14,
-    "p_win": 0.41,
-    "p_not_lose": 0.41,
-    "ev": -0.216,
-    "reliability": 0.973,
     "priority": 22,
     "level": "moyenne"
    },
@@ -206748,7 +206748,7 @@
     "p_win": 0.314,
     "p_not_lose": 0.457,
     "ev": -0.177,
-    "reliability": 0.857,
+    "reliability": 0.856,
     "priority": 23,
     "level": "moyenne"
    },
@@ -206783,7 +206783,7 @@
     "p_win": 0.442,
     "p_not_lose": 0.442,
     "ev": -0.198,
-    "reliability": 0.926,
+    "reliability": 0.925,
     "priority": 24,
     "level": "moyenne"
    },
@@ -206828,7 +206828,7 @@
     "p_win": 0.42,
     "p_not_lose": 0.42,
     "ev": -0.242,
-    "reliability": 0.997,
+    "reliability": 0.996,
     "priority": 25,
     "level": "moyenne"
    },
@@ -206943,7 +206943,7 @@
     "p_win": 0.189,
     "p_not_lose": 0.297,
     "ev": -0.224,
-    "reliability": 1.019,
+    "reliability": 1.018,
     "priority": 28,
     "level": "basse"
    },
@@ -207023,7 +207023,7 @@
     "p_win": 0.285,
     "p_not_lose": 0.285,
     "ev": -0.259,
-    "reliability": 1.023,
+    "reliability": 1.024,
     "priority": 30,
     "level": "basse"
    },
@@ -207328,7 +207328,7 @@
     "p_win": 0.059,
     "p_not_lose": 0.167,
     "ev": -0.288,
-    "reliability": 0.986,
+    "reliability": 0.985,
     "priority": 37,
     "level": "basse"
    },
@@ -207373,7 +207373,7 @@
     "p_win": 0.093,
     "p_not_lose": 0.175,
     "ev": -0.265,
-    "reliability": 0.895,
+    "reliability": 0.894,
     "priority": 38,
     "level": "basse"
    },
@@ -207852,7 +207852,7 @@
  },
  "2026-12-13": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -207955,7 +207955,7 @@
     "p_win": 0.452,
     "p_not_lose": 0.452,
     "ev": -0.175,
-    "reliability": 1.114,
+    "reliability": 1.115,
     "priority": 3,
     "level": "moyenne"
    },
@@ -208000,7 +208000,7 @@
     "p_win": 0.28,
     "p_not_lose": 0.416,
     "ev": -0.232,
-    "reliability": 1.039,
+    "reliability": 1.038,
     "priority": 4,
     "level": "moyenne"
    },
@@ -208040,41 +208040,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261213|D1|Werder Bremen|Leverkusen",
-      "market": "2",
-      "team": "Leverkusen",
-      "odds": 1.82,
-      "odds_source": "marché",
-      "p_win": 0.516,
-      "p_push": 0.0,
-      "min_odds": 2.0
-     },
-     {
-      "id": "20261213|T1|Rizespor|Buyuksehyr",
-      "market": "o15",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.855,
-      "p_push": 0.0,
-      "min_odds": 1.2
-     }
-    ],
-    "odds": 2.06,
-    "p_win": 0.441,
-    "p_not_lose": 0.441,
-    "ev": -0.186,
-    "reliability": 1.009,
-    "priority": 6,
-    "level": "moyenne"
-   },
-   {
     "kind": "autres",
     "label": "Autres paris",
     "scope": "Toutes ligues",
@@ -208106,6 +208071,41 @@
     "p_not_lose": 0.447,
     "ev": -0.192,
     "reliability": 1.034,
+    "priority": 6,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261213|D1|Werder Bremen|Leverkusen",
+      "market": "2",
+      "team": "Leverkusen",
+      "odds": 1.82,
+      "odds_source": "marché",
+      "p_win": 0.516,
+      "p_push": 0.0,
+      "min_odds": 2.0
+     },
+     {
+      "id": "20261213|T1|Rizespor|Buyuksehyr",
+      "market": "o15",
+      "team": null,
+      "odds": 1.13,
+      "odds_source": "estimée",
+      "p_win": 0.855,
+      "p_push": 0.0,
+      "min_odds": 1.2
+     }
+    ],
+    "odds": 2.06,
+    "p_win": 0.441,
+    "p_not_lose": 0.441,
+    "ev": -0.186,
+    "reliability": 1.009,
     "priority": 7,
     "level": "moyenne"
    },
@@ -208340,7 +208340,7 @@
     "p_win": 0.327,
     "p_not_lose": 0.454,
     "ev": -0.18,
-    "reliability": 0.991,
+    "reliability": 0.989,
     "priority": 12,
     "level": "moyenne"
    },
@@ -208700,7 +208700,7 @@
     "p_win": 0.387,
     "p_not_lose": 0.387,
     "ev": -0.302,
-    "reliability": 0.988,
+    "reliability": 0.987,
     "priority": 20,
     "level": "basse"
    },
@@ -209225,7 +209225,7 @@
     "p_win": 0.249,
     "p_not_lose": 0.249,
     "ev": -0.277,
-    "reliability": 0.931,
+    "reliability": 0.93,
     "priority": 31,
     "level": "basse"
    },
@@ -209669,7 +209669,7 @@
  },
  "2026-12-14": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -209747,7 +209747,7 @@
     "p_win": 0.336,
     "p_not_lose": 0.449,
     "ev": -0.189,
-    "reliability": 1.087,
+    "reliability": 1.088,
     "priority": 2,
     "level": "moyenne"
    },
@@ -209792,7 +209792,7 @@
     "p_win": 0.324,
     "p_not_lose": 0.423,
     "ev": -0.238,
-    "reliability": 1.087,
+    "reliability": 1.088,
     "priority": 3,
     "level": "moyenne"
    },
@@ -210212,7 +210212,7 @@
     "p_win": 0.03,
     "p_not_lose": 0.03,
     "ev": -0.386,
-    "reliability": 0.997,
+    "reliability": 0.996,
     "priority": 11,
     "level": "basse"
    }
@@ -210221,7 +210221,7 @@
  },
  "2026-12-15": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -210378,13 +210378,13 @@
  },
  "2026-12-16": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-17": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -211731,7 +211731,7 @@
  },
  "2026-12-18": {
   "frozen": false,
-  "created": "2026-12-11T22:43+00:00",
+  "created": "2026-12-11T23:41+00:00",
   "coupons": [
    {
     "kind": "sur",
