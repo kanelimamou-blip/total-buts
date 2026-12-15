@@ -231138,13 +231138,13 @@
  },
  "2026-12-16": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-17": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "buts15",
@@ -231187,7 +231187,7 @@
     "p_win": 0.458,
     "p_not_lose": 0.458,
     "ev": -0.171,
-    "reliability": 0.898,
+    "reliability": 0.899,
     "priority": 1,
     "level": "moyenne"
    },
@@ -231277,7 +231277,7 @@
     "p_win": 0.124,
     "p_not_lose": 0.455,
     "ev": -0.181,
-    "reliability": 0.886,
+    "reliability": 0.887,
     "priority": 3,
     "level": "moyenne"
    },
@@ -231367,8 +231367,43 @@
     "p_win": 0.259,
     "p_not_lose": 0.428,
     "ev": -0.225,
-    "reliability": 0.898,
+    "reliability": 0.899,
     "priority": 5,
+    "level": "moyenne"
+   },
+   {
+    "kind": "buts20",
+    "label": "Coupon +2 (remboursé à 2 buts)",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261217|UECL|Ajax Amsterdam|Getafe",
+      "market": "o20",
+      "team": null,
+      "odds": 1.72,
+      "odds_source": "estimée",
+      "p_win": 0.402,
+      "p_push": 0.281,
+      "min_odds": 1.84
+     },
+     {
+      "id": "20261217|UECL|Red Star Belgrade|Trabzonspor",
+      "market": "o20",
+      "team": null,
+      "odds": 1.74,
+      "odds_source": "estimée",
+      "p_win": 0.396,
+      "p_push": 0.282,
+      "min_odds": 1.87
+     }
+    ],
+    "odds": 2.99,
+    "p_win": 0.159,
+    "p_not_lose": 0.463,
+    "ev": -0.152,
+    "reliability": 0.85,
+    "priority": 6,
     "level": "moyenne"
    },
    {
@@ -231412,41 +231447,6 @@
     "p_win": 0.46,
     "p_not_lose": 0.46,
     "ev": -0.17,
-    "reliability": 0.85,
-    "priority": 6,
-    "level": "moyenne"
-   },
-   {
-    "kind": "buts20",
-    "label": "Coupon +2 (remboursé à 2 buts)",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261217|UECL|Ajax Amsterdam|Getafe",
-      "market": "o20",
-      "team": null,
-      "odds": 1.72,
-      "odds_source": "estimée",
-      "p_win": 0.402,
-      "p_push": 0.281,
-      "min_odds": 1.84
-     },
-     {
-      "id": "20261217|UECL|Red Star Belgrade|Trabzonspor",
-      "market": "o20",
-      "team": null,
-      "odds": 1.74,
-      "odds_source": "estimée",
-      "p_win": 0.396,
-      "p_push": 0.282,
-      "min_odds": 1.87
-     }
-    ],
-    "odds": 2.99,
-    "p_win": 0.159,
-    "p_not_lose": 0.463,
-    "ev": -0.152,
     "reliability": 0.85,
     "priority": 7,
     "level": "moyenne"
@@ -232496,7 +232496,7 @@
  },
  "2026-12-18": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -232674,7 +232674,7 @@
     "p_win": 0.44,
     "p_not_lose": 0.44,
     "ev": -0.201,
-    "reliability": 0.999,
+    "reliability": 1.0,
     "priority": 4,
     "level": "moyenne"
    },
@@ -232799,7 +232799,7 @@
     "p_win": 0.16,
     "p_not_lose": 0.435,
     "ev": -0.177,
-    "reliability": 0.881,
+    "reliability": 0.883,
     "priority": 7,
     "level": "moyenne"
    },
@@ -232934,7 +232934,7 @@
     "p_win": 0.401,
     "p_not_lose": 0.401,
     "ev": -0.246,
-    "reliability": 0.851,
+    "reliability": 0.852,
     "priority": 10,
     "level": "moyenne"
    },
@@ -233488,7 +233488,7 @@
  },
  "2026-12-19": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -233916,7 +233916,7 @@
     "p_win": 0.456,
     "p_not_lose": 0.456,
     "ev": -0.175,
-    "reliability": 0.891,
+    "reliability": 0.892,
     "priority": 10,
     "level": "moyenne"
    },
@@ -233996,8 +233996,43 @@
     "p_win": 0.433,
     "p_not_lose": 0.433,
     "ev": -0.157,
-    "reliability": 0.995,
+    "reliability": 0.997,
     "priority": 12,
+    "level": "moyenne"
+   },
+   {
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "LaLiga 2",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261219|SP2|Ceuta|Eibar",
+      "market": "o15",
+      "team": null,
+      "odds": 1.35,
+      "odds_source": "estimée",
+      "p_win": 0.719,
+      "p_push": 0.0,
+      "min_odds": 1.43
+     },
+     {
+      "id": "20261219|SP2|Sabadell|Las Palmas",
+      "market": "o15",
+      "team": null,
+      "odds": 1.63,
+      "odds_source": "estimée",
+      "p_win": 0.595,
+      "p_push": 0.0,
+      "min_odds": 1.73
+     }
+    ],
+    "odds": 2.2,
+    "p_win": 0.428,
+    "p_not_lose": 0.428,
+    "ev": -0.161,
+    "reliability": 0.999,
+    "priority": 13,
     "level": "moyenne"
    },
    {
@@ -234052,7 +234087,7 @@
     "p_not_lose": 0.418,
     "ev": -0.246,
     "reliability": 1.016,
-    "priority": 13,
+    "priority": 14,
     "level": "moyenne"
    },
    {
@@ -234097,41 +234132,6 @@
     "p_not_lose": 0.448,
     "ev": -0.19,
     "reliability": 0.865,
-    "priority": 14,
-    "level": "moyenne"
-   },
-   {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "LaLiga 2",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261219|SP2|Ceuta|Eibar",
-      "market": "o15",
-      "team": null,
-      "odds": 1.35,
-      "odds_source": "estimée",
-      "p_win": 0.719,
-      "p_push": 0.0,
-      "min_odds": 1.43
-     },
-     {
-      "id": "20261219|SP2|Sabadell|Las Palmas",
-      "market": "o15",
-      "team": null,
-      "odds": 1.63,
-      "odds_source": "estimée",
-      "p_win": 0.595,
-      "p_push": 0.0,
-      "min_odds": 1.73
-     }
-    ],
-    "odds": 2.2,
-    "p_win": 0.428,
-    "p_not_lose": 0.428,
-    "ev": -0.161,
-    "reliability": 0.999,
     "priority": 15,
     "level": "moyenne"
    },
@@ -234186,7 +234186,7 @@
     "p_win": 0.447,
     "p_not_lose": 0.447,
     "ev": -0.195,
-    "reliability": 0.939,
+    "reliability": 0.94,
     "priority": 16,
     "level": "moyenne"
    },
@@ -234241,7 +234241,7 @@
     "p_win": 0.389,
     "p_not_lose": 0.389,
     "ev": -0.288,
-    "reliability": 1.054,
+    "reliability": 1.055,
     "priority": 17,
     "level": "basse"
    },
@@ -234286,7 +234286,7 @@
     "p_win": 0.326,
     "p_not_lose": 0.44,
     "ev": -0.189,
-    "reliability": 0.923,
+    "reliability": 0.925,
     "priority": 18,
     "level": "moyenne"
    },
@@ -234341,7 +234341,7 @@
     "p_win": 0.214,
     "p_not_lose": 0.407,
     "ev": -0.267,
-    "reliability": 1.002,
+    "reliability": 1.003,
     "priority": 19,
     "level": "moyenne"
    },
@@ -234431,7 +234431,7 @@
     "p_win": 0.443,
     "p_not_lose": 0.443,
     "ev": -0.202,
-    "reliability": 0.958,
+    "reliability": 0.959,
     "priority": 21,
     "level": "moyenne"
    },
@@ -234496,7 +234496,7 @@
     "p_win": 0.369,
     "p_not_lose": 0.369,
     "ev": -0.323,
-    "reliability": 1.004,
+    "reliability": 1.005,
     "priority": 22,
     "level": "basse"
    },
@@ -234561,7 +234561,7 @@
     "p_win": 0.255,
     "p_not_lose": 0.376,
     "ev": -0.315,
-    "reliability": 0.908,
+    "reliability": 0.909,
     "priority": 23,
     "level": "basse"
    },
@@ -234636,7 +234636,7 @@
     "p_win": 0.161,
     "p_not_lose": 0.368,
     "ev": -0.338,
-    "reliability": 0.988,
+    "reliability": 0.989,
     "priority": 24,
     "level": "basse"
    },
@@ -234861,7 +234861,7 @@
     "p_win": 0.364,
     "p_not_lose": 0.364,
     "ev": -0.288,
-    "reliability": 0.995,
+    "reliability": 0.996,
     "priority": 29,
     "level": "basse"
    },
@@ -234926,7 +234926,7 @@
     "p_win": 0.251,
     "p_not_lose": 0.378,
     "ev": -0.317,
-    "reliability": 0.884,
+    "reliability": 0.885,
     "priority": 30,
     "level": "basse"
    },
@@ -235116,7 +235116,7 @@
     "p_win": 0.051,
     "p_not_lose": 0.29,
     "ev": -0.237,
-    "reliability": 0.942,
+    "reliability": 0.943,
     "priority": 34,
     "level": "basse"
    },
@@ -235161,7 +235161,7 @@
     "p_win": 0.278,
     "p_not_lose": 0.278,
     "ev": -0.268,
-    "reliability": 0.971,
+    "reliability": 0.973,
     "priority": 35,
     "level": "basse"
    },
@@ -235261,7 +235261,7 @@
     "p_win": 0.054,
     "p_not_lose": 0.267,
     "ev": -0.293,
-    "reliability": 0.941,
+    "reliability": 0.942,
     "priority": 37,
     "level": "basse"
    },
@@ -235326,7 +235326,7 @@
     "p_win": 0.058,
     "p_not_lose": 0.28,
     "ev": -0.27,
-    "reliability": 0.893,
+    "reliability": 0.894,
     "priority": 38,
     "level": "basse"
    },
@@ -235451,7 +235451,7 @@
     "p_win": 0.139,
     "p_not_lose": 0.139,
     "ev": -0.297,
-    "reliability": 0.943,
+    "reliability": 0.944,
     "priority": 41,
     "level": "basse"
    },
@@ -235496,7 +235496,7 @@
     "p_win": 0.141,
     "p_not_lose": 0.141,
     "ev": -0.296,
-    "reliability": 0.926,
+    "reliability": 0.927,
     "priority": 42,
     "level": "basse"
    },
@@ -235616,7 +235616,7 @@
     "p_win": 0.076,
     "p_not_lose": 0.076,
     "ev": -0.31,
-    "reliability": 0.996,
+    "reliability": 0.997,
     "priority": 44,
     "level": "basse"
    },
@@ -235711,7 +235711,7 @@
     "p_win": 0.036,
     "p_not_lose": 0.036,
     "ev": -0.357,
-    "reliability": 1.008,
+    "reliability": 1.009,
     "priority": 45,
     "level": "basse"
    },
@@ -235836,7 +235836,7 @@
     "p_win": 0.009,
     "p_not_lose": 0.009,
     "ev": -0.433,
-    "reliability": 0.983,
+    "reliability": 0.984,
     "priority": 46,
     "level": "basse"
    },
@@ -235940,7 +235940,7 @@
  },
  "2026-12-20": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "buts15",
@@ -237563,7 +237563,7 @@
     "p_win": 0.166,
     "p_not_lose": 0.166,
     "ev": -0.295,
-    "reliability": 0.981,
+    "reliability": 0.982,
     "priority": 37,
     "level": "basse"
    },
@@ -237833,7 +237833,7 @@
     "p_win": 0.064,
     "p_not_lose": 0.064,
     "ev": -0.328,
-    "reliability": 1.006,
+    "reliability": 1.007,
     "priority": 41,
     "level": "basse"
    },
@@ -238033,7 +238033,7 @@
     "p_win": 0.007,
     "p_not_lose": 0.007,
     "ev": -0.449,
-    "reliability": 1.011,
+    "reliability": 1.012,
     "priority": 43,
     "level": "basse"
    },
@@ -238147,7 +238147,7 @@
  },
  "2026-12-21": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "sur",
@@ -238504,7 +238504,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-15T21:41+00:00",
+  "created": "2026-12-15T21:44+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -238572,7 +238572,7 @@
     "p_win": 0.407,
     "p_not_lose": 0.407,
     "ev": -0.205,
-    "reliability": 1.026,
+    "reliability": 1.027,
     "priority": 2,
     "level": "moyenne"
    },
@@ -238642,7 +238642,7 @@
     "p_win": 0.292,
     "p_not_lose": 0.292,
     "ev": -0.228,
-    "reliability": 1.026,
+    "reliability": 1.027,
     "priority": 4,
     "level": "basse"
    }
