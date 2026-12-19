@@ -245225,7 +245225,10 @@
       "p_push": 0.0,
       "min_odds": 1.45,
       "live_minute": 6,
-      "live_score": "0-0"
+      "live_score": "0-0",
+      "goals": 2,
+      "score": "1-1",
+      "result": "won"
      },
      {
       "id": "20261219|D2|St Pauli|Hertha",
@@ -245237,7 +245240,10 @@
       "p_push": 0.0,
       "min_odds": 1.55,
       "live_minute": 6,
-      "live_score": "0-0"
+      "live_score": "0-0",
+      "goals": 5,
+      "score": "1-4",
+      "result": "lost"
      },
      {
       "id": "20261219|D2|Karlsruhe|Dresden",
@@ -245249,7 +245255,10 @@
       "p_push": 0.0,
       "min_odds": 1.56,
       "live_minute": 6,
-      "live_score": "0-0"
+      "live_score": "0-0",
+      "goals": 7,
+      "score": "3-4",
+      "result": "lost"
      }
     ],
     "odds": 2.55,
@@ -245258,7 +245267,9 @@
     "ev": -0.302,
     "reliability": 1.0,
     "priority": 42,
-    "level": "basse"
+    "level": "basse",
+    "status": "lost",
+    "return": 0.0
    },
    {
     "kind": "tendance",
@@ -245788,7 +245799,10 @@
       "odds_source": "marché",
       "p_win": 0.54,
       "p_push": 0.0,
-      "min_odds": 1.91
+      "min_odds": 1.91,
+      "goals": 2,
+      "score": "1-1",
+      "result": "lost"
      },
      {
       "id": "20261219|E1|Swansea|Preston",
@@ -247515,7 +247529,10 @@
       "odds_source": "marché",
       "p_win": 0.54,
       "p_push": 0.0,
-      "min_odds": 1.91
+      "min_odds": 1.91,
+      "goals": 2,
+      "score": "1-1",
+      "result": "lost"
      }
     ],
     "odds": 28.06,
@@ -247590,7 +247607,10 @@
       "odds_source": "marché",
       "p_win": 0.54,
       "p_push": 0.0,
-      "min_odds": 1.91
+      "min_odds": 1.91,
+      "goals": 2,
+      "score": "1-1",
+      "result": "lost"
      },
      {
       "id": "20261219|D1|Elversberg|Hamburg",
@@ -247734,7 +247754,7 @@
  },
  "2026-12-20": {
   "frozen": false,
-  "created": "2026-12-19T13:23+00:00",
+  "created": "2026-12-19T13:59+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -248773,9 +248793,9 @@
       "team": "Heidenheim",
       "odds": 1.77,
       "odds_source": "marché",
-      "p_win": 0.529,
+      "p_win": 0.533,
       "p_push": 0.0,
-      "min_odds": 1.95
+      "min_odds": 1.93
      },
      {
       "id": "20261220|I1|Torino|Cagliari",
@@ -248789,9 +248809,9 @@
      }
     ],
     "odds": 3.5,
-    "p_win": 0.255,
-    "p_not_lose": 0.255,
-    "ev": -0.234,
+    "p_win": 0.257,
+    "p_not_lose": 0.257,
+    "ev": -0.228,
     "reliability": 0.882,
     "priority": 26,
     "level": "basse"
@@ -248928,8 +248948,8 @@
       "team": null,
       "odds": 1.38,
       "odds_source": "estimée",
-      "p_win": 0.54,
-      "p_push": 0.197,
+      "p_win": 0.541,
+      "p_push": 0.198,
       "min_odds": 1.53
      },
      {
@@ -248946,7 +248966,7 @@
     "odds": 5.71,
     "p_win": 0.077,
     "p_not_lose": 0.169,
-    "ev": -0.291,
+    "ev": -0.289,
     "reliability": 0.954,
     "priority": 29,
     "level": "basse"
@@ -248958,6 +248978,16 @@
     "stake_pct": 0.5,
     "legs": [
      {
+      "id": "20261220|D2|Hannover|Kaiserslautern",
+      "market": "o20",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.612,
+      "p_push": 0.21,
+      "min_odds": 1.33
+     },
+     {
       "id": "20261220|B1|St Truiden|Kortrijk",
       "market": "o20",
       "team": null,
@@ -248966,16 +248996,6 @@
       "p_win": 0.654,
       "p_push": 0.18,
       "min_odds": 1.29
-     },
-     {
-      "id": "20261220|D1|Schalke 04|M'gladbach",
-      "market": "o20",
-      "team": null,
-      "odds": 1.27,
-      "odds_source": "estimée",
-      "p_win": 0.61,
-      "p_push": 0.18,
-      "min_odds": 1.39
      },
      {
       "id": "20261220|I2|Palermo|Virtus Entella",
@@ -249008,11 +249028,11 @@
       "min_odds": 1.42
      }
     ],
-    "odds": 6.5,
+    "odds": 6.39,
     "p_win": 0.049,
-    "p_not_lose": 0.158,
-    "ev": -0.318,
-    "reliability": 0.991,
+    "p_not_lose": 0.164,
+    "ev": -0.303,
+    "reliability": 0.977,
     "priority": 30,
     "level": "basse"
    },
@@ -249313,9 +249333,9 @@
       "team": "Darmstadt",
       "odds": 2.22,
       "odds_source": "marché",
-      "p_win": 0.457,
+      "p_win": 0.461,
       "p_push": 0.0,
-      "min_odds": 2.25
+      "min_odds": 2.23
      },
      {
       "id": "20261220|I1|Atalanta|Napoli",
@@ -249326,6 +249346,16 @@
       "p_win": 0.401,
       "p_push": 0.0,
       "min_odds": 2.57
+     },
+     {
+      "id": "20261220|D2|Hannover|Kaiserslautern",
+      "market": "1",
+      "team": "Hannover",
+      "odds": 2.13,
+      "odds_source": "marché",
+      "p_win": 0.46,
+      "p_push": 0.0,
+      "min_odds": 2.24
      },
      {
       "id": "20261220|I1|Genoa|Udinese",
@@ -249346,22 +249376,12 @@
       "p_win": 0.506,
       "p_push": 0.0,
       "min_odds": 2.04
-     },
-     {
-      "id": "20261220|D2|Hannover|Kaiserslautern",
-      "market": "1",
-      "team": "Hannover",
-      "odds": 2.13,
-      "odds_source": "marché",
-      "p_win": 0.456,
-      "p_push": 0.0,
-      "min_odds": 2.26
      }
     ],
     "odds": 1037.4,
     "p_win": 0.001,
     "p_not_lose": 0.001,
-    "ev": -0.117,
+    "ev": -0.102,
     "reliability": 0.994,
     "priority": 34,
     "level": "basse"
@@ -249371,7 +249391,7 @@
  },
  "2026-12-21": {
   "frozen": false,
-  "created": "2026-12-19T13:23+00:00",
+  "created": "2026-12-19T13:59+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -249758,7 +249778,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-19T13:23+00:00",
+  "created": "2026-12-19T13:59+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -249870,13 +249890,13 @@
  },
  "2026-12-23": {
   "frozen": false,
-  "created": "2026-12-19T13:23+00:00",
+  "created": "2026-12-19T13:59+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-26": {
   "frozen": false,
-  "created": "2026-12-19T13:23+00:00",
+  "created": "2026-12-19T13:59+00:00",
   "coupons": [
    {
     "kind": "buts20",
