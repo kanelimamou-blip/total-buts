@@ -251693,7 +251693,7 @@
  },
  "2026-12-20": {
   "frozen": false,
-  "created": "2026-12-19T19:44+00:00",
+  "created": "2026-12-19T19:47+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -251796,7 +251796,7 @@
     "p_win": 0.439,
     "p_not_lose": 0.439,
     "ev": -0.189,
-    "reliability": 1.058,
+    "reliability": 1.06,
     "priority": 3,
     "level": "moyenne"
    },
@@ -251956,7 +251956,7 @@
     "p_win": 0.297,
     "p_not_lose": 0.452,
     "ev": -0.185,
-    "reliability": 0.982,
+    "reliability": 0.984,
     "priority": 7,
     "level": "moyenne"
    },
@@ -252116,7 +252116,7 @@
     "p_win": 0.446,
     "p_not_lose": 0.446,
     "ev": -0.182,
-    "reliability": 1.021,
+    "reliability": 1.026,
     "priority": 11,
     "level": "moyenne"
    },
@@ -252161,7 +252161,7 @@
     "p_win": 0.412,
     "p_not_lose": 0.412,
     "ev": -0.248,
-    "reliability": 1.058,
+    "reliability": 1.059,
     "priority": 12,
     "level": "moyenne"
    },
@@ -252261,7 +252261,7 @@
     "p_win": 0.376,
     "p_not_lose": 0.376,
     "ev": -0.32,
-    "reliability": 1.057,
+    "reliability": 1.058,
     "priority": 14,
     "level": "basse"
    },
@@ -252356,6 +252356,51 @@
     "level": "moyenne"
    },
    {
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "Serie A",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261220|I1|Atalanta|Napoli",
+      "market": "o15",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.841,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20261220|I1|Venezia|Monza",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.746,
+      "p_push": 0.0,
+      "min_odds": 1.38
+     },
+     {
+      "id": "20261220|I1|Torino|Cagliari",
+      "market": "o15",
+      "team": null,
+      "odds": 1.37,
+      "odds_source": "estimée",
+      "p_win": 0.702,
+      "p_push": 0.0,
+      "min_odds": 1.47
+     }
+    ],
+    "odds": 2.02,
+    "p_win": 0.44,
+    "p_not_lose": 0.44,
+    "ev": -0.201,
+    "reliability": 0.95,
+    "priority": 17,
+    "level": "moyenne"
+   },
+   {
     "kind": "dc",
     "label": "Double chance",
     "scope": "Toutes ligues",
@@ -252406,52 +252451,7 @@
     "p_win": 0.299,
     "p_not_lose": 0.4,
     "ev": -0.279,
-    "reliability": 1.081,
-    "priority": 17,
-    "level": "moyenne"
-   },
-   {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "Serie A",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261220|I1|Atalanta|Napoli",
-      "market": "o15",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.841,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20261220|I1|Venezia|Monza",
-      "market": "o15",
-      "team": null,
-      "odds": 1.28,
-      "odds_source": "estimée",
-      "p_win": 0.746,
-      "p_push": 0.0,
-      "min_odds": 1.38
-     },
-     {
-      "id": "20261220|I1|Torino|Cagliari",
-      "market": "o15",
-      "team": null,
-      "odds": 1.37,
-      "odds_source": "estimée",
-      "p_win": 0.702,
-      "p_push": 0.0,
-      "min_odds": 1.47
-     }
-    ],
-    "odds": 2.02,
-    "p_win": 0.44,
-    "p_not_lose": 0.44,
-    "ev": -0.201,
-    "reliability": 0.95,
+    "reliability": 1.083,
     "priority": 18,
     "level": "moyenne"
    },
@@ -252499,6 +252499,41 @@
     "reliability": 1.077,
     "priority": 19,
     "level": "basse"
+   },
+   {
+    "kind": "favoris",
+    "label": "Ticket favoris",
+    "scope": "Toutes ligues",
+    "stake_pct": 2.0,
+    "legs": [
+     {
+      "id": "20261220|T1|Besiktas|Rizespor",
+      "market": "1",
+      "team": "Besiktas",
+      "odds": 1.36,
+      "odds_source": "marché",
+      "p_win": 0.705,
+      "p_push": 0.0,
+      "min_odds": 1.46
+     },
+     {
+      "id": "20261220|SP1|Vallecano|Malaga",
+      "market": "1",
+      "team": "Vallecano",
+      "odds": 1.57,
+      "odds_source": "marché",
+      "p_win": 0.608,
+      "p_push": 0.0,
+      "min_odds": 1.7
+     }
+    ],
+    "odds": 2.14,
+    "p_win": 0.429,
+    "p_not_lose": 0.429,
+    "ev": -0.182,
+    "reliability": 1.068,
+    "priority": 20,
+    "level": "moyenne"
    },
    {
     "kind": "dc",
@@ -252552,41 +252587,6 @@
     "p_not_lose": 0.407,
     "ev": -0.264,
     "reliability": 1.04,
-    "priority": 20,
-    "level": "moyenne"
-   },
-   {
-    "kind": "favoris",
-    "label": "Ticket favoris",
-    "scope": "Toutes ligues",
-    "stake_pct": 2.0,
-    "legs": [
-     {
-      "id": "20261220|T1|Besiktas|Rizespor",
-      "market": "1",
-      "team": "Besiktas",
-      "odds": 1.36,
-      "odds_source": "marché",
-      "p_win": 0.705,
-      "p_push": 0.0,
-      "min_odds": 1.46
-     },
-     {
-      "id": "20261220|SP1|Vallecano|Malaga",
-      "market": "1",
-      "team": "Vallecano",
-      "odds": 1.57,
-      "odds_source": "marché",
-      "p_win": 0.608,
-      "p_push": 0.0,
-      "min_odds": 1.7
-     }
-    ],
-    "odds": 2.14,
-    "p_win": 0.429,
-    "p_not_lose": 0.429,
-    "ev": -0.182,
-    "reliability": 1.068,
     "priority": 21,
     "level": "moyenne"
    },
@@ -252631,7 +252631,7 @@
     "p_win": 0.415,
     "p_not_lose": 0.415,
     "ev": -0.243,
-    "reliability": 1.058,
+    "reliability": 1.059,
     "priority": 22,
     "level": "moyenne"
    },
@@ -252666,7 +252666,7 @@
     "p_win": 0.427,
     "p_not_lose": 0.427,
     "ev": -0.23,
-    "reliability": 0.941,
+    "reliability": 0.944,
     "priority": 23,
     "level": "moyenne"
    },
@@ -252791,7 +252791,7 @@
     "p_win": 0.248,
     "p_not_lose": 0.248,
     "ev": -0.318,
-    "reliability": 0.935,
+    "reliability": 0.938,
     "priority": 26,
     "level": "basse"
    },
@@ -252996,7 +252996,7 @@
     "p_win": 0.07,
     "p_not_lose": 0.07,
     "ev": -0.219,
-    "reliability": 1.081,
+    "reliability": 1.082,
     "priority": 29,
     "level": "basse"
    },
@@ -253071,7 +253071,7 @@
     "p_win": 0.035,
     "p_not_lose": 0.035,
     "ev": -0.267,
-    "reliability": 1.07,
+    "reliability": 1.071,
     "priority": 30,
     "level": "basse"
    },
@@ -253166,7 +253166,7 @@
     "p_win": 0.012,
     "p_not_lose": 0.012,
     "ev": -0.334,
-    "reliability": 1.067,
+    "reliability": 1.068,
     "priority": 31,
     "level": "basse"
    },
@@ -253271,7 +253271,7 @@
     "p_win": 0.001,
     "p_not_lose": 0.001,
     "ev": -0.154,
-    "reliability": 0.976,
+    "reliability": 0.977,
     "priority": 32,
     "level": "basse"
    }
@@ -253280,7 +253280,7 @@
  },
  "2026-12-21": {
   "frozen": false,
-  "created": "2026-12-19T19:44+00:00",
+  "created": "2026-12-19T19:47+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -253558,7 +253558,7 @@
     "p_win": 0.138,
     "p_not_lose": 0.138,
     "ev": -0.299,
-    "reliability": 1.025,
+    "reliability": 1.028,
     "priority": 6,
     "level": "basse"
    },
@@ -253632,7 +253632,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-19T19:44+00:00",
+  "created": "2026-12-19T19:47+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -253709,13 +253709,13 @@
  },
  "2026-12-23": {
   "frozen": false,
-  "created": "2026-12-19T19:44+00:00",
+  "created": "2026-12-19T19:47+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-26": {
   "frozen": false,
-  "created": "2026-12-19T19:44+00:00",
+  "created": "2026-12-19T19:47+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -253768,7 +253768,7 @@
     "p_win": 0.139,
     "p_not_lose": 0.455,
     "ev": -0.177,
-    "reliability": 1.048,
+    "reliability": 1.049,
     "priority": 1,
     "level": "moyenne"
    },
@@ -253813,7 +253813,7 @@
     "p_win": 0.303,
     "p_not_lose": 0.436,
     "ev": -0.212,
-    "reliability": 1.076,
+    "reliability": 1.075,
     "priority": 2,
     "level": "moyenne"
    },
@@ -253868,7 +253868,7 @@
     "p_win": 0.445,
     "p_not_lose": 0.445,
     "ev": -0.198,
-    "reliability": 1.048,
+    "reliability": 1.049,
     "priority": 3,
     "level": "moyenne"
    },
@@ -253993,7 +253993,7 @@
     "p_win": 0.309,
     "p_not_lose": 0.461,
     "ev": -0.167,
-    "reliability": 0.911,
+    "reliability": 0.912,
     "priority": 6,
     "level": "moyenne"
    },
@@ -254028,7 +254028,7 @@
     "p_win": 0.46,
     "p_not_lose": 0.46,
     "ev": -0.171,
-    "reliability": 0.911,
+    "reliability": 0.912,
     "priority": 7,
     "level": "moyenne"
    },
@@ -254063,7 +254063,7 @@
     "p_win": 0.303,
     "p_not_lose": 0.463,
     "ev": -0.167,
-    "reliability": 0.905,
+    "reliability": 0.906,
     "priority": 8,
     "level": "moyenne"
    },
@@ -254143,9 +254143,44 @@
     "p_win": 0.126,
     "p_not_lose": 0.469,
     "ev": -0.155,
-    "reliability": 0.954,
+    "reliability": 0.956,
     "priority": 10,
     "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261226|SC0|Falkirk|Dundee United",
+      "market": "1",
+      "team": "Falkirk",
+      "odds": 1.87,
+      "odds_source": "estimée",
+      "p_win": 0.504,
+      "p_push": 0.0,
+      "min_odds": 2.05
+     },
+     {
+      "id": "20261226|E3|Rotherham|Rochdale",
+      "market": "o20",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.565,
+      "p_push": 0.217,
+      "min_odds": 1.43
+     }
+    ],
+    "odds": 2.19,
+    "p_win": 0.285,
+    "p_not_lose": 0.394,
+    "ev": -0.259,
+    "reliability": 1.054,
+    "priority": 11,
+    "level": "basse"
    },
    {
     "kind": "lignes",
@@ -254198,44 +254233,9 @@
     "p_win": 0.493,
     "p_not_lose": 0.493,
     "ev": -0.206,
-    "reliability": 1.087,
-    "priority": 11,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261226|SC0|Falkirk|Dundee United",
-      "market": "1",
-      "team": "Falkirk",
-      "odds": 1.87,
-      "odds_source": "estimée",
-      "p_win": 0.504,
-      "p_push": 0.0,
-      "min_odds": 2.05
-     },
-     {
-      "id": "20261226|E3|Rotherham|Rochdale",
-      "market": "o20",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.565,
-      "p_push": 0.217,
-      "min_odds": 1.43
-     }
-    ],
-    "odds": 2.19,
-    "p_win": 0.285,
-    "p_not_lose": 0.394,
-    "ev": -0.259,
-    "reliability": 1.054,
+    "reliability": 1.086,
     "priority": 12,
-    "level": "basse"
+    "level": "moyenne"
    },
    {
     "kind": "buts15",
@@ -254333,7 +254333,7 @@
     "p_win": 0.459,
     "p_not_lose": 0.459,
     "ev": -0.174,
-    "reliability": 0.966,
+    "reliability": 0.967,
     "priority": 14,
     "level": "moyenne"
    },
@@ -254418,6 +254418,41 @@
     "level": "moyenne"
    },
    {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261226|E1|Cardiff|Millwall",
+      "market": "o15",
+      "team": null,
+      "odds": 1.21,
+      "odds_source": "estimée",
+      "p_win": 0.802,
+      "p_push": 0.0,
+      "min_odds": 1.29
+     },
+     {
+      "id": "20261226|E3|Barnet|Colchester",
+      "market": "1",
+      "team": "Barnet",
+      "odds": 1.82,
+      "odds_source": "estimée",
+      "p_win": 0.518,
+      "p_push": 0.0,
+      "min_odds": 1.99
+     }
+    ],
+    "odds": 2.2,
+    "p_win": 0.415,
+    "p_not_lose": 0.415,
+    "ev": -0.185,
+    "reliability": 0.952,
+    "priority": 17,
+    "level": "moyenne"
+   },
+   {
     "kind": "buts15",
     "label": "Coupon +1,5",
     "scope": "Toutes ligues",
@@ -254458,42 +254493,7 @@
     "p_win": 0.454,
     "p_not_lose": 0.454,
     "ev": -0.177,
-    "reliability": 0.946,
-    "priority": 17,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261226|E1|Cardiff|Millwall",
-      "market": "o15",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.802,
-      "p_push": 0.0,
-      "min_odds": 1.29
-     },
-     {
-      "id": "20261226|E3|Barnet|Colchester",
-      "market": "1",
-      "team": "Barnet",
-      "odds": 1.82,
-      "odds_source": "estimée",
-      "p_win": 0.518,
-      "p_push": 0.0,
-      "min_odds": 1.99
-     }
-    ],
-    "odds": 2.2,
-    "p_win": 0.415,
-    "p_not_lose": 0.415,
-    "ev": -0.185,
-    "reliability": 0.952,
+    "reliability": 0.947,
     "priority": 18,
     "level": "moyenne"
    },
@@ -254618,7 +254618,7 @@
     "p_win": 0.423,
     "p_not_lose": 0.423,
     "ev": -0.238,
-    "reliability": 0.955,
+    "reliability": 0.956,
     "priority": 21,
     "level": "moyenne"
    },
@@ -254753,7 +254753,7 @@
     "p_win": 0.482,
     "p_not_lose": 0.482,
     "ev": -0.188,
-    "reliability": 0.965,
+    "reliability": 0.967,
     "priority": 24,
     "level": "moyenne"
    },
@@ -254823,7 +254823,7 @@
     "p_win": 0.44,
     "p_not_lose": 0.44,
     "ev": -0.2,
-    "reliability": 0.987,
+    "reliability": 0.986,
     "priority": 26,
     "level": "moyenne"
    },
@@ -254888,7 +254888,7 @@
     "p_win": 0.182,
     "p_not_lose": 0.383,
     "ev": -0.307,
-    "reliability": 1.003,
+    "reliability": 1.002,
     "priority": 27,
     "level": "basse"
    },
@@ -254943,7 +254943,7 @@
     "p_win": 0.265,
     "p_not_lose": 0.4,
     "ev": -0.276,
-    "reliability": 0.898,
+    "reliability": 0.899,
     "priority": 28,
     "level": "moyenne"
    },
@@ -254998,7 +254998,7 @@
     "p_win": 0.201,
     "p_not_lose": 0.406,
     "ev": -0.268,
-    "reliability": 0.908,
+    "reliability": 0.909,
     "priority": 29,
     "level": "moyenne"
    },
@@ -255108,7 +255108,7 @@
     "p_win": 0.268,
     "p_not_lose": 0.398,
     "ev": -0.283,
-    "reliability": 0.959,
+    "reliability": 0.96,
     "priority": 31,
     "level": "basse"
    },
@@ -255163,7 +255163,7 @@
     "p_win": 0.434,
     "p_not_lose": 0.434,
     "ev": -0.264,
-    "reliability": 0.901,
+    "reliability": 0.902,
     "priority": 32,
     "level": "moyenne"
    },
@@ -255338,7 +255338,7 @@
     "p_win": 0.12,
     "p_not_lose": 0.271,
     "ev": -0.293,
-    "reliability": 0.965,
+    "reliability": 0.966,
     "priority": 35,
     "level": "basse"
    },
@@ -255393,7 +255393,7 @@
     "p_win": 0.055,
     "p_not_lose": 0.259,
     "ev": -0.316,
-    "reliability": 0.94,
+    "reliability": 0.939,
     "priority": 36,
     "level": "basse"
    },
@@ -255543,7 +255543,7 @@
     "p_win": 0.113,
     "p_not_lose": 0.166,
     "ev": -0.297,
-    "reliability": 0.946,
+    "reliability": 0.947,
     "priority": 40,
     "level": "basse"
    },
@@ -255648,7 +255648,7 @@
     "p_win": 0.176,
     "p_not_lose": 0.176,
     "ev": -0.484,
-    "reliability": 1.084,
+    "reliability": 1.083,
     "priority": 41,
     "level": "basse"
    },
