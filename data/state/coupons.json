@@ -260715,7 +260715,7 @@
  },
  "2026-12-21": {
   "frozen": false,
-  "created": "2026-12-20T22:37+00:00",
+  "created": "2026-12-20T23:03+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -260983,7 +260983,7 @@
     "p_win": 0.288,
     "p_not_lose": 0.288,
     "ev": -0.229,
-    "reliability": 1.116,
+    "reliability": 1.118,
     "priority": 6,
     "level": "basse"
    },
@@ -261093,7 +261093,7 @@
     "p_win": 0.066,
     "p_not_lose": 0.066,
     "ev": -0.368,
-    "reliability": 1.069,
+    "reliability": 1.07,
     "priority": 8,
     "level": "basse"
    }
@@ -261102,7 +261102,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-20T22:37+00:00",
+  "created": "2026-12-20T23:03+00:00",
   "coupons": [
    {
     "kind": "large3",
@@ -261179,13 +261179,13 @@
  },
  "2026-12-23": {
   "frozen": false,
-  "created": "2026-12-20T22:37+00:00",
+  "created": "2026-12-20T23:03+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-26": {
   "frozen": false,
-  "created": "2026-12-20T22:37+00:00",
+  "created": "2026-12-20T23:03+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -261503,51 +261503,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "buts15",
-    "label": "Coupon +1,5",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261226|E0|Everton|Sunderland",
-      "market": "o15",
-      "team": null,
-      "odds": 1.26,
-      "odds_source": "estimée",
-      "p_win": 0.774,
-      "p_push": 0.0,
-      "min_odds": 1.33
-     },
-     {
-      "id": "20261226|B1|Oud-Heverlee Leuven|Westerlo",
-      "market": "o15",
-      "team": null,
-      "odds": 1.25,
-      "odds_source": "estimée",
-      "p_win": 0.765,
-      "p_push": 0.0,
-      "min_odds": 1.35
-     },
-     {
-      "id": "20261226|E3|Barnet|Colchester",
-      "market": "o15",
-      "team": null,
-      "odds": 1.28,
-      "odds_source": "estimée",
-      "p_win": 0.761,
-      "p_push": 0.0,
-      "min_odds": 1.35
-     }
-    ],
-    "odds": 2.02,
-    "p_win": 0.451,
-    "p_not_lose": 0.451,
-    "ev": -0.183,
-    "reliability": 1.015,
-    "priority": 8,
-    "level": "moyenne"
-   },
-   {
     "kind": "lignes",
     "label": "Lignes de buts (une ligne par match, la plus sûre)",
     "scope": "Toutes ligues",
@@ -261599,6 +261554,51 @@
     "p_not_lose": 0.496,
     "ev": -0.201,
     "reliability": 1.09,
+    "priority": 8,
+    "level": "moyenne"
+   },
+   {
+    "kind": "buts15",
+    "label": "Coupon +1,5",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261226|E0|Everton|Sunderland",
+      "market": "o15",
+      "team": null,
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.774,
+      "p_push": 0.0,
+      "min_odds": 1.33
+     },
+     {
+      "id": "20261226|B1|Oud-Heverlee Leuven|Westerlo",
+      "market": "o15",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.765,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20261226|E3|Barnet|Colchester",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.761,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     }
+    ],
+    "odds": 2.02,
+    "p_win": 0.451,
+    "p_not_lose": 0.451,
+    "ev": -0.183,
+    "reliability": 1.015,
     "priority": 9,
     "level": "moyenne"
    },
@@ -262098,6 +262098,41 @@
     "level": "basse"
    },
    {
+    "kind": "favoris",
+    "label": "Ticket favoris",
+    "scope": "Toutes ligues",
+    "stake_pct": 2.0,
+    "legs": [
+     {
+      "id": "20261226|B1|Club Brugge|Charleroi",
+      "market": "1",
+      "team": "Club Brugge",
+      "odds": 1.37,
+      "odds_source": "estimée",
+      "p_win": 0.688,
+      "p_push": 0.0,
+      "min_odds": 1.5
+     },
+     {
+      "id": "20261226|E0|Ipswich|Brentford",
+      "market": "2",
+      "team": "Brentford",
+      "odds": 1.53,
+      "odds_source": "estimée",
+      "p_win": 0.616,
+      "p_push": 0.0,
+      "min_odds": 1.67
+     }
+    ],
+    "odds": 2.1,
+    "p_win": 0.424,
+    "p_not_lose": 0.424,
+    "ev": -0.205,
+    "reliability": 1.014,
+    "priority": 21,
+    "level": "moyenne"
+   },
+   {
     "kind": "dc",
     "label": "Double chance",
     "scope": "Toutes ligues",
@@ -262139,41 +262174,6 @@
     "p_not_lose": 0.417,
     "ev": -0.237,
     "reliability": 0.925,
-    "priority": 21,
-    "level": "moyenne"
-   },
-   {
-    "kind": "favoris",
-    "label": "Ticket favoris",
-    "scope": "Toutes ligues",
-    "stake_pct": 2.0,
-    "legs": [
-     {
-      "id": "20261226|B1|Club Brugge|Charleroi",
-      "market": "1",
-      "team": "Club Brugge",
-      "odds": 1.37,
-      "odds_source": "estimée",
-      "p_win": 0.688,
-      "p_push": 0.0,
-      "min_odds": 1.5
-     },
-     {
-      "id": "20261226|E0|Ipswich|Brentford",
-      "market": "2",
-      "team": "Brentford",
-      "odds": 1.53,
-      "odds_source": "estimée",
-      "p_win": 0.616,
-      "p_push": 0.0,
-      "min_odds": 1.67
-     }
-    ],
-    "odds": 2.1,
-    "p_win": 0.424,
-    "p_not_lose": 0.424,
-    "ev": -0.205,
-    "reliability": 1.014,
     "priority": 22,
     "level": "moyenne"
    },
@@ -263582,7 +263582,7 @@
  },
  "2026-12-27": {
   "frozen": false,
-  "created": "2026-12-20T22:37+00:00",
+  "created": "2026-12-20T23:03+00:00",
   "coupons": [
    {
     "kind": "buts20",
