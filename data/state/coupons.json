@@ -260337,7 +260337,7 @@
  },
  "2026-12-21": {
   "frozen": false,
-  "created": "2026-12-20T19:44+00:00",
+  "created": "2026-12-20T19:50+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -260380,7 +260380,7 @@
     "p_win": 0.161,
     "p_not_lose": 0.466,
     "ev": -0.158,
-    "reliability": 1.083,
+    "reliability": 1.089,
     "priority": 1,
     "level": "moyenne"
    },
@@ -260535,7 +260535,7 @@
     "p_win": 0.318,
     "p_not_lose": 0.418,
     "ev": -0.238,
-    "reliability": 1.001,
+    "reliability": 1.006,
     "priority": 4,
     "level": "moyenne"
    },
@@ -260650,7 +260650,7 @@
     "p_win": 0.111,
     "p_not_lose": 0.153,
     "ev": -0.227,
-    "reliability": 1.029,
+    "reliability": 1.035,
     "priority": 7,
     "level": "basse"
    },
@@ -260715,7 +260715,7 @@
     "p_win": 0.066,
     "p_not_lose": 0.066,
     "ev": -0.368,
-    "reliability": 1.068,
+    "reliability": 1.069,
     "priority": 8,
     "level": "basse"
    }
@@ -260724,7 +260724,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-20T19:44+00:00",
+  "created": "2026-12-20T19:50+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -260836,13 +260836,13 @@
  },
  "2026-12-23": {
   "frozen": false,
-  "created": "2026-12-20T19:44+00:00",
+  "created": "2026-12-20T19:50+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-26": {
   "frozen": false,
-  "created": "2026-12-20T19:44+00:00",
+  "created": "2026-12-20T19:50+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -261980,96 +261980,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "Championship",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261226|E1|Wolves|Swansea",
-      "market": "o20",
-      "team": null,
-      "odds": 1.4,
-      "odds_source": "estimée",
-      "p_win": 0.523,
-      "p_push": 0.249,
-      "min_odds": 1.48
-     },
-     {
-      "id": "20261226|E1|Bolton|Burnley",
-      "market": "o15",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.763,
-      "p_push": 0.0,
-      "min_odds": 1.35
-     },
-     {
-      "id": "20261226|E1|Blackburn|Birmingham",
-      "market": "o15",
-      "team": null,
-      "odds": 1.36,
-      "odds_source": "estimée",
-      "p_win": 0.717,
-      "p_push": 0.0,
-      "min_odds": 1.44
-     }
-    ],
-    "odds": 2.23,
-    "p_win": 0.286,
-    "p_not_lose": 0.422,
-    "ev": -0.232,
-    "reliability": 0.886,
-    "priority": 26,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261226|E2|Oxford|Plymouth",
-      "market": "h15",
-      "team": null,
-      "odds": 1.56,
-      "odds_source": "estimée",
-      "p_win": 0.605,
-      "p_push": 0.0,
-      "min_odds": 1.7
-     },
-     {
-      "id": "20261226|E3|Rotherham|Rochdale",
-      "market": "h05",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.835,
-      "p_push": 0.0,
-      "min_odds": 1.23
-     },
-     {
-      "id": "20261226|SC0|St Johnstone|Aberdeen",
-      "market": "u45",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.822,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     }
-    ],
-    "odds": 2.03,
-    "p_win": 0.415,
-    "p_not_lose": 0.415,
-    "ev": -0.244,
-    "reliability": 1.001,
-    "priority": 27,
-    "level": "moyenne"
-   },
-   {
     "kind": "dc",
     "label": "Double chance",
     "scope": "Toutes ligues",
@@ -262121,6 +262031,96 @@
     "p_not_lose": 0.403,
     "ev": -0.27,
     "reliability": 0.964,
+    "priority": 26,
+    "level": "moyenne"
+   },
+   {
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "Championship",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261226|E1|Wolves|Swansea",
+      "market": "o20",
+      "team": null,
+      "odds": 1.4,
+      "odds_source": "estimée",
+      "p_win": 0.523,
+      "p_push": 0.249,
+      "min_odds": 1.48
+     },
+     {
+      "id": "20261226|E1|Bolton|Burnley",
+      "market": "o15",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.763,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20261226|E1|Blackburn|Birmingham",
+      "market": "o15",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.717,
+      "p_push": 0.0,
+      "min_odds": 1.44
+     }
+    ],
+    "odds": 2.23,
+    "p_win": 0.286,
+    "p_not_lose": 0.422,
+    "ev": -0.232,
+    "reliability": 0.886,
+    "priority": 27,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261226|E2|Oxford|Plymouth",
+      "market": "h15",
+      "team": null,
+      "odds": 1.56,
+      "odds_source": "estimée",
+      "p_win": 0.605,
+      "p_push": 0.0,
+      "min_odds": 1.7
+     },
+     {
+      "id": "20261226|E3|Rotherham|Rochdale",
+      "market": "h05",
+      "team": null,
+      "odds": 1.13,
+      "odds_source": "estimée",
+      "p_win": 0.835,
+      "p_push": 0.0,
+      "min_odds": 1.23
+     },
+     {
+      "id": "20261226|SC0|St Johnstone|Aberdeen",
+      "market": "u45",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.822,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     }
+    ],
+    "odds": 2.03,
+    "p_win": 0.415,
+    "p_not_lose": 0.415,
+    "ev": -0.244,
+    "reliability": 1.001,
     "priority": 28,
     "level": "moyenne"
    },
@@ -262445,41 +262445,6 @@
     "level": "basse"
    },
    {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261226|E3|Chesterfield|Northampton",
-      "market": "1",
-      "team": "Chesterfield",
-      "odds": 1.68,
-      "odds_source": "estimée",
-      "p_win": 0.562,
-      "p_push": 0.0,
-      "min_odds": 1.83
-     },
-     {
-      "id": "20261226|E3|Exeter|Newport County",
-      "market": "1",
-      "team": "Exeter",
-      "odds": 2.02,
-      "odds_source": "estimée",
-      "p_win": 0.467,
-      "p_push": 0.0,
-      "min_odds": 2.21
-     }
-    ],
-    "odds": 3.39,
-    "p_win": 0.262,
-    "p_not_lose": 0.262,
-    "ev": -0.235,
-    "reliability": 1.016,
-    "priority": 35,
-    "level": "basse"
-   },
-   {
     "kind": "large3",
     "label": "Ticket large · cote 3 à 5",
     "scope": "Toutes ligues",
@@ -262541,6 +262506,41 @@
     "p_not_lose": 0.274,
     "ev": -0.284,
     "reliability": 0.932,
+    "priority": 35,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261226|E3|Chesterfield|Northampton",
+      "market": "1",
+      "team": "Chesterfield",
+      "odds": 1.68,
+      "odds_source": "estimée",
+      "p_win": 0.562,
+      "p_push": 0.0,
+      "min_odds": 1.83
+     },
+     {
+      "id": "20261226|E3|Exeter|Newport County",
+      "market": "1",
+      "team": "Exeter",
+      "odds": 2.02,
+      "odds_source": "estimée",
+      "p_win": 0.467,
+      "p_push": 0.0,
+      "min_odds": 2.21
+     }
+    ],
+    "odds": 3.39,
+    "p_win": 0.262,
+    "p_not_lose": 0.262,
+    "ev": -0.235,
+    "reliability": 1.016,
     "priority": 36,
     "level": "basse"
    },
@@ -263239,7 +263239,7 @@
  },
  "2026-12-27": {
   "frozen": false,
-  "created": "2026-12-20T19:44+00:00",
+  "created": "2026-12-20T19:50+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -263582,41 +263582,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261227|I2|Catanzaro|Empoli",
-      "market": "o20",
-      "team": null,
-      "odds": 1.19,
-      "odds_source": "estimée",
-      "p_win": 0.588,
-      "p_push": 0.202,
-      "min_odds": 1.4
-     },
-     {
-      "id": "20261227|B1|Anderlecht|St Truiden",
-      "market": "1",
-      "team": "Anderlecht",
-      "odds": 1.84,
-      "odds_source": "estimée",
-      "p_win": 0.514,
-      "p_push": 0.0,
-      "min_odds": 2.0
-     }
-    ],
-    "odds": 2.19,
-    "p_win": 0.302,
-    "p_not_lose": 0.406,
-    "ev": -0.237,
-    "reliability": 1.074,
-    "priority": 9,
-    "level": "moyenne"
-   },
-   {
     "kind": "dc",
     "label": "Double chance",
     "scope": "Toutes ligues",
@@ -263658,6 +263623,41 @@
     "p_not_lose": 0.426,
     "ev": -0.232,
     "reliability": 1.068,
+    "priority": 9,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261227|I2|Catanzaro|Empoli",
+      "market": "o20",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.588,
+      "p_push": 0.202,
+      "min_odds": 1.4
+     },
+     {
+      "id": "20261227|B1|Anderlecht|St Truiden",
+      "market": "1",
+      "team": "Anderlecht",
+      "odds": 1.84,
+      "odds_source": "estimée",
+      "p_win": 0.514,
+      "p_push": 0.0,
+      "min_odds": 2.0
+     }
+    ],
+    "odds": 2.19,
+    "p_win": 0.302,
+    "p_not_lose": 0.406,
+    "ev": -0.237,
+    "reliability": 1.074,
     "priority": 10,
     "level": "moyenne"
    },
