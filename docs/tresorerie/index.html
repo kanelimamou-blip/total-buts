@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ma trésorerie</title>
 <meta name="theme-color" content="#0a5cff">
 <link rel="manifest" href="manifest.webmanifest">
@@ -12,424 +12,435 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: un outil d'argent au quotidien, net et calme
-   IDEA une ligne de métro : chaque jour est une station, les échéances sont les correspondances
-   PICTURE la courbe du solde du 21 nov au 30 juin, plafond de découvert en rouge, aujourd'hui marqué
-   COLOUR blanc, encre noire, bleu ligne #0a5cff, rouge #e6261f découvert, ambre #ffb400 mutuelle, vert #00a05a ok
-   TYPE Figtree 800 titres + Figtree texte
-   LAYOUT bandeau chiffres + courbe en haut, puis journée à valider à gauche et rétropédalage à droite ; tout empilé sur téléphone */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6470,#9aa4b1);--line:light-dark(#e3e7ed,#262c36);--panel:light-dark(#f5f7fa,#161b23);--blue:#0a5cff;--red:#e6261f;--amber:#ffb400;--green:#00a05a;--blueSoft:light-dark(#e7efff,#13213d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE un outil d'argent au quotidien, calme et lisible d'un coup d'œil
+   IDEA un tableau de bord de voiture : une grande jauge (le solde du soir), un voyant (vert, orange, rouge), puis les prochains virages
+   LAYOUT écran d'accueil d'abord, le détail derrière une barre d'onglets en bas ; une seule colonne, gros chiffres
+   COLOUR blanc, encre noire, bleu #0a5cff, rouge #d81e16 sorties et danger, vert #008a4e entrées et ok, ambre #c98a00 attention
+   TYPE Figtree 800 chiffres + Figtree texte */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6470,#9aa4b1);--line:light-dark(#e3e7ed,#262c36);--panel:light-dark(#f4f6f9,#161b23);--blue:#0a5cff;--red:light-dark(#d81e16,#ff5a52);--green:light-dark(#008a4e,#2ecc84);--amber:light-dark(#b37a00,#ffc23d);--amberBg:#ffb400}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
-h2{font-size:22px;margin:0 0 12px;font-weight:800;letter-spacing:-.01em}
-.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
-.sub{color:var(--mute);margin:4px 0 0}
-.sync{font-size:13px;color:var(--mute)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:10px;margin-bottom:14px}
-.kpi{background:var(--panel);border-radius:12px;padding:12px 14px}
-.kpi b{display:block;font-size:clamp(22px,3.4vw,30px);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
-.kpi span{font-size:13px;color:var(--mute)}
-.neg{color:var(--red)}.pos{color:var(--green)}.warn{color:#c98a00}
-.fig{position:relative;height:300px;background:var(--panel);border-radius:14px;margin-bottom:22px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:13px Figtree,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
-.tabs button{flex:none}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.view{margin-bottom:22px}
+body{background:var(--bg);color:var(--ink);font:17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.wrap{max-width:560px;margin:0 auto;padding:14px 16px 24px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
+.hd h1{font-size:22px;margin:0;font-weight:800;letter-spacing:-.01em}
+.hd span{color:var(--mute);font-size:15px}
+h2{font-size:19px;margin:22px 0 8px;font-weight:800}
+.note{font-size:14px;color:var(--mute);margin:6px 0}
+.pos{color:var(--green)}.neg{color:var(--red)}.warn{color:var(--amber)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.hero{border-radius:18px;padding:18px 18px 16px;color:#fff}
+.hero.g{background:#008a4e}.hero.o{background:#c47c00}.hero.r{background:#c4170f}
+.hero .lab{font-size:15px;opacity:.9}
+.hero .big{font-size:clamp(40px,12vw,54px);font-weight:800;line-height:1.05;margin:2px 0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hero .st{font-weight:800;font-size:18px}
+.hero .mg{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.35);font-size:16px}
+.hero .mg b{font-size:20px}
+.bar{height:10px;border-radius:5px;background:rgba(255,255,255,.3);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:#fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.tile{background:var(--panel);border-radius:14px;padding:12px 14px}
+.tile span{display:block;font-size:14px;color:var(--mute);line-height:1.3}
+.tile b{display:block;font-size:22px;font-weight:800;margin-top:2px}
+.list{display:grid;gap:0;background:var(--panel);border-radius:14px;overflow:hidden}
+.li{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.li:last-child{border-bottom:0}
+.li .dt{font-size:14px;color:var(--mute);line-height:1.2}.li .dt b{display:block;font-size:19px;color:var(--ink)}
+.li .lb{font-weight:600;line-height:1.25}.li .lb small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.li .am{font-weight:800;font-size:18px;text-align:right}
+.li .am small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.li.lo{box-shadow:inset 4px 0 0 var(--amberBg)}.li.rd{box-shadow:inset 4px 0 0 var(--red)}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:1px 6px;border-radius:10px;background:#c47c00;color:#fff;margin-left:4px;vertical-align:2px}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.full{width:100%;margin-top:12px}
+button.sm{min-height:36px;padding:0 10px;font-size:15px}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--panel);border-radius:14px;padding:14px}
+.cta b{font-size:22px}
+.meter{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:8px 0 4px}.meter i{display:block;height:100%}
 .al{display:grid;gap:8px}
 .alt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:12px 14px;border-radius:12px;background:var(--panel)}
 .alt .b{font-size:12px;font-weight:800;padding:3px 8px;border-radius:20px;color:#fff;white-space:nowrap;margin-top:2px}
-.b.r{background:var(--red)}.b.o{background:#d98a00}.b.g{background:var(--green)}.b.i{background:var(--blue)}
-.alt p{margin:0;line-height:1.4}.alt small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
-.fig[hidden]{display:none}
-.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start}
-@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
-.card{border:1px solid var(--line);border-radius:14px;padding:16px}
-.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
-.nav .d{font-weight:800;font-size:19px;flex:1 1 auto}
-button{font:inherit;font-weight:600;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--blue)}
-button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
-.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:14px}
-.st{border-radius:8px;padding:6px 2px;text-align:center;font-size:13px;background:var(--panel);border:2px solid transparent;cursor:pointer;min-height:44px}
-.st.sel{border-color:var(--blue)}
-.st i{display:block;width:8px;height:8px;border-radius:50%;margin:3px auto 0;background:var(--line)}
-.st i.full{background:var(--green)}.st i.part{background:var(--amber)}
+.b.r{background:#c4170f}.b.o{background:#c47c00}.b.g{background:#008a4e}.b.i{background:var(--blue)}
+.alt p{margin:0;line-height:1.35}.alt small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+details.more{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+details.more summary{font-weight:800;cursor:pointer;min-height:32px;padding-top:4px}
+.seg{display:flex;gap:4px;background:var(--panel);border-radius:12px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:transparent;min-height:38px;padding:0 6px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.mnav{display:flex;gap:8px;align-items:center;margin-bottom:8px}.mnav b{flex:1;text-align:center;font-size:20px}
+.mtop{display:flex;justify-content:space-between;gap:10px;background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:15px}
+.mtop b{display:block;font-size:19px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:12px}
+.strip button{padding:4px 0;font-size:14px;min-height:50px;line-height:1.2}
+.strip button.sel{border:2px solid var(--blue)}
+.strip i{display:block;width:8px;height:8px;border-radius:50%;margin:3px auto 0;background:var(--line)}
+.strip i.full{background:var(--green)}.strip i.part{background:var(--amberBg)}
 .rows{display:grid;gap:6px}
-.row{display:grid;grid-template-columns:44px minmax(0,1fr) 7.5em;gap:8px;align-items:center;padding:6px 8px;border-radius:10px;background:var(--panel)}
-.row.done{background:color-mix(in srgb,var(--green) 12%,var(--panel))}
+.row{display:grid;grid-template-columns:36px minmax(0,1fr) 8.5em;gap:8px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--panel)}
+.row.done{background:color-mix(in srgb,var(--green) 13%,var(--panel))}
 .row label{display:block;font-weight:600;line-height:1.25}
 .row small{display:block;color:var(--mute);font-size:13px}
-.row input[type=number]{width:100%;font:16px Figtree,sans-serif;padding:9px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right}
 .ck{width:28px;height:28px;accent-color:var(--green);margin:0 auto;display:block}
-.in label{color:var(--green)}.env label{color:#b07800}
-.foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px}
-.rel{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-.rel input{width:9em;font:16px Figtree,sans-serif;padding:9px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right}
-.big{font-size:clamp(24px,4vw,34px);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
-.meter{height:12px;background:var(--panel);border-radius:6px;overflow:hidden;margin:6px 0}
-.meter div{height:100%;background:var(--amber)}
+.amt{display:flex;align-items:center;gap:3px}.amt span{font-weight:800;width:.8em;text-align:center;font-size:20px}
+input[type=number],input[type=text],input[type=date],input:not([type]),select{width:100%;font:17px Figtree,sans-serif;padding:10px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.row input[type=number]{text-align:right}
+.fld{display:grid;gap:4px;margin-top:10px}.fld label{font-size:14px;color:var(--mute)}
+.inl{display:flex;gap:8px;align-items:end;margin-top:8px}.inl>div{flex:1}
+.card{background:var(--panel);border-radius:14px;padding:14px;margin-top:10px}
+.big2{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 table{width:100%;border-collapse:collapse;font-size:15px}
-td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left}
+td,th{padding:9px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.sec{margin-top:18px}
-details{margin-top:22px;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
-summary{font-weight:800;cursor:pointer;min-height:32px}
-.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px 16px;margin-top:12px}
-.set label{font-size:14px;color:var(--mute);display:block}
-.set input{width:100%;font:16px Figtree,sans-serif;padding:9px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right}
-.note{font-size:13px;color:var(--mute)}
+.ed{display:grid;gap:10px}
+.er{background:var(--panel);border-radius:14px;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.er .w{grid-column:1/-1}
+.er label.l{font-size:13px;color:var(--mute);display:block;margin-bottom:2px}
+.ms{display:flex;flex-wrap:wrap;gap:3px}
+.ms label{display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--mute)}
+.ms input{width:22px;height:22px;margin:0}
+.ck2{display:flex;gap:6px;align-items:center;font-size:15px}
+.ck2 input{width:22px;height:22px}
+.set{display:grid;grid-template-columns:1fr;gap:2px}
+.fig{position:relative;height:300px;background:var(--panel);border-radius:14px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:12px Figtree,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.tb{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:5}
+.tb div{display:grid;grid-template-columns:repeat(5,1fr);width:100%;max-width:560px}
+.tb button{border:0;background:transparent;min-height:58px;padding:2px 0;font-size:12px;font-weight:600;color:var(--mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:10px}
+.tb button svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tb button[aria-current=page]{color:var(--blue)}
+.tb button[aria-current=page] svg{stroke-width:2.6}
+a{color:var(--blue)}
+.rtin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.rtin label{font-size:14px;color:var(--mute);display:block}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top">
-    <div><h1>Ma trésorerie</h1><p class="sub" id="headline">Du 20 novembre 2026 au 30 juin 2027</p></div>
-    <div class="sync" id="sync">Données gardées sur ce téléphone</div>
-  </div>
-  <div class="kpis" id="kpis"></div>
-  <div class="tabs" role="tablist" id="tabs">
-    <button data-v="al" role="tab">Alertes</button><button data-v="j10" role="tab">10 jours</button><button data-v="sem" role="tab">Semaines</button><button data-v="mois" role="tab">Mois</button><button data-v="courbe" role="tab">Courbe</button>
-  </div>
-  <div id="view" class="view"></div>
-  <div class="fig" id="fig" hidden><svg id="chart" role="img" aria-label="Évolution du solde prévu"></svg></div>
-  <div class="grid2">
-    <section class="card">
-      <div class="nav">
-        <button id="prev" aria-label="Jour précédent">‹</button>
-        <span class="d" id="dayTitle"></span>
-        <button id="next" aria-label="Jour suivant">›</button>
-        <button id="today">Aujourd'hui</button>
-      </div>
-      <div class="strip" id="strip"></div>
-      <div class="rows" id="rows"></div>
-      <div class="foot">
-        <span id="dayBal"></span>
-        <button class="pri" id="valAll">Tout valider</button>
-      </div>
-      <div class="rel">
-        <label for="relIn">Solde réel constaté ce soir</label>
-        <input id="relIn" type="number" inputmode="numeric" placeholder="ex. 450000">
-        <button id="relClear">Effacer</button>
-      </div>
-      <p class="note">Coche ce qui est fait et corrige le montant si besoin. Avance : si tu donnes plusieurs jours d'un coup (quotidien ou bloc de tickets), tape le montant total donné ; le surplus couvre automatiquement les jours suivants. Le solde réel, s'il est saisi, remplace le calcul à partir de ce jour.</p>
-    </section>
-    <section class="card">
-      <h2>Rétropédalage</h2>
-      <div id="retro"></div>
-      <div class="sec"><h2>Caisse mutuelle</h2><div id="mut"></div></div>
-      <div class="sec"><h2>Prochaines échéances</h2><div class="scroll"><table id="next5"></table></div></div>
-    </section>
-  </div>
-  <details id="setBox"><summary>Réglages</summary><div class="set" id="set"></div>
-    <p class="note">Les dates suivent ton cycle : scolarité le 7, loyer le 10 (dès janvier), transport le 13 (dès janvier), factures le 15, véhicule le 16, mutuelle le 20, Orange Money 5 jours avant la fin du mois, salaire vers le 27 (le 17 en décembre, le 25 en février), prime le 30 décembre, dividendes le 28 février et le 31 mai.</p>
-    <div class="foot"><button id="copyBk">Copier ma sauvegarde</button><button id="reset">Tout remettre à zéro</button></div><div class="rel"><label for="bkIn">Restaurer une sauvegarde</label><input id="bkIn" placeholder="coller ici" style="width:14em;text-align:left"><button id="bkGo">Restaurer</button></div><p class="note" id="bkMsg"></p>
-  </details>
+  <div class="hd"><h1>Ma trésorerie</h1><span id="hdDate"></span></div>
+  <main id="main"></main>
 </div>
+<nav class="tb" aria-label="Sections"><div id="tb">
+  <button data-t="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Accueil</button>
+  <button data-t="jour"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 15l3 3 5-6"/></svg>Ma journée</button>
+  <button data-t="journal"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Journal</button>
+  <button data-t="retro"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg>Prévoir</button>
+  <button data-t="reg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Réglages</button>
+</div></nav>
 <script>
 {
-const START=new Date(2026,10,20),END=new Date(2027,5,30);
-const DEF={qc:0,smin:0,preNov:7000,tkPre:16000,start:0,cai0:0,q1:0,q2:0,we:0,tk:0,sco:0,tr:0,fact:0,mut:0,veh:0,loy:0,sal:0,om:0,prime:0,divF:0,divM:0,plaf:500000,perso:200000};
-const LAB={tkPre:'Tickets déjà achetés au 21 nov (avance)',qc:'Quotidien cible en semaine (0 = calculé)',smin:'Solde minimum visé (0 = jamais à découvert)',preNov:'Quotidien déjà payé par jour (jusqu\'au 30 nov)',start:'Solde de départ au 20 nov (au matin)',cai0:'Déjà mis de côté pour la mutuelle',q1:'Quotidien famille (lun-ven)',q2:'Quotidien perso (lun-ven)',we:'Quotidien week-end (par jour)',tk:'Ticket scolarité (lun, mar, jeu, ven)',sco:'Scolarité (le 7)',tr:'Transport enfants (le 13)',fact:'Factures (le 15)',mut:'Mutuelle (avant le 20)',veh:'Véhicule (le 16)',loy:'Loyer net agence (le 10)',sal:'Salaire net',om:'Orange Money',prime:'Prime de décembre',divF:'Dividende février',divM:'Dividende mai',plaf:'Plafond découvert banque',perso:'Plafond personnel'};
-let st={s:{...DEF},v:{},r:{},e:{}};
-try{const x=JSON.parse(localStorage.getItem('treso-v1')||'null');if(x&&x.s)st={s:{...DEF,...x.s},v:x.v||{},r:x.r||{},e:x.e||{}}}catch(e){}
-try{if(location.hash.startsWith('#cfg=')){const b=location.hash.slice(5).replace(/-/g,'+').replace(/_/g,'/');const c=JSON.parse(decodeURIComponent(escape(atob(b))));st.s={...DEF,...st.s,...c};localStorage.setItem('treso-v1',JSON.stringify(st));history.replaceState(null,'',location.pathname)}}catch(e){}
-try{delete st.s.pre;delete st.s.pre2}catch(e){}
+const Y=2027,REC0=new Date(Y,0,1),END=new Date(Y,11,31),KEY='treso-2027';
+const ALLM=[1,2,3,4,5,6,7,8,9,10,11,12],MS=['J','F','M','A','M','J','J','A','S','O','N','D'];
+const DR=()=>[
+ {id:'sco',l:'Scolarité',a:0,d:5,m:ALLM.slice(),by:{}},
+ {id:'tr',l:'Chauffeur (transport enfants)',a:0,d:13,m:ALLM.slice(),by:{}},
+ {id:'fact',l:'Factures',a:0,d:15,m:ALLM.slice(),by:{}},
+ {id:'mut',l:'Mutuelle (dépôt)',a:0,d:20,m:ALLM.slice(),by:{},mut:true},
+ {id:'veh',l:'Véhicule (mois précédent)',a:0,d:16,m:ALLM.slice(),by:{}},
+ {id:'loy',l:'Loyer (agence)',a:0,d:10,m:ALLM.slice(),by:{}},
+ {id:'om',l:'Orange Money',a:0,d:-5,m:ALLM.slice(),by:{}},
+ {id:'sal',l:'Salaire net',a:0,d:27,m:ALLM.slice(),by:{2:25}}];
+const DEF={debut:'2027-01-01',start:0,esp0:0,espJ:'',cai0:0,q1:0,q2:0,we:0,tk:0,qDeja:0,qDejaJ:'',plaf:300000,perso:200000,seuil:60000,tkM:ALLM.slice(),rtD:'2027-12-31',rtB:0,R:DR(),O:[]};
+const NUM=['start','esp0','cai0','q1','q2','we','tk','qDeja','plaf','perso','seuil','rtB'],DATES=['debut','espJ','qDejaJ','rtD'];
+const LAB={debut:'Date de départ du suivi',start:'Solde du compte au départ (le soir de la veille)',esp0:'Espèces en main au départ',espJ:'Quotidien payé en espèces jusqu\'au (inclus)',cai0:'Déjà mis de côté pour la mutuelle',q1:'Quotidien famille (lun-ven)',q2:'Quotidien perso (lun-ven)',we:'Quotidien week-end (par jour)',tk:'Ticket scolarité (lun, mar, jeu, ven)',qDeja:'Part du quotidien déjà donnée, par jour de semaine',qDejaJ:'… déjà donnée jusqu\'au (inclus)',plaf:'Plafond découvert banque',perso:'Limite personnelle de découvert',seuil:'Alerte quand la marge avant plafond passe sous'};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=t=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(t||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const fix=s=>{s={...DEF,...s};for(const k of NUM)s[k]=+s[k]||0;for(const k of DATES)s[k]=pd(s[k])?s[k]:DEF[k];
+  if(+s.cashDays>0&&!s.espJ){const d=new Date(REC0);d.setDate(d.getDate()+(+s.cashDays)-1);s.espJ=iso(d)}delete s.cashDays;
+  if(!Array.isArray(s.tkM))s.tkM=ALLM.slice();if(!Array.isArray(s.R))s.R=DR();if(!Array.isArray(s.O))s.O=[];
+  s.R.forEach(r=>{r.m=Array.isArray(r.m)?r.m:ALLM.slice();r.by=r.by||{};r.a=+r.a||0;r.d=+r.d||1});s.O.forEach(o=>{o.a=+o.a||0;o.p=['c','e','d'].includes(o.p)?o.p:'c'});return s};
+let st={s:fix({}),v:{},r:{},e:{}};
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.s)st={s:fix(x.s),v:x.v||{},r:x.r||{},e:x.e||{}}}catch(e){}
+try{if(location.hash.startsWith('#cfg=')){const b=location.hash.slice(5).replace(/-/g,'+').replace(/_/g,'/');const c=JSON.parse(decodeURIComponent(escape(atob(b))));st.s=fix({...st.s,...c});localStorage.setItem(KEY,JSON.stringify(st));history.replaceState(null,'',location.pathname)}}catch(e){}
+const START=(()=>{const d=pd(st.s.debut)||new Date(REC0),lo=new Date(2026,0,1);return d>REC0?new Date(REC0):d<lo?lo:d})();
 const days=[];for(let d=new Date(START);d<=END;d.setDate(d.getDate()+1))days.push(new Date(d));
-const JN=['dim','lun','mar','mer','jeu','ven','sam'],MN=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-const F=n=>Math.round(n).toLocaleString('fr-FR')+' F';
-const K=n=>(Math.round(n/1000)).toLocaleString('fr-FR')+'k';
+const JN=['dim','lun','mar','mer','jeu','ven','sam'],MN=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],ML=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+const F=n=>(Math.round(n)<0?'−':'')+Math.abs(Math.round(n)).toLocaleString('fr-FR')+' F';
+const SF=n=>(Math.round(n)>0?'+':'')+F(n);
+const K=n=>(Math.round(n/1000)<0?'−':'')+Math.abs(Math.round(n/1000)).toLocaleString('fr-FR')+'k';
+const cl=n=>Math.round(n)>0?'pos':Math.round(n)<0?'neg':'';
 const longD=d=>JN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];
-const INC=['veh','loy','om','sal','prime','divF','divM'];
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const isME=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getDate()===1;
+function dayOf(r,y,m){const last=new Date(y,m,0).getDate();let d=r.by&&r.by[m]!=null&&r.by[m]!==''?+r.by[m]:+r.d;if(d<=0)d=last+d;return Math.max(1,Math.min(d,last))}
+const mutR=()=>st.s.R.find(r=>r.mut&&r.a);
+const useEsp=()=>{const s=st.s;return !!(s.esp0||s.espJ||s.O.some(o=>o.a&&o.p!=='c'))};
+const espNow=()=>{const s=st.s;if(!useEsp())return false;const t=iso(PRE?START:todayD),lim=new Date((PRE?START:todayD).getTime()+30*864e5);return (s.espJ&&t<=s.espJ)||s.O.some(o=>o.a&&o.p!=='c'&&o.d>=t&&pd(o.d)<=lim)};
 function plan(d,s){
-  const y=d.getFullYear(),m=d.getMonth(),dd=d.getDate(),wd=d.getDay(),last=new Date(y,m+1,0).getDate(),L=[];
-  const nov=y===2026&&m===10,dec=y===2026&&m===11;
-  if(wd===0||wd===6)L.push({k:'quot',l:'Quotidien week-end',a:-s.we});else L.push({k:'quot',l:'Quotidien famille + perso',a:-(s.q1+s.q2)});
-  const pp=nov?(s.preNov||0):0;
-  if(pp){L[0].a=Math.min(0,L[0].a+pp);L[0].l+=` (${(pp/1000).toLocaleString('fr-FR')}k déjà payés)`}
-  if([1,2,4,5].includes(wd))L.push({k:'tk',l:'Ticket scolarité',a:-s.tk});
-  if(!nov){
-    if(dd===7)L.push({k:'sco',l:'Scolarité',a:-s.sco});
-    if(dd===10&&!dec)L.push({k:'loy',l:'Loyer (agence)',a:s.loy});
-    if(dd===13&&!dec)L.push({k:'tr',l:'Transport enfants',a:-s.tr});
-    if(dd===15)L.push({k:'fact',l:'Factures',a:-s.fact});
-    if(dd===16)L.push({k:'veh',l:'Véhicule (mois précédent)',a:s.veh});
-    if(dd===20)L.push({k:'dep',l:'Dépôt mutuelle',a:-s.mut});
-  }
-  if(dd===last-5)L.push({k:'om',l:'Orange Money (pour le mois suivant)',a:s.om});
-  if(dd===(dec?17:m===1?25:27))L.push({k:'sal',l:'Salaire (pour le mois suivant)',a:s.sal});
-  if(dec&&dd===30)L.push({k:'prime',l:'Prime de décembre',a:s.prime});
-  if(y===2027&&m===1&&dd===28)L.push({k:'divF',l:'Dividende février',a:s.divF});
-  if(y===2027&&m===4&&dd===31)L.push({k:'divM',l:'Dividende mai',a:s.divM});
+  const L=[],wd=d.getDay(),m=d.getMonth()+1,id=iso(d),y27=d>=REC0,p=s.espJ&&id<=s.espJ?'e':'c',we=wd===0||wd===6;
+  const qd=!we&&s.qDeja&&s.qDejaJ&&id<=s.qDejaJ?Math.min(s.qDeja,s.q1+s.q2):0;
+  const qa=we?s.we:s.q1+s.q2-qd;
+  if(qa)L.push({k:'quot',l:we?'Quotidien week-end':'Quotidien famille + perso'+(qd?` (${F(qd)} déjà donnés)`:''),a:-qa,p,auto:1});
+  if(y27&&s.tk&&[1,2,4,5].includes(wd)&&s.tkM.includes(m))L.push({k:'tk',l:'Tickets scolarité',a:-s.tk,p,auto:1});
+  if(y27)for(const r of s.R)if(r.a&&r.m.includes(m)&&d.getDate()===dayOf(r,d.getFullYear(),m))L.push({k:r.id,l:r.l,a:r.a,inc:r.a>0,mut:!!r.mut,c:!!r.c,p:'c',sch:1});
+  for(const o of s.O)if(o.a&&o.d===id){if(o.p==='d')L.push({k:o.id,l:o.l,a:Math.abs(o.a),dep:1,c:!!o.c,sch:1});else L.push({k:o.id,l:o.l,a:o.a,inc:o.a>0,c:!!o.c,p:o.p,sch:1})}
   return L;
 }
-function due20(d){const t=new Date(d.getFullYear(),d.getMonth(),20);if(d.getDate()>=20)t.setMonth(t.getMonth()+1);return t}
+function nextMut(d){const r=mutR();if(!r)return null;for(let k=0;k<14;k++){const t0=new Date(d.getFullYear(),d.getMonth()+k,1),y=t0.getFullYear(),mm=t0.getMonth()+1,t=new Date(y,mm-1,dayOf(r,y,mm));if(t>=REC0&&r.m.includes(mm)&&t>d)return t}return null}
 function mondaysBefore(d,t){let n=0;for(const x=new Date(d);x<t;x.setDate(x.getDate()+1))if(x.getDay()===1)n++;return n}
 function sim(o){
-  const s=st.s,out=[];let bal=o.bal,cai=o.cai;const cr={quot:0,tk:0,...(o.cr||{})};
-  const RB={},RS={};if(o.real)for(const [id,l] of Object.entries(st.e||{}))for(const r of l){RB[r.d]=(RB[r.d]||0)+r.a;RS[id]=(RS[id]||0)+r.a}
-  for(let i=o.from;i<days.length;i++){
-    const d=days[i],id0=iso(d),items=plan(d,s);
-    bal+=RB[id0]||0;
-    if(id0==='2026-11-21'&&o.from===0)cr.tk+=s.tkPre||0;
-    if(o.q!=null&&d.getDay()>0&&d.getDay()<6)items[0].a=-o.q;
-    let envP=0;
-    if(d.getDay()===1&&d.getDate()!==20){const t=due20(d),n=mondaysBefore(d,t);envP=n?Math.ceil(Math.max(0,s.mut-cai)/n/1000)*1000:0}
-    items.push({k:'env',l:'Envoi caisse mutuelle',a:-envP,env:true});
-    items.push({k:'aut',l:'Autre dépense imprévue',a:0});
-    let nOk=0,nTot=0;
+  const s=st.s,out=[],mr=mutR();let bal=o.bal,cai=o.cai,esp=o.esp;
+  const PK={};for(const x of s.O)PK[x.id]=x.p;
+  const RB={},RE={},RS={};if(o.real)for(const [id,l] of Object.entries(st.e||{}))for(const r of l){const T=PK[id.split(':')[1]]==='e'?RE:RB;T[r.d]=(T[r.d]||0)+r.a;RS[id]=(RS[id]||0)+r.a}
+  const last=o.to!=null?Math.min(o.to,days.length-1):days.length-1;
+  for(let i=o.from;i<=last;i++){
+    const d=days[i],id0=iso(d),items=plan(d,s),rb=RB[id0]||0,re=RE[id0]||0;
+    bal+=rb;esp+=re;
+    if(mr&&d>=new Date(REC0.getTime()-35*864e5)){let envP=0;if(d.getDay()===1&&!items.some(x=>x.mut)){const t=nextMut(d),n=t?mondaysBefore(d,t):0;envP=n?Math.ceil(Math.max(0,Math.abs(mr.a)-cai)/n/1000)*1000:0}
+      if(envP)items.push({k:'env',l:'Mettre de côté pour la mutuelle',a:-envP,env:true,auto:1})}
+    items.push({k:'aut',l:'Autre dépense imprévue',a:0,p:s.espJ&&id0<=s.espJ?'e':'c'});
+    let nOk=0,nTot=0,inT=rb,outT=0,eIn=re,eOut=0;
     for(const it of items){
-      const v=o.real&&st.v[id0+':'+it.k];it.ok=!!(v&&v.ok);
-      if(INC.includes(it.k)){it.P=it.a;it.rec=RS[id0+':'+it.k]||0;it.a=Math.max(0,it.P-it.rec)}
-      if(it.k in cr){const need=Math.abs(it.a),cov=Math.min(cr[it.k],need);cr[it.k]-=cov;it.cov=cov;it.a=-(need-cov)}
-      it.eff=it.ok?Math.sign(it.a||(it.k==='veh'||it.k==='loy'||it.k==='om'||it.k==='sal'?1:-1))*Math.abs(v.a):it.a;
-      if(it.k in cr){if(it.ok)cr[it.k]+=Math.max(0,Math.abs(it.eff)-Math.abs(it.a));it.cr=cr[it.k]}
-      if(it.a!==0||it.ok){nTot++;if(it.ok)nOk++}
+      const v=o.real&&st.v[id0+':'+it.k];it.ok=!!(v&&v.ok&&!it.auto);
+      if(it.inc){it.P=it.a;it.rec=RS[id0+':'+it.k]||0;it.a=Math.max(0,it.P-it.rec)}
+      it.eff=it.ok?((it.inc||it.dep)?1:-1)*Math.abs(v.a):it.a;
+      if(!it.auto&&(it.a!==0||it.ok)){nTot++;if(it.ok)nOk++}
       if(it.env)cai+=-it.eff;
-      else{bal+=it.eff;if(it.k==='dep')cai=Math.max(0,cai+it.eff)}
+      else if(it.dep){esp-=it.eff;bal+=it.eff;eOut-=it.eff;inT+=it.eff}
+      else if(it.p==='e'){esp+=it.eff;if(it.eff>0)eIn+=it.eff;else eOut+=it.eff}
+      else{bal+=it.eff;if(it.eff>0)inT+=it.eff;else outT+=it.eff;if(it.mut)cai=Math.max(0,cai+it.eff)}
     }
     const rel=o.real?st.r[id0]:null;if(rel!=null&&rel!=='')bal=+rel;
-    out.push({d,items,bal,cai,nOk,nTot,rel,cr:{...cr}});
+    out.push({d,i,items,bal,esp,cai,nOk,nTot,rel,inT,outT,eIn,eOut});
   }
   return out;
 }
-let res=[],sel=0;
-const now=new Date(),todayD=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let res=[],sel=0,openInc=null;
+const now=new Date(),todayD=new Date(now.getFullYear(),now.getMonth(),now.getDate()),PRE=todayD<START;
 const tIdx=Math.max(0,Math.min(days.length-1,Math.round((todayD-START)/864e5)));
 sel=tIdx;
 const HZ=30;
-function maxQ(lim,hz){
-  const b=res[tIdx];let lo=0,hi=60000,best=null;
-  if(tIdx>=days.length-1)return null;
-  for(let q=hi;q>=lo;q-=500){let r=sim({from:tIdx+1,bal:b.bal,cai:b.cai,cr:b.cr,q,real:false});if(hz)r=r.slice(0,hz);if(Math.min(...r.map(x=>x.bal))>=-lim){best=q;break}}
-  return best;
-}
+const meIdx=i=>{const d=days[i];return Math.min(days.length-1,Math.round((new Date(d.getFullYear(),d.getMonth()+1,0)-START)/864e5))};
+function monthEnds(){const L=[];let c=null;for(const x of res){const k=x.d.getFullYear()*12+x.d.getMonth();if(!c||c.k!==k){c={k,m:x.d.getMonth(),y:x.d.getFullYear(),a:[]};L.push(c)}c.a.push(x)}L.forEach(c=>c.end=c.a[c.a.length-1]);return L}
+const mLab=x=>ML[x.m]+(x.y!==Y?' '+x.y:'');
+const sg=it=>it.inc||it.dep?'+':'−';
+const conf=c=>c?'<span class="tag">à confirmer</span>':'';
+const potT=it=>it.dep?' <small>espèces → compte</small>':it.p==='e'?' <small>en espèces</small>':'';
+function computeRes(){const s=st.s;res=sim({from:0,bal:s.start,esp:s.esp0,cai:s.cai0,real:true})}
+const fut=(n)=>res.slice(PRE?0:tIdx+1,(PRE?0:tIdx+1)+(n||HZ));
 function draw(){
-  const s=document.getElementById('chart'),W=s.clientWidth,H=s.clientHeight;if(!W||!res.length)return;
-  const P={l:W<520?8:52,r:14,t:18,b:28},vals=res.map(x=>x.bal),mn=Math.min(...vals,-st.s.plaf*1.1),mx=Math.max(...vals,0)*1.05;
-  const X=i=>P.l+i*(W-P.l-P.r)/(res.length-1),Y=v=>P.t+(mx-v)*(H-P.t-P.b)/(mx-mn);
-  let path=res.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(x.bal).toFixed(1)).join('');
-  const area=path+`L${X(res.length-1)} ${Y(0)}L${X(0)} ${Y(0)}Z`;
-  let g='';
-  for(let v=Math.ceil(mn/500000)*500000;v<=mx;v+=500000){if(W>=520)g+=`<text x="${P.l-6}" y="${Y(v)+4}" text-anchor="end">${K(v)}</text>`;g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>`}
+  const s=document.getElementById('chart');if(!s)return;const W=s.clientWidth,H=s.clientHeight;if(!W||!res.length)return;
+  const P={l:W<520?8:52,r:14,t:18,b:28},vals=res.map(x=>x.bal),mn=Math.min(...vals,-st.s.plaf*1.1),mx=Math.max(Math.max(...vals,0)*1.05,100000);
+  const X=i=>P.l+i*(W-P.l-P.r)/(res.length-1),Y2=v=>P.t+(mx-v)*(H-P.t-P.b)/(mx-mn);
+  const path=res.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y2(x.bal).toFixed(1)).join('');
+  const area=path+`L${X(res.length-1)} ${Y2(0)}L${X(0)} ${Y2(0)}Z`,stp=(mx-mn)>4e6?1e6:5e5;
+  let g='';for(let v=Math.ceil(mn/stp)*stp;v<=mx;v+=stp){if(W>=520)g+=`<text x="${P.l-6}" y="${Y2(v)+4}" text-anchor="end">${K(v)}</text>`;g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y2(v)}" y2="${Y2(v)}" stroke="var(--line)"/>`}
   let mt='';res.forEach((x,i)=>{if(x.d.getDate()===1&&(W>=520||x.d.getMonth()%2===0))mt+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${MN[x.d.getMonth()]}</text>`});
-  const lo=res.reduce((a,x,i)=>x.bal<res[a].bal?i:a,0),lx=X(lo),ly=Y(res[lo].bal);
-  s.innerHTML=`<defs><clipPath id="cn"><rect x="0" y="${Y(0)}" width="${W}" height="${H}"/></clipPath><clipPath id="cp"><rect x="0" y="0" width="${W}" height="${Y(0)}"/></clipPath></defs>${g}
+  const lo=res.reduce((a,x,i)=>x.bal<res[a].bal?i:a,0),lx=X(lo),ly=Y2(res[lo].bal);
+  s.innerHTML=`<defs><clipPath id="cn"><rect x="0" y="${Y2(0)}" width="${W}" height="${H}"/></clipPath><clipPath id="cp"><rect x="0" y="0" width="${W}" height="${Y2(0)}"/></clipPath></defs>${g}
   <path d="${area}" fill="var(--blue)" opacity=".14" clip-path="url(#cp)"/><path d="${area}" fill="var(--red)" opacity=".16" clip-path="url(#cn)"/>
-  <line x1="${P.l}" x2="${W-P.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink)" stroke-width="1.5"/>
-  <line x1="${P.l}" x2="${W-P.r}" y1="${Y(-st.s.plaf)}" y2="${Y(-st.s.plaf)}" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 5"/>
-  <text x="${P.l+6}" y="${Y(-st.s.plaf)+16}" text-anchor="start" style="fill:var(--red)">plafond −${K(st.s.plaf)}</text>
+  <line x1="${P.l}" x2="${W-P.r}" y1="${Y2(0)}" y2="${Y2(0)}" stroke="var(--ink)" stroke-width="1.5"/>
+  <line x1="${P.l}" x2="${W-P.r}" y1="${Y2(-st.s.plaf)}" y2="${Y2(-st.s.plaf)}" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="${P.l+6}" y="${Y2(-st.s.plaf)+16}" style="fill:var(--red)">plafond ${K(-st.s.plaf)}</text>
   <path d="${path}" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round" clip-path="url(#cp)"/>
   <path d="${path}" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round" clip-path="url(#cn)"/>
   <line x1="${X(tIdx)}" x2="${X(tIdx)}" y1="${P.t}" y2="${H-P.b}" stroke="var(--ink)" stroke-dasharray="2 4"/>
-  <text x="${X(tIdx)+6}" y="${P.t+10}">aujourd'hui</text>
-  ${sel!==tIdx?`<circle cx="${X(sel)}" cy="${Y(res[sel].bal)}" r="6" fill="var(--bg)" stroke="var(--blue)" stroke-width="3"/>`:''}
+  <text x="${X(tIdx)+6}" y="${P.t+10}">${PRE?'départ':'aujourd\'hui'}</text>
   <circle cx="${lx}" cy="${ly}" r="5" fill="var(--red)"/>
   <text x="${lx+(lx>W/2?-10:10)}" y="${Math.min(ly+20,H-P.b-6)}" text-anchor="${lx>W/2?'end':'start'}" style="fill:var(--ink)">plus bas ${K(res[lo].bal)} le ${res[lo].d.getDate()} ${MN[res[lo].d.getMonth()]}</text>${mt}`;
 }
-const fig=document.getElementById('fig');const ro=new ResizeObserver(draw);ro.observe(fig);
-const VIEW={v:(()=>{try{return localStorage.getItem('treso-view')||'al'}catch(e){return 'al'}})()};
-function render(){TQ=null;
-  const s=st.s;res=sim({from:0,bal:s.start,cai:s.cai0,real:true});
-  const b=res[tIdx],fut=res.slice(tIdx),lo=fut.reduce((a,x)=>x.bal<a.bal?x:a,fut[0]);
-  const over=fut.filter(x=>x.bal<-s.plaf).length,cls=v=>v<-s.plaf?'neg':v<0?'warn':'pos';
-  document.getElementById('kpis').innerHTML=[
-    [K(b.bal),'Solde prévu ce soir',cls(b.bal)],
-    [K(b.bal-b.cai),'Disponible hors mutuelle',cls(b.bal-b.cai)],
-    [K(lo.bal),'Point le plus bas, le '+lo.d.getDate()+' '+MN[lo.d.getMonth()],cls(lo.bal)],
-    [over+' j','Au-delà du plafond d\'ici fin juin',over?'neg':'pos']
-  ].map(k=>`<div class="kpi"><b class="${k[2]}">${k[0]}</b><span>${k[1]}</span></div>`).join('');
-  document.getElementById('headline').textContent=over?`Au rythme actuel, le plafond est dépassé ${over} jours d'ici fin juin`:'Au rythme actuel, tu restes sous le plafond jusqu\'au 30 juin';
-  const r=res[sel],d=r.d;
-  document.getElementById('dayTitle').textContent=longD(d)+(sel===tIdx&&iso(d)===iso(todayD)?' (aujourd\'hui)':'');
-  let sh='';const w0=Math.max(0,Math.min(days.length-7,sel-3));
-  for(let i=w0;i<w0+7;i++){const x=res[i];sh+=`<button class="st${i===sel?' sel':''}" data-i="${i}">${JN[x.d.getDay()]} ${x.d.getDate()}<i class="${x.nOk&&x.nOk>=x.nTot?'full':x.nOk?'part':''}"></i></button>`}
-  document.getElementById('strip').innerHTML=sh;
-  document.getElementById('rows').innerHTML=r.items.map(it=>{
-    const id=iso(d)+':'+it.k,v=st.v[id],inc=it.a>0||['veh','loy','om','sal','prime','divF','divM'].includes(it.k);
-    const amt=v&&v.ok?v.a:Math.abs(it.a);
-    return `<div class="row${it.ok?' done':''}${inc?' in':''}${it.env?' env':''}"><input class="ck" type="checkbox" id="c-${it.k}" data-k="${it.k}" data-p="${Math.abs(it.a)}" ${it.ok?'checked':''} aria-label="Fait"><div><label for="c-${it.k}">${inc?'+ ':''}${it.l}</label><small>${it.rec?`Prévu ${F(it.P)} · déjà reçu ${F(it.rec)} · reste `:'Prévu '}${F(Math.abs(it.a))}${it.cov?` · ${F(it.cov)} déjà donné à l'avance`:''}${it.cr?` · <b>avance restante ${F(it.cr)}</b>`:''}</small></div><input type="number" inputmode="numeric" id="a-${it.k}" data-k="${it.k}" value="${amt}" aria-label="Montant réel"></div>`}).join('');
-  document.getElementById('dayBal').innerHTML=`Solde ce soir : <b class="${cls(r.bal)}">${F(r.bal)}</b>`;
-  document.getElementById('relIn').value=st.r[iso(d)]??'';
-  const q1=maxQ(s.plaf),q2=maxQ(s.perso),q3=maxQ(0),cur=s.q1+s.q2;
-  const line=(t,q)=>`<tr><td>${t}</td><td class="n">${q==null?'impossible':F(q)}</td></tr>`;
-  document.getElementById('retro').innerHTML=`<p style="margin:0 0 6px">Quotidien maximum en semaine (famille + perso), à partir de demain, pour tenir jusqu'au 30 juin :</p>
-  <div class="scroll"><table><tr><th>Objectif</th><th class="n">Par jour</th></tr>${line('Rester sous le plafond ('+K(s.plaf)+')',q1)}${line('Rester sous '+K(s.perso)+' de découvert',q2)}${line('Ne jamais être à découvert',q3)}<tr><td>Ton rythme actuel</td><td class="n"><b>${F(cur)}</b></td></tr></table></div>
-  <p class="note">${q1!=null&&cur>q1?`Il faut réduire de ${F(cur-q1)} par jour en semaine pour éviter le dépassement.`:'Ton rythme actuel tient sous le plafond.'} Week-end compté à ${F(s.we)}, tickets en plus.</p>`;
-  const t=due20(days[tIdx]),need=Math.max(0,s.mut-b.cai),nm=mondaysBefore(new Date(days[tIdx].getTime()+864e5),t),dl=Math.round((t-days[tIdx])/864e5);
-  document.getElementById('mut').innerHTML=`<div class="big">${K(b.cai)} <span style="font-size:16px;color:var(--mute)">/ ${K(s.mut)}</span></div><div class="meter"><div style="width:${Math.min(100,b.cai/s.mut*100)}%"></div></div>
-  <p style="margin:6px 0 0">Dépôt du ${t.getDate()} ${MN[t.getMonth()]} dans ${dl} jours. Reste à mettre de côté : <b>${F(need)}</b>${need?`, soit <b>${F(Math.ceil(need/Math.max(1,nm)/1000)*1000)}</b> par lundi (${nm} lundi${nm>1?'s':''}) ou <b>${F(Math.ceil(need/Math.max(1,dl)/500)*500)}</b> par jour.`:'. Tout est prêt.'}</p>`;
-  const nx=[];for(let i=tIdx+1;i<res.length&&nx.length<6;i++)for(const it of res[i].items)if(!['quot','tk','env','aut'].includes(it.k)&&nx.length<6)nx.push([res[i].d,it]);
-  document.getElementById('next5').innerHTML='<tr><th>Date</th><th>Échéance</th><th class="n">Montant</th></tr>'+nx.map(([d,it])=>`<tr><td>${d.getDate()} ${MN[d.getMonth()]}</td><td>${it.l}</td><td class="n ${it.a>0?'pos':''}">${it.a>0?'+':'−'}${K(Math.abs(it.a))}</td></tr>`).join('');
-  renderView();
-}
-
-function stat(v){const s=st.s;return v<-s.plaf?'🔴':v<-s.perso?'🟠':v<0?'🟡':'🟢'}
-function sgn(v){return (v>0?'+':v<0?'−':'')+K(Math.abs(v))}
+function lvl(bal){const s=st.s,mg=bal+s.plaf;return bal<-s.plaf||mg<s.seuil?'r':bal<0?'o':'g'}
 function alerts(){
-  const s=st.s,A=[],b=res[tIdx],P=sim({from:0,bal:s.start,cai:s.cai0,real:false});
-  const add=(lv,t,sm)=>A.push({lv,t,sm});
-  // jours non validés
-  const nv=[];for(let i=0;i<tIdx;i++)if(res[i].nTot>res[i].nOk)nv.push(res[i].d);
-  if(nv.length)add('o',`${nv.length} jour${nv.length>1?'s':''} pas encore validé${nv.length>1?'s':''}`,'Le calcul suppose que tout s\'est passé comme prévu : '+nv.slice(-4).map(longD).join(', ')+'.');
-  const td=res[tIdx];if(td.nTot>td.nOk)add('i',`Ce soir : ${td.nTot-td.nOk} ligne${td.nTot-td.nOk>1?'s':''} à valider`,'Coche ce qui a été fait et corrige les montants.');
-  // découvert à venir : 30 jours seulement
-  const fut=res.slice(tIdx+1,tIdx+1+HZ),f0=fut.find(x=>x.bal<0),f1=fut.find(x=>x.bal<-s.perso),f2=fut.find(x=>x.bal<-s.plaf);
-  if(b.bal<-s.plaf)add('r','Tu es au-delà du plafond de découvert','Solde prévu ce soir : '+F(b.bal)+'. Suis le plan d\'action ci-dessus.');
-  else if(b.bal<0)add('o','Tu es à découvert ce soir',`Solde prévu : ${F(b.bal)}.`);
-  if(f2)add('r',`Plafond de ${K(s.plaf)} dépassé le ${longD(f2.d)}`,`Dans ${Math.round((f2.d-days[tIdx])/864e5)} jours, au rythme actuel.`);
-  else if(f1)add('o',`Découvert de plus de ${K(s.perso)} le ${longD(f1.d)}`,'Sous le plafond de la banque, mais au-delà de ta limite personnelle.');
-  else if(f0)add('i',`Passage à découvert le ${longD(f0.d)}`,'Il reste sous ta limite personnelle : usage normal du découvert.');
-  else add('g','Pas de découvert dans les 30 prochains jours','Continue à valider chaque jour pour que ça reste vrai.');
-  // dérive sur 7 jours
-  let act=0,nd=0,n=0;const i0=Math.max(0,tIdx-6),c0=i0>0?res[i0-1].cr:{quot:0,tk:0};
-  for(let i=i0;i<=tIdx;i++)for(const it of res[i].items)if(['quot','tk','aut'].includes(it.k)&&it.ok){act+=-it.eff;nd+=Math.abs(it.a)+(it.cov||0);n++}
-  const dc=(res[tIdx].cr.quot+res[tIdx].cr.tk)-(c0.quot+c0.tk),dr=act-dc-nd;
-  if(n){if(dr>1000)add('o',`Dérive : ${F(dr)} de plus que prévu sur 7 jours`,'Quotidien, tickets et imprévus validés, hors avances. Rattrape-le dans les jours qui viennent.');
-    else if(dr<-1000)add('g',`Bravo : ${F(-dr)} d'économie sur 7 jours`,'Par rapport au prévu, hors avances.');}
+  const s=st.s,A=[],b=res[tIdx],add=(lv,t,sm)=>A.push({lv,t,sm});
+  const late=[];for(let i=0;i<(PRE?0:tIdx);i++)for(const it of res[i].items)if(it.sch&&!it.ok&&it.a)late.push([res[i].d,it]);
+  if(late.length)add('o',`${late.length} échéance${late.length>1?'s':''} passée${late.length>1?'s':''} pas encore confirmée${late.length>1?'s':''}`,'Le calcul suppose qu\'elles ont eu lieu comme prévu : '+late.slice(-3).map(([d,it])=>esc(it.l)+' ('+d.getDate()+' '+MN[d.getMonth()]+')').join(', ')+'.');
+  const F30=fut(),f2=F30.find(x=>x.bal<-s.plaf),fl=F30.find(x=>x.bal+s.plaf<s.seuil),mn=F30.length?F30.reduce((a,x)=>x.bal<a.bal?x:a,F30[0]):null;
+  if(!PRE&&b.bal<-s.plaf)add('r','Ton compte est au-delà du plafond',`Solde prévu ce soir ${F(b.bal)}, soit ${F(-s.plaf-b.bal)} de trop.`);
+  if(f2){let j=F30.indexOf(f2);while(j+1<F30.length&&F30[j+1].bal<-s.plaf)j++;const z=F30[j],wl=F30.slice(F30.indexOf(f2),j+1).reduce((a,x)=>x.bal<a.bal?x:a,f2);add('r',f2===z?`Plafond dépassé le ${longD(f2.d)}`:`Au-delà du plafond du ${longD(f2.d)} au ${longD(z.d)}`,`Jusqu'à ${F(-s.plaf-wl.bal)} de trop, le ${longD(wl.d)}. Il faut une rentrée en plus ou décaler une échéance pour l'éviter.`)}
+  else if(fl)add('o',`Marge sous ${F(s.seuil)} le ${longD(fl.d)}`,`Il ne restera que ${F(fl.bal+s.plaf)} avant le plafond.`);
+  else if(F30.length)add('g','Pas de dépassement du plafond dans les 30 jours','Continue à confirmer tes échéances pour que ça reste vrai.');
+  for(const x of monthEnds().filter(x=>x.end.i>=tIdx).slice(0,2))if(x.end.bal<0)add('r',`Fin ${MN[x.m]} sous 0 : il manque ${F(-x.end.bal)}`,'La banque veut le compte à 0 ou plus à chaque fin de mois. Le détail est dans l\'onglet Prévoir.');
+  if(espNow()){const fe=[b,...F30].find(x=>x.esp<0);if(fe)add('r',`Espèces sous 0 le ${longD(fe.d)}`,`Il manquera ${F(-fe.esp)} en espèces ce jour-là, avec le quotidien compté automatiquement.`)}
+  const mr=mutR(),t=nextMut(days[tIdx]);
+  if(mr&&t){const need=Math.max(0,Math.abs(mr.a)-b.cai),dl=Math.round((t-(PRE?todayD:days[tIdx]))/864e5);
+    if(need&&dl<=7)add('o',`Mutuelle le ${t.getDate()} ${MN[t.getMonth()]} : il manque ${F(need)} dans la caisse`,'Le véhicule arrive au plus tard le 16 : vérifie qu\'il est bien payé.');}
+  const nc=[...s.R.filter(r=>r.c&&r.a),...s.O.filter(o=>o.c&&o.a)].length;if(nc)add('o',`${nc} montant${nc>1?'s':''} encore à confirmer`,'Ils sont marqués « à confirmer » dans Réglages : corrige-les dès que tu as l\'info.');
+  for(const x of fut(5))for(const it of x.items){if(['sal','om'].includes(it.k))add('i',`${it.l} attendu le ${longD(x.d)}`,'Cet argent sert au mois suivant : ne le dépense pas avant le 1er.')}
   let imp=0;for(let i=Math.max(0,tIdx-29);i<=tIdx;i++)for(const it of res[i].items)if(it.k==='aut'&&it.ok)imp+=-it.eff;
-  if(imp>0)add(imp>50000?'o':'i',`Imprévus sur 30 jours : ${F(imp)}`,'Si ça revient souvent, ajoute-les à ton quotidien prévu dans Réglages.');
-  // mutuelle
-  const t=due20(days[tIdx]),gap=P[tIdx].cai-b.cai,need=Math.max(0,s.mut-b.cai),dl=Math.round((t-days[tIdx])/864e5);
-  if(s.mut){if(gap>1000)add('o',`Caisse mutuelle en retard de ${F(gap)}`,`Il manque ${F(need)} pour le dépôt du ${t.getDate()} ${MN[t.getMonth()]} (dans ${dl} jours).`);
-    else if(need&&dl<=5)add('o',`Dépôt mutuelle dans ${dl} jours : il manque ${F(need)}`,'Le véhicule arrive au plus tard le 16 : vérifie qu\'il est bien payé.');
-    else if(!need)add('g','Caisse mutuelle prête',`${F(b.cai)} de côté pour le ${t.getDate()} ${MN[t.getMonth()]}.`);}
-  // échéances proches et argent du mois suivant
-  for(let i=tIdx+1;i<res.length&&i<=tIdx+5;i++)for(const it of res[i].items){
-    if(['sco','tr','fact'].includes(it.k))add('i',`${it.l} : ${F(-it.a)} le ${longD(res[i].d)}`,'Garde ce montant de côté dès maintenant.');
-    if(['sal','om'].includes(it.k))add('i',`${it.l.split(' (')[0]} attendu le ${longD(res[i].d)}`,'Cet argent sert au mois suivant : ne le dépense pas avant le 1er.');}
-  // avances
-  const cr=b.cr;if(cr.quot||cr.tk)add('i',`Avance en cours : ${F(cr.quot+cr.tk)}`,'Elle couvre automatiquement les prochains jours.');
-  // relevé réel
-  const rk=Object.keys(st.r).filter(k=>k<=iso(days[tIdx])).sort().pop();
-  if(!rk||(days[tIdx]-new Date(rk))/864e5>7)add('i','Saisis ton solde réel ce soir',rk?'Dernier relevé le '+rk.split('-').reverse().join('/')+'. Un relevé par semaine garde les calculs justes.':'Aucun relevé pour l\'instant. Un relevé par semaine garde les calculs justes.');
-  tipsFor(add);
-  const ord={r:0,o:1,i:2,g:3};return A.sort((a,b)=>ord[a.lv]-ord[b.lv]);
+  if(imp>0)add(imp>50000?'o':'i',`Imprévus sur 30 jours : ${F(imp)}`,'Si ça revient souvent, ajoute-les au quotidien dans Réglages.');
+  if(!PRE){const rk=Object.keys(st.r).filter(k=>k<=iso(days[tIdx])).sort().pop();
+    if(!rk||(days[tIdx]-pd(rk))/864e5>7)add('i','Saisis ton solde réel une fois par semaine','Dans « Ma journée » : il remplace le calcul à partir de ce jour et garde les chiffres justes.');}
+  const ord={r:0,o:1,i:2,g:3};return A.sort((a,c)=>ord[a.lv]-ord[c.lv]);
 }
-function renderView(){
-  const v=VIEW.v,el=document.getElementById('view'),fg=document.getElementById('fig'),s=st.s;
-  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));
-  fg.hidden=v!=='courbe';el.hidden=v==='courbe';
-  if(v==='courbe'){draw();return}
-  const L={r:'Alerte',o:'Attention',i:'Info',g:'Bien'};
-  if(v==='al'){el.innerHTML=capHTML()+planHTML()+objHTML()+incomesHTML()+'<h2>Alertes et conseils</h2><div class="al">'+alerts().map(a=>`<div class="alt"><span class="b ${a.lv}">${L[a.lv]}</span><div><p><b>${a.t}</b></p><small>${a.sm}</small></div></div>`).join('')+'</div>';return}
-  if(v==='j10'){let h='<div class="scroll"><table><tr><th>Jour</th><th>Mouvements</th><th class="n">Solde soir</th></tr>';
-    for(let i=tIdx;i<Math.min(res.length,tIdx+10);i++){const x=res[i],mv=x.items.filter(it=>!['quot','tk','aut'].includes(it.k)&&it.a!==0).map(it=>`${it.a>0?'+':'−'}${it.l.split(' (')[0]} ${K(Math.abs(it.a))}`);
-      h+=`<tr><td>${JN[x.d.getDay()]} ${x.d.getDate()}</td><td>${mv.length?mv.join('<br>'):'<span class="note">Quotidien seulement</span>'}</td><td class="n">${stat(x.bal)} ${K(x.bal)}</td></tr>`}
-    el.innerHTML=h+'</table></div>';return}
-  const grp=v==='sem'?(x=>{const m=new Date(x.d);m.setDate(m.getDate()-((m.getDay()+6)%7));return iso(m)}):(x=>x.d.getFullYear()+'-'+x.d.getMonth());
-  const G=new Map();res.slice(tIdx).forEach(x=>{const k=grp(x);if(!G.has(k))G.set(k,[]);G.get(k).push(x)});
-  let h=`<div class="scroll"><table><tr><th>${v==='sem'?'Semaine':'Mois'}</th><th class="n">Plus bas</th><th class="n">${v==='sem'?'Fin sem.':'Fin mois'}</th><th class="n">Statut</th></tr>`;
-  for(const [k,a] of G){const lo=a.reduce((m,x)=>x.bal<m.bal?x:m,a[0]),f=a[0].d,l=a[a.length-1].d;
-    const lab=v==='sem'?`${f.getDate()} ${MN[f.getMonth()]} – ${l.getDate()} ${MN[l.getMonth()]}`:MN[f.getMonth()]+' '+f.getFullYear();
-    h+=`<tr><td>${lab}</td><td class="n">${K(lo.bal)}<br><span class="note">le ${lo.d.getDate()}</span></td><td class="n">${K(a[a.length-1].bal)}</td><td class="n">${stat(lo.bal)}</td></tr>`}
-  el.innerHTML=h+'</table></div><p class="note">🟢 positif · 🟡 découvert léger · 🟠 au-delà de '+K(s.perso)+' · 🔴 au-delà du plafond</p>';
+const UI={t:(()=>{try{return localStorage.getItem('treso-tab-2027')||'home'}catch(e){return 'home'}})(),jv:'jours',m:null};
+const main=document.getElementById('main');
+const empty=()=>!st.s.R.some(r=>r.a)&&!st.s.q1&&!st.s.O.some(o=>o.a);
+const dIn=d=>{const n=Math.round((d-todayD)/864e5);return n<0?'en retard de '+(-n)+' j':n===0?'aujourd\'hui':n===1?'demain':'dans '+n+' jours'};
+function upcoming(inc,n){const L=[],i0=PRE?0:tIdx+1;for(let i=i0;i<res.length&&L.length<n;i++)for(const it of res[i].items){if(L.length>=n)break;if(!it.sch||it.ok)continue;if(inc&&it.inc&&it.a>0)L.push({x:res[i],it});if(!inc&&((!it.inc&&it.a<0)||it.dep))L.push({x:res[i],it})}return L}
+function toConfirm(){const L=[];if(PRE)return L;for(let i=0;i<=tIdx;i++)for(const it of res[i].items)if(it.sch&&!it.ok&&it.a)L.push({x:res[i],it});return L}
+function liDue(o,mode){const d=o.x.d,it=o.it,id=iso(d)+':'+it.k,amt=it.dep?'−'+F(it.a)+'':(it.inc?'+':'')+F(it.a);
+  const btn=mode==='conf'?`<br><button class="sm pri" data-cf="${id}" data-amt="${Math.abs(it.a)}" style="margin-top:4px">${it.inc?'Reçu':it.dep?'Fait':'Payé'}</button>`:mode==='inc'?`<br><button class="sm" data-rc="${id}" style="margin-top:4px">J'ai reçu…</button>`:'';
+  let h=`<div class="li"><div class="dt">${JN[d.getDay()]}<b>${d.getDate()}</b>${MN[d.getMonth()]}</div><div class="lb">${esc(it.l)}${conf(it.c)}<small>${dIn(d)}${it.rec?' · déjà reçu '+F(it.rec):''}${it.p==='e'?' · en espèces':''}${it.dep?' · des espèces vers le compte':''}</small></div><div class="am num ${it.inc?'pos':it.dep?'':'neg'}">${amt}${btn}</div></div>`;
+  if(mode!=='out'&&openInc===id&&it.inc)h+=`<div class="li" style="grid-template-columns:1fr"><div><div class="inl"><div><label class="note" for="ri">Montant reçu aujourd'hui</label><input id="ri" type="number" inputmode="numeric" value="${it.a}"></div><button class="pri" data-ok="${id}">Enregistrer</button></div>${(st.e[id]||[]).length?`<button class="sm" data-un="${id}" style="margin-top:8px">Annuler le dernier montant reçu</button>`:''}<p class="note">Un montant reçu en avance compte le jour où tu le reçois ; le reste reste attendu à la date prévue.</p></div></div>`;
+  return h}
+function homeHTML(){
+  const s=st.s;
+  if(empty())return `<div class="card"><p style="margin:0"><b>Pas encore de montants.</b></p><p class="note">Va dans Réglages, colle ta sauvegarde dans « Restaurer une sauvegarde », puis touche « Restaurer ».</p><button class="pri full" data-t="reg">Ouvrir les Réglages</button></div>`;
+  const b=PRE?{bal:s.start,esp:s.esp0,d:new Date(START.getTime()-864e5)}:res[tIdx],mg=b.bal+s.plaf,L=lvl(b.bal),used=Math.max(0,-b.bal);
+  const stTxt={g:'Ton compte est positif',o:'À découvert, la marge reste correcte',r:b.bal<-s.plaf?'Au-delà du plafond de découvert':'Marge faible avant le plafond'}[L];
+  const nx=fut(),lo=nx.length?nx.reduce((a,x)=>x.bal<a.bal?x:a,nx[0]):res[tIdx],me=res[meIdx(PRE?0:tIdx)];
+  let h=`<div class="hero ${L}"><div class="lab">${PRE?'Compte en banque ce soir (départ du suivi demain)':'Compte en banque ce soir'}</div><div class="big">${SF(b.bal)}</div><div class="st">${stTxt}</div>
+  <div class="mg"><span>Marge avant le plafond</span><b class="num">${F(mg)}</b></div>
+  <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,used/Math.max(1,s.plaf)*100)}%"></i></div><div style="font-size:14px;margin-top:4px;opacity:.9">Découvert utilisé : ${F(used)} sur ${F(s.plaf)}</div></div>`;
+  if(espNow()){const le=[b,...nx].reduce((a,x)=>x.esp<a.esp?x:a,b);h+=`<div class="tile" style="margin-top:10px"><span>Espèces en main ce soir</span><b class="num ${cl(b.esp)}">${SF(b.esp)}</b><span>${le.esp<0?`<b class="neg" style="display:inline;font-size:15px">Il manquera ${F(-le.esp)} le ${longD(le.d)}</b>`:`Plus bas dans les 30 jours : ${F(le.esp)} le ${longD(le.d)}`}</span></div>`}
+  h+=`<div class="tiles"><div class="tile"><span>Compte : point le plus bas dans les 30 jours</span><b class="num ${lvl(lo.bal)==='g'?'pos':lvl(lo.bal)==='o'?'warn':'neg'}">${SF(lo.bal)}</b><span>${longD(lo.d)} · marge ${F(lo.bal+s.plaf)}</span></div>
+  <div class="tile"><span>Compte : fin ${MN[me.d.getMonth()]} prévue</span><b class="num ${me.bal>=0?'pos':'neg'}">${SF(me.bal)}</b><span>${me.bal>=0?'✓ à 0 ou plus':'✗ il manque '+F(-me.bal)}</span></div></div>`;
+  const tc=toConfirm();
+  if(tc.length)h+=`<h2>À confirmer</h2><div class="list">${tc.slice(-5).map(o=>liDue(o,'conf')).join('')}</div>${tc.length>5?`<p class="note">Et ${tc.length-5} plus anciennes dans « Ma journée ».</p>`:''}`;
+  const out=upcoming(false,3),inn=upcoming(true,3);
+  h+=`<h2>À payer bientôt</h2>${out.length?'<div class="list">'+out.map(o=>liDue(o,'out')).join('')+'</div>':'<p class="note">Rien de prévu.</p>'}`;
+  h+=`<h2>Rentrées attendues</h2>${inn.length?'<div class="list">'+inn.map(o=>liDue(o,'inc')).join('')+'</div>':'<p class="note">Aucune rentrée prévue.</p>'}`;
+  const A=alerts(),top=A.filter(a=>a.lv==='r'||a.lv==='o').slice(0,2),Lb={r:'Alerte',o:'Attention',i:'Info',g:'Bien'};
+  const al=a=>`<div class="alt"><span class="b ${a.lv}">${Lb[a.lv]}</span><div><p><b>${a.t}</b></p><small>${a.sm}</small></div></div>`;
+  if(top.length)h+=`<h2>À surveiller</h2><div class="al">${top.map(al).join('')}</div>`;
+  h+=`<details class="more"><summary>Toutes les alertes et conseils</summary><div class="al" style="margin-top:10px">${A.map(al).join('')}</div></details>
+  <p class="note">Le quotidien (${F(s.q1+s.q2)} en semaine, ${F(s.we)} le week-end) et les tickets sont comptés automatiquement chaque jour.</p>`;
+  return h;
 }
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;VIEW.v=b.dataset.v;try{localStorage.setItem('treso-view',VIEW.v)}catch(x){};renderView()});
-
-let openInc=null;
-
-let TQ=null;
-function targetInfo(){const s=st.s;if(s.qc)return {q:s.qc,lab:'fixée dans Réglages'};let q=maxQ(-s.smin);if(q!=null)return {q,lab:'calculée pour '+(s.smin?'garder au moins '+F(s.smin):'ne jamais être à découvert')+' jusqu\'au 30 juin'};q=maxQ(s.perso);if(q!=null)return {q,lab:'calculée pour rester sous '+K(s.perso)+' de découvert (zéro découvert pas encore atteignable)'};q=maxQ(s.plaf);if(q!=null)return {q,lab:'calculée pour rester sous le plafond de la banque'};return {q:0,lab:'aucune cible ne suffit : suis le plan d\'action'}}
-function targetQ(){return (TQ=TQ||targetInfo()).q}
-function tgtDay(d,Q){const s=st.s;let t=0;for(const it of plan(d,s)){if(it.k==='quot')t+=(d.getDay()===0||d.getDay()===6)?Math.abs(it.a):Math.max(0,Q-(d.getFullYear()===2026&&d.getMonth()===10?(s.preNov||0):0));if(it.k==='tk')t+=Math.abs(it.a)}return t}
-function spentRange(i0,i1){let sp=0,val=0;for(let i=i0;i<=i1;i++){let ok=false;for(const it of res[i].items)if(['quot','tk','aut'].includes(it.k)&&it.ok){sp+=-it.eff;ok=true}if(ok)val++}
-  const c0=i0>0?res[i0-1].cr:{quot:0,tk:0},c1=res[i1].cr;return {sp:sp-((c1.quot+c1.tk)-(c0.quot+c0.tk)),val}}
-function objHTML(){
-  const Q=targetQ(),s=st.s;
-  const per=(lab,i0,i1)=>{let bud=0,budToDate=0;for(let i=i0;i<=i1;i++){const t=tgtDay(days[i],Q);bud+=t;if(i<=tIdx)budToDate+=t}
-    const {sp}=spentRange(i0,Math.min(i1,tIdx)),left=bud-sp,dl=Math.max(1,i1-tIdx),pct=bud?Math.min(100,sp/bud*100):0,dr=sp-budToDate;
-    const lv=dr>2000?'o':'g',msg=i1===i0?(dr>2000?`Dépassement de ${F(dr)} aujourd'hui : reprends-le sur le reste de la semaine.`:'Dans la cible du jour.'):dr>2000?`Dérive de ${F(dr)} : rattrape avec ${F(Math.max(0,left/dl))} par jour max.`:`Dans le budget. Il reste ${F(Math.max(0,left))}${i1>tIdx?`, soit ${F(Math.max(0,left/dl))} par jour`:''}.`;
-    return `<div class="alt"><span class="b ${lv}">${lab}</span><div><p><b>${F(sp)} dépensés sur ${F(bud)}</b></p><div class="meter"><div style="width:${pct}%;background:${dr>2000?'var(--red)':'var(--green)'}"></div></div><small>${msg}</small></div></div>`};
-  const wk=(()=>{const d=days[tIdx],m=(d.getDay()+6)%7;return [Math.max(0,tIdx-m),Math.min(days.length-1,tIdx-m+6)]})();
-  const mo=(()=>{const d=days[tIdx];let a=tIdx,z=tIdx;while(a>0&&days[a-1].getMonth()===d.getMonth())a--;while(z<days.length-1&&days[z+1].getMonth()===d.getMonth())z++;return [a,z]})();
-  return `<h2>Mon atterrissage</h2><p class="note" style="margin:-6px 0 10px">Cible : ${F(Q)} par jour en semaine (${TQ.lab}), week-end ${F(s.we)}, tickets compris. Quotidien, tickets et imprévus validés, hors avances.</p><div class="al" style="margin-bottom:14px">${per('Jour',tIdx,tIdx)}${per('Semaine',...wk)}${per('Mois',...mo)}</div>`;
+function jourHTML(){
+  const s=st.s,r=res[sel],d=r.d;
+  let sh='';const w0=Math.max(0,Math.min(days.length-7,sel-3));
+  for(let i=w0;i<w0+7;i++){const x=res[i];sh+=`<button class="${i===sel?'sel':''}" data-i="${i}">${JN[x.d.getDay()]}<br><b>${x.d.getDate()}</b><i class="${x.nTot&&x.nOk>=x.nTot?'full':x.nOk?'part':''}"></i></button>`}
+  const au=r.items.filter(it=>it.auto),man=r.items.filter(it=>!it.auto);
+  const rows=man.map(it=>{const id=iso(d)+':'+it.k,v=st.v[id],inc=!!(it.inc||it.dep),amt=v&&v.ok?v.a:Math.abs(it.a);
+    return `<div class="row${it.ok?' done':''}"><input class="ck" type="checkbox" id="c-${it.k}" data-k="${it.k}" ${it.ok?'checked':''} aria-label="Fait"><div><label for="c-${it.k}">${esc(it.l)}${conf(it.c)}</label><small>${it.rec?`Prévu ${sg(it)}${F(it.P)} · déjà reçu ${F(it.rec)} · reste `:'Prévu '}<span class="${it.inc?'pos':it.a&&!it.dep?'neg':''}">${it.a?sg(it):''}${F(Math.abs(it.a))}</span>${it.p==='e'?' · en espèces':''}${it.dep?' · des espèces vers le compte':''}${it.env?' · ne change pas le solde':''}</small></div><div class="amt"><span class="${it.inc?'pos':'neg'}">${it.dep?'':sg(it)}</span><input type="number" inputmode="numeric" min="0" id="a-${it.k}" data-k="${it.k}" value="${amt}" aria-label="Montant réel"></div></div>`}).join('');
+  let h=`<div class="mnav"><button id="prev" aria-label="Jour précédent">‹</button><b>${longD(d)}</b><button id="next" aria-label="Jour suivant">›</button></div><div class="strip">${sh}</div>
+  ${sel!==tIdx?'<button class="sm" id="today" style="margin-bottom:10px">Revenir à aujourd\'hui</button>':''}
+  <div class="mtop"><div>Compte ce soir<b class="num ${cl(r.bal)}">${SF(r.bal)}</b></div>${useEsp()?`<div>Espèces<b class="num ${cl(r.esp)}">${SF(r.esp)}</b></div>`:''}<div style="text-align:right">Marge<b class="num">${F(r.bal+s.plaf)}</b></div></div>
+  ${au.length?`<div class="card" style="margin-top:0;margin-bottom:8px"><span class="note" style="margin:0">Compté automatiquement</span>${au.map(it=>`<div style="display:flex;justify-content:space-between;gap:8px"><span>${esc(it.l)}${it.p==='e'?' <small class="note">en espèces</small>':''}</span><b class="neg num">${F(it.a)}</b></div>`).join('')}</div>`:''}
+  <div class="rows">${rows}</div>${man.some(it=>it.a&&!it.ok)?'<button class="pri full" id="valAll">Tout confirmer tel que prévu</button>':''}
+  <div class="fld"><label for="relIn">Solde réel du compte constaté ce soir (optionnel)</label><div class="inl"><div><input id="relIn" type="number" inputmode="numeric" placeholder="ex. -120000" value="${st.r[iso(d)]??''}"></div><button id="relClear">Effacer</button></div></div>
+  <p class="note">Coche ce qui est payé ou reçu, et corrige le montant si besoin. Le solde réel, s'il est saisi, remplace le calcul du compte à partir de ce jour.</p>`;
+  const mr=mutR(),t=nextMut(days[tIdx]),b=res[tIdx];
+  if(mr&&t){const need=Math.max(0,Math.abs(mr.a)-b.cai),nm=mondaysBefore(new Date(days[tIdx].getTime()+864e5),t);
+    h+=`<h2>Caisse mutuelle</h2><div class="card"><div class="big2">${F(b.cai)} <span style="font-size:16px;color:var(--mute)">/ ${F(Math.abs(mr.a))}</span></div><div class="meter"><i style="width:${Math.min(100,b.cai/Math.abs(mr.a)*100)}%;background:var(--amberBg)"></i></div>
+    <p style="margin:6px 0 0">Dépôt du ${t.getDate()} ${MN[t.getMonth()]}, ${dIn(t)}. Reste à mettre de côté : <b>${F(need)}</b>${need?`, soit <b>${F(Math.ceil(need/Math.max(1,nm)/1000)*1000)}</b> par lundi (${nm} lundi${nm>1?'s':''}).`:'. Tout est prêt.'}</p></div>`}
+  return h;
 }
-
-function capHTML(){
-  const s=st.s,b=res[tIdx],nx=res.slice(tIdx+1,tIdx+1+HZ),mn=nx.length?Math.min(...nx.map(x=>x.bal)):b.bal,Q=targetQ(),td=res[tIdx];
-  let t,sm,lv;
-  if(b.bal<-s.plaf||mn<-s.plaf){lv='r';t='Priorité : revenir sous le plafond';sm='Suis le plan d\'action ci-dessous, étape par étape.'}
-  else if(b.bal<0||mn<-s.perso){lv='o';t='Priorité : limiter le découvert';sm=`Tiens le quotidien à ${F(Q)} par jour en semaine et suis le plan d'action.`}
-  else if(td.nTot>td.nOk){lv='i';t='Priorité : valider ta journée ce soir';sm=`Cible du jour : ${F(tgtDay(days[tIdx],Q))} (quotidien et tickets).`}
-  else{lv='g';t='Tu es sur ta trajectoire';sm=`Cible : ${F(Q)} par jour en semaine. Garde le cap et saisis ton solde réel une fois par semaine.`}
-  const goal=s.smin?`garder au moins ${F(s.smin)} en permanence`:'ne plus jamais être à découvert';
-  return `<div class="alt" style="margin-bottom:14px;background:color-mix(in srgb,var(--blue) 10%,var(--panel))"><span class="b ${lv}">Cap</span><div><p><b>${t}</b></p><small>${sm} Objectif de l'appli : assainir ta trésorerie pour ${goal} d'ici le 30 juin.</small></div></div>`;
+function segH(v,L){return `<div class="seg" role="group">${L.map(([k,t])=>`<button data-seg="${k}" aria-pressed="${v===k}">${t}</button>`).join('')}</div>`}
+function curMonthIdx(){const M=monthEnds();const k=(PRE?START:todayD).getFullYear()*12+(PRE?START:todayD).getMonth();const i=M.findIndex(x=>x.k===k);return i<0?0:i}
+function journalHTML(){
+  const s=st.s,M=monthEnds();if(UI.m==null)UI.m=curMonthIdx();UI.m=Math.max(0,Math.min(M.length-1,UI.m));
+  let h=segH(UI.jv,[['jours','Jour par jour'],['mois','Par mois'],['sem','Semaines'],['courbe','Courbe']]);
+  if(UI.jv==='jours'){const mm=M[UI.m],a=mm.a;
+    const st0=a[0].i?res[a[0].i-1].bal:s.start,e=a[a.length-1].bal,lo=a.reduce((p,x)=>x.bal<p.bal?x:p,a[0]);
+    h+=`<div class="mnav"><button data-mm="-1" aria-label="Mois précédent">‹</button><b>${ML[mm.m]} ${mm.y}</b><button data-mm="1" aria-label="Mois suivant">›</button></div>
+    <div class="mtop"><div>Départ<b class="num">${SF(st0)}</b></div><div>Plus bas<b class="num ${cl(lo.bal)}">${SF(lo.bal)}</b>le ${lo.d.getDate()}</div><div style="text-align:right">Fin du mois<b class="num ${e>=0?'pos':'neg'}">${SF(e)}</b>${e>=0?'✓ à 0 ou plus':'✗ sous 0'}</div></div><div class="list">`;
+    for(const x of a){const lab=x.items.filter(it=>it.sch||(it.k==='aut'&&it.ok)).map(it=>esc(it.l)+(it.c?' <span class="tag">?</span>':'')).join(' + ')||'Quotidien'+(x.items.some(it=>it.k==='tk')?' + tickets':'');
+      const mg=x.bal+s.plaf,c=x.bal<-s.plaf?'rd':mg<s.seuil?'lo':'',tdy=x.i===tIdx&&!PRE,eTxt=(x.eIn||x.eOut)?`<br>espèces ${x.eIn?'<span class="pos num">+'+F(x.eIn)+'</span> ':''}${x.eOut?'<span class="neg num">'+F(x.eOut)+'</span>':''} → <b class="num ${cl(x.esp)}">${F(x.esp)}</b>`:'';
+      h+=`<div class="li ${c}"${tdy?' style="background:color-mix(in srgb,var(--blue) 9%,transparent)"':''}><div class="dt">${JN[x.d.getDay()]}<b>${x.d.getDate()}</b></div><div class="lb">${lab}${tdy?' <span class="tag" style="background:var(--blue)">aujourd\'hui</span>':''}${x.rel!=null&&x.rel!==''?' <small>solde réel saisi</small>':''}<small>${x.inT||x.outT?'compte ':''}${x.inT?`<span class="pos num">+${F(x.inT)}</span> `:''}${x.outT?`<span class="neg num">${F(x.outT)}</span>`:''}${eTxt}</small></div><div class="am num ${cl(x.bal)}">${SF(x.bal)}<small>marge ${F(mg)}</small></div></div>`}
+    h+=`</div><p class="note">À droite : le compte en banque le soir. Sous chaque jour : ce qui entre (vert) et sort (rouge)${useEsp()?', et les espèces quand elles bougent':''}. Bord orange : marge sous ${F(s.seuil)}. Bord rouge : au-delà du plafond.</p>`;return h}
+  if(UI.jv==='mois'){h+='<div class="list">';
+    M.forEach((x,j)=>{const a=x.a,lo=a.reduce((m,y)=>y.bal<m.bal?y:m,a[0]),inn=a.reduce((t,y)=>t+y.inT,0),out=a.reduce((t,y)=>t+y.outT,0),e=x.end.bal;
+      h+=`<div class="li ${lo.bal<-s.plaf?'rd':lo.bal+s.plaf<s.seuil?'lo':''}" data-gm="${j}" style="cursor:pointer"><div class="dt"><b>${MN[x.m]}</b>${x.y}</div><div class="lb">Plus bas ${SF(lo.bal)} le ${lo.d.getDate()}<small><span class="pos num">+${F(inn)}</span>  <span class="neg num">${F(out)}</span></small></div><div class="am num ${e>=0?'pos':'neg'}">${SF(e)}<small>${e>=0?'✓ fin à 0 ou plus':'✗ il manque '+F(-e)}</small></div></div>`});
+    return h+'</div><p class="note">Touche un mois pour voir son détail jour par jour. Bord rouge : le plafond est dépassé dans le mois.</p>'}
+  if(UI.jv==='sem'){const G=new Map();res.slice(tIdx).forEach(x=>{const m=new Date(x.d);m.setDate(m.getDate()-((m.getDay()+6)%7));const k=iso(m);if(!G.has(k))G.set(k,[]);G.get(k).push(x)});h+='<div class="list">';
+    for(const [k,a] of G){const lo=a.reduce((m,x)=>x.bal<m.bal?x:m,a[0]),f=pd(k),e=a[a.length-1].bal;
+      h+=`<div class="li ${lo.bal<-s.plaf?'rd':lo.bal+s.plaf<s.seuil?'lo':''}"><div class="dt">sem. du<b>${f.getDate()}</b>${MN[f.getMonth()]}</div><div class="lb">Plus bas ${SF(lo.bal)}<small>le ${longD(lo.d)}</small></div><div class="am num ${cl(e)}">${SF(e)}<small>fin de semaine</small></div></div>`}
+    return h+'</div>'}
+  return h+'<div class="fig" id="fig"><svg id="chart" role="img" aria-label="Évolution du compte sur la période"></svg></div><p class="note">Le compte en banque jour par jour. Ligne pointillée rouge : le plafond. Point rouge : le plus bas.</p>';
 }
-function planHTML(){
-  const s=st.s,b=res[tIdx],nx=res.slice(tIdx+1,tIdx+1+HZ),mn=nx.length?nx.reduce((a,x)=>x.bal<a.bal?x:a,nx[0]):b;
-  if(!(b.bal<0||mn.bal<-s.perso))return '';
-  const lim=mn.bal<-s.plaf?s.plaf:s.perso,Q30=maxQ(s.perso,HZ),Qp=maxQ(s.plaf,HZ),cur=s.q1+s.q2;
-  let ni=null;for(let i=tIdx+1;i<res.length&&!ni;i++)for(const it of res[i].items)if(['veh','loy','prime','divF','divM'].includes(it.k)&&it.a>=200000){ni={d:res[i].d,l:it.l.split(' (')[0],a:it.a};break}
-  let imp=0;for(let i=Math.max(0,tIdx-29);i<=tIdx;i++)for(const it of res[i].items)if(it.k==='aut'&&it.ok)imp+=-it.eff;
-  const S=[];
-  S.push(['Bloque la caisse mutuelle','Ne touche pas à l\'argent mis de côté pour le dépôt du 20 : c\'est la seule dépense qui ne peut pas attendre.']);
-  if(Q30!=null&&Q30<cur)S.push([`Passe le quotidien à ${F(Q30)} par jour en semaine`,`Au lieu de ${F(cur)}, jusqu'au ${ni?longD(ni.d):'prochain encaissement'}. C'est ce qui te garde sous ${K(s.perso)} de découvert sur 30 jours.`]);
-  else if(Q30==null&&Qp!=null)S.push([`Passe le quotidien à ${F(Qp)} par jour en semaine`,`Ta limite de ${K(s.perso)} n'est plus tenable ce mois-ci : vise au moins de rester sous le plafond de la banque.`]);
-  S.push(['Gèle les imprévus et les achats non urgents',imp?`Tu en as validé ${F(imp)} ces 30 derniers jours. Reporte tout ce qui peut attendre après le ${ni?longD(ni.d):'prochain encaissement'}.`:'Reporte tout ce qui peut attendre après la prochaine rentrée.']);
-  S.push(['Donne le quotidien semaine par semaine','Pas d\'avance au-delà de 7 jours tant que la situation est tendue : tu gardes la main.']);
-  S.push(['Relance les rentrées attendues','Véhicule, loyer, Orange Money : demande-les dès qu\'elles sont dues, et note-les avec « J\'ai reçu… » pour voir l\'effet tout de suite.']);
-  if(Qp==null||Qp<8000)S.push(['Appelle la mutuelle avant le 20','Même avec un quotidien très bas, le plafond saute : demande un étalement ou un décalage du prochain dépôt.']);
-  S.push([`Le découvert sert de pont, pas de revenu`,`Utilise-le jusqu'au ${ni?longD(ni.d)+' ('+ni.l+', '+K(ni.a)+')':'prochain encaissement'}, puis rembourse-le en priorité avec cette rentrée.`]);
-  return `<h2 style="color:var(--red)">Plan d'action</h2><p class="note" style="margin:-6px 0 10px">Le plus bas à 30 jours : ${F(mn.bal)} (${longD(mn.d)}). À faire dans cet ordre :</p><div class="al" style="margin-bottom:14px">${S.map((x,i)=>`<div class="alt"><span class="b ${i<2?'r':'o'}">${i+1}</span><div><p><b>${x[0]}</b></p><small>${x[1]}</small></div></div>`).join('')}</div>`;
+function prevoirHTML(){
+  const s=st.s,i0=PRE?0:tIdx+1;
+  let ti=days.findIndex(d=>iso(d)===s.rtD);if(ti<0)ti=days.length-1;if(ti<i0)ti=Math.min(days.length-1,i0);
+  const tgt=+s.rtB||0,at=res[ti],seg=res.slice(i0,ti+1),lo=seg.length?seg.reduce((a,x)=>x.bal<a.bal?x:a,seg[0]):at,gap=at.bal-tgt,needP=Math.max(0,-s.plaf-lo.bal);
+  const le=espNow()&&seg.length?seg.reduce((a,x)=>x.esp<a.esp?x:a,seg[0]):null;
+  let h=`<h2 style="margin-top:4px">Rétropédalage</h2><p class="note" style="margin:-4px 0 10px">Choisis une date et le solde du compte que tu veux ce soir-là. L'appli part ${PRE?'du '+longD(START):'de demain'}, avec le quotidien et toutes tes échéances, et te dit ce qui manque ou ce qui reste.</p>
+  <div class="rtin"><div><label for="rtD">Date cible</label><input id="rtD" type="date" min="${iso(days[i0]||START)}" max="${iso(END)}" value="${iso(days[ti])}"></div><div><label for="rtB">Solde visé (F)</label><input id="rtB" type="number" inputmode="numeric" value="${tgt}"></div></div>
+  <div class="hero ${gap>=0&&!needP?'g':gap>=0?'o':'r'}"><div class="lab">Le ${longD(days[ti])}, ton compte sera à</div><div class="big">${SF(at.bal)}</div><div class="st">${gap>=0?`Objectif atteint, avec ${F(gap)} de marge`:`Il manque ${F(-gap)} pour ton objectif`}</div>
+  <div class="mg"><span>Plafond respecté jusque-là ?</span><b>${needP?'Non':'Oui'}</b></div>${needP?`<div style="font-size:15px;margin-top:4px">Au plus bas, le ${longD(lo.d)} : ${F(lo.bal)}, soit ${F(needP)} au-delà du plafond.</div>`:''}</div>
+  ${le&&le.esp<0?`<div class="card"><b class="neg">Espèces : il manque ${F(-le.esp)} le ${longD(le.d)}</b><p class="note" style="margin-bottom:0">Le quotidien en espèces dépasse ce que tu as en main à cette date.</p></div>`:''}
+  <h2>Mois par mois</h2><p class="note" style="margin-top:-4px">Ce qu'il faudrait de rentrées en plus pour que le compte finisse chaque mois à 0 ou plus.</p><div class="list">`;
+  const M=monthEnds().filter(x=>x.end.i>=i0);
+  for(const x of M){const a=x.a,st0=a[0].i?res[a[0].i-1].bal:s.start,net=x.end.bal-st0,e=x.end.bal,lo2=a.reduce((m,y)=>y.bal<m.bal?y:m,a[0]);
+    h+=`<div class="li ${e<0?'rd':''}"><div class="dt"><b>${MN[x.m]}</b>${x.y}</div><div class="lb">${e>=0?'Pas besoin de rentrée en plus':'Il manque <b class="neg">'+F(-e)+'</b> au total'}<small>Le mois seul : ${net>=0?'<span class="pos">+'+F(net)+'</span> de reste':'<span class="neg">'+F(net)+'</span> de trou'}${lo2.bal<-s.plaf?' · plafond dépassé le '+lo2.d.getDate():''}</small></div><div class="am num ${e>=0?'pos':'neg'}">${SF(e)}<small>fin prévue</small></div></div>`}
+  h+=`</div><p class="note">« Il manque … au total » tient compte des mois d'avant. « Le mois seul » dit si les rentrées du mois couvrent ses sorties, quotidien compris.</p>`;
+  return h;
 }
-function tipsFor(A){const s=st.s,d=days[tIdx],wd=d.getDay();
-  for(let i=tIdx;i<=tIdx+2&&i<res.length;i++)for(const it of res[i].items){if(it.k==='sal')A('i','Conseil : salaire en vue',`Dès réception, mets de côté scolarité (${K(s.sco)}) et factures (${K(s.fact)}) du mois suivant avant toute dépense.`);
-    if(['prime','divF','divM'].includes(it.k))A('i',`Conseil : ${it.l.toLowerCase()} en vue`,'Rembourse d\'abord le découvert, puis complète la caisse mutuelle, et garde le reste en réserve pour les mois sans rentrée.')}
-  if(wd===0)A('i','Conseil du dimanche','Prépare la semaine : calcule l\'enveloppe du quotidien et l\'envoi mutuelle de lundi.');
+function msHTML(arr,att){return ALLM.map(m=>`<label>${MS[m-1]}<input type="checkbox" ${att}="${m}" ${arr.includes(m)?'checked':''} aria-label="${ML[m-1]}"></label>`).join('')}
+function regSum(){const m=monthEnds(),neg=m.filter(x=>x.end.i>=tIdx&&x.end.bal<0).length,me=res[meIdx(PRE?0:tIdx)];return `Avec ces réglages : fin ${MN[me.d.getMonth()]} à <b class="${me.bal>=0?'pos':'neg'}">${SF(me.bal)}</b>, ${neg} fin${neg>1?'s':''} de mois sous 0 d'ici décembre 2027.`}
+function regHTML(){const s=st.s;
+  const fld=k=>`<div class="fld"><label for="s-${k}">${LAB[k]}</label><input type="number" inputmode="numeric" id="s-${k}" data-s="${k}" value="${s[k]}"></div>`;
+  const fdt=k=>`<div class="fld"><label for="s-${k}">${LAB[k]}</label><input type="date" id="s-${k}" data-sd="${k}" value="${esc(s[k])}"></div>`;
+  const sel=a=>`<select data-f="sg" aria-label="Type"><option value="-1" ${a<0?'selected':''}>Sortie (−)</option><option value="1" ${a>0?'selected':''}>Entrée (+)</option></select>`;
+  let h=`<div class="card" id="regSum" style="margin-top:0">${regSum()}</div>
+  <h2>Sauvegarde</h2><div class="card" style="margin-top:0"><button id="copyBk" class="full" style="margin-top:0">Copier ma sauvegarde</button><div class="fld"><label for="bkIn">Restaurer une sauvegarde</label><div class="inl"><div><input id="bkIn" placeholder="coller ici"></div><button id="bkGo" class="pri">Restaurer</button></div></div><p class="note" id="bkMsg"></p></div>
+  <h2>Départ</h2>${fdt('debut')}${fld('start')}${fld('esp0')}${fdt('espJ')}<p class="note">Changer la date de départ recharge l'appli.</p>
+  <h2>Quotidien (compté automatiquement)</h2>${['q1','q2','we','tk','qDeja'].map(fld).join('')}${fdt('qDejaJ')}
+  <div class="fld"><label>Tickets scolarité : mois de classe (en 2027)</label><div class="ms">${msHTML(s.tkM,'data-tkm')}</div></div>
+  <h2>Banque</h2>${['plaf','perso','seuil','cai0'].map(fld).join('')}
+  <h2>Échéances de chaque mois (à partir de janvier 2027)</h2><p class="note">Jour −5 = 5 jours avant la fin du mois. « Jour forcé » change le jour pour certains mois, par exemple 1:25 (le 25 en janvier). Décoche les mois sans cette échéance.</p><div class="ed">`;
+  h+=s.R.map((r,i)=>`<div class="er" data-ri="${i}"><div class="w"><label class="l">Libellé</label><input data-f="l" value="${esc(r.l)}"></div><div><label class="l">Type</label>${sel(r.a)}</div><div><label class="l">Montant (F)</label><input data-f="a" type="number" inputmode="numeric" min="0" value="${Math.abs(r.a)}"></div><div><label class="l">Jour du mois</label><input data-f="d" type="number" inputmode="numeric" value="${r.d}"></div><div><label class="l">Jour forcé</label><input data-f="by" value="${esc(Object.entries(r.by||{}).map(([m,d])=>m+':'+d).join(', '))}" placeholder="ex. 1:25"></div><div class="w"><div class="ms">${msHTML(r.m,'data-mm2')}</div></div><div class="w" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><label class="ck2"><input type="checkbox" data-f="c" ${r.c?'checked':''}>à confirmer</label>${r.mut?'<span class="note">caisse mutuelle</span>':''}<button class="sm" data-delr="${i}">Supprimer</button></div></div>`).join('');
+  h+=`</div><button id="addR" class="full">+ Ajouter une échéance mensuelle</button><h2>Rentrées et dépenses ponctuelles</h2><div class="ed">`;
+  h+=s.O.map((o,i)=>`<div class="er" data-oi="${i}"><div class="w"><label class="l">Libellé</label><input data-f="l" value="${esc(o.l)}"></div><div><label class="l">Date</label><input data-f="d" type="date" min="${iso(START)}" max="${iso(END)}" value="${esc(o.d)}"></div><div><label class="l">Où</label><select data-f="p"><option value="c" ${o.p==='c'?'selected':''}>Compte</option><option value="e" ${o.p==='e'?'selected':''}>Espèces</option><option value="d" ${o.p==='d'?'selected':''}>Dépôt espèces → compte</option></select></div><div><label class="l">Type</label>${o.p==='d'?'<span class="note">Transfert</span>':sel(o.a)}</div><div><label class="l">Montant (F)</label><input data-f="a" type="number" inputmode="numeric" min="0" value="${Math.abs(o.a)}"></div><div class="w" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><label class="ck2"><input type="checkbox" data-f="c" ${o.c?'checked':''}>à confirmer</label><button class="sm" data-delo="${i}">Supprimer</button></div></div>`).join('')||'<p class="note">Aucune ligne ponctuelle.</p>';
+  h+=`</div><button id="addO" class="full">+ Ajouter une ligne ponctuelle</button>
+  <h2>Autres</h2><button id="reset" class="full" style="margin-top:0">Remettre les réglages à zéro</button><p class="note">Suivi de novembre et décembre 2026 avec l'ancienne appli : <a href="ancienne/">ancienne version</a>.</p>`;
+  return h;
 }
-function incomesHTML(){
-  const L=[];
-  for(let i=0;i<res.length;i++){const x=res[i];for(const it of x.items){if(!INC.includes(it.k))continue;
-    const id=iso(x.d)+':'+it.k,v=st.v[id],got=(it.rec||0)+(v&&v.ok?v.a:0),rest=Math.max(0,it.P-got),past=i<tIdx;
-    if((i>=tIdx&&i<=tIdx+HZ)||(past&&rest>0&&v&&v.ok)||(it.rec&&i>=tIdx))L.push({x,it,id,got,rest,done:!!(v&&v.ok)||rest===0})}}
-  if(!L.length)return '';
-  return '<h2 style="margin-top:4px">Rentrées d\'argent</h2><div class="al" style="margin-bottom:14px">'+L.slice(0,8).map(o=>{
-    const nm=o.it.l.split(' (')[0],when=o.x.d<days[tIdx]?'prévu le '+longD(o.x.d):'prévu le '+longD(o.x.d);
-    const st2=o.done&&o.rest===0?'<span class="b g">Reçu</span>':o.got?'<span class="b o">Partiel</span>':'<span class="b i">À venir</span>';
-    const form=openInc===o.id?`<div class="rel" style="border:0;padding-top:6px;margin-top:4px"><label for="ri">Montant reçu aujourd'hui</label><input id="ri" type="number" inputmode="numeric" value="${o.rest}"><button class="pri" data-ok="${o.id}">Enregistrer</button></div>`:'';
-    return `<div class="alt">${st2}<div><p><b>${nm} : ${F(o.it.P)}</b></p><small>${when}${o.got?` · reçu ${F(o.got)} · reste ${F(o.rest)}`:''}</small>
-    ${o.rest>0?`<div class="foot" style="margin-top:8px;justify-content:flex-start"><button data-rc="${o.id}">J'ai reçu…</button>${(st.e[o.id]||[]).length?`<button data-un="${o.id}">Annuler le dernier</button>`:''}</div>`:''}${form}</div></div>`}).join('')+'</div><p class="note" style="margin:-6px 0 14px">Un montant reçu en avance est compté le jour où tu le reçois ; le reste reste attendu à la date prévue. Un reste après la date prévue n\'est compté que quand tu le reçois.</p>';
+function editRow(el,obj,isR){const f=el.dataset.f;
+  if(f==='l')obj.l=el.value;
+  if(f==='c')obj.c=el.checked;
+  if(f==='p'){obj.p=el.value;if(obj.p==='d')obj.a=Math.abs(obj.a)}
+  if(f==='a'||f==='sg'){const row=el.closest('[data-ri],[data-oi]'),sgE=row.querySelector('[data-f=sg]'),sgn=sgE?+sgE.value:1,amt=Math.abs(+row.querySelector('[data-f=a]').value||0);obj.a=sgn*amt}
+  if(f==='d')obj.d=isR?(+el.value||1):el.value;
+  if(f==='by'){obj.by={};for(const p of el.value.split(/[,;]/)){const m=p.split(':').map(x=>parseInt(x,10));if(m[0]>=1&&m[0]<=12&&m[1])obj.by[m[0]]=m[1]}}
+  if(el.dataset.mm2){const m=+el.dataset.mm2;obj.m=obj.m.filter(x=>x!==m);if(el.checked)obj.m.push(m);obj.m.sort((a,b)=>a-b)}
 }
-document.getElementById('view').addEventListener('click',e=>{
-  const rc=e.target.closest('[data-rc]'),ok=e.target.closest('[data-ok]'),un=e.target.closest('[data-un]');
-  if(rc){openInc=openInc===rc.dataset.rc?null:rc.dataset.rc;renderView();const ri=document.getElementById('ri');if(ri)ri.focus()}
-  if(ok){const a=+document.getElementById('ri').value||0;if(a>0){(st.e[ok.dataset.ok]=st.e[ok.dataset.ok]||[]).push({d:iso(todayD<START?START:todayD),a})}openInc=null;change()}
-  if(un){const l=st.e[un.dataset.un];if(l){l.pop();if(!l.length)delete st.e[un.dataset.un]}change()}
+function render(){computeRes();paint()}
+function paint(){
+  document.getElementById('hdDate').textContent=PRE?'départ le '+longD(START):longD(todayD);
+  document.querySelectorAll('#tb button').forEach(b=>{if(b.dataset.t===UI.t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  const t=UI.t;main.innerHTML=(t==='jour'?jourHTML():t==='journal'?journalHTML():t==='retro'?prevoirHTML():t==='reg'?regHTML():homeHTML()).replace(/\.\.(?!\.)/g,'.');
+  if(t==='journal'&&UI.jv==='courbe'){const f=document.getElementById('fig');if(f&&window.ResizeObserver){new ResizeObserver(draw).observe(f)}else draw()}
+}
+function go(t){UI.t=t;try{localStorage.setItem('treso-tab-2027',t)}catch(e){}paint();try{window.scrollTo(0,0)}catch(e){}}
+document.getElementById('tb').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)go(b.dataset.t)});
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function change(){save();if(UI.t==='reg'){computeRes();const r=document.getElementById('regSum');if(r)r.innerHTML=regSum()}else render()}
+const ask=m=>{try{const r=window.confirm(m);return r!==false}catch(e){return true}};
+main.addEventListener('click',e=>{
+  const T=e.target,c=s=>T.closest(s),id=T.id;let x;
+  if(x=c('[data-t]'))return go(x.dataset.t);
+  if(x=c('[data-cf]')){st.v[x.dataset.cf]={ok:true,a:+x.dataset.amt||0};return change()}
+  if(x=c('[data-rc]')){openInc=openInc===x.dataset.rc?null:x.dataset.rc;paint();const ri=document.getElementById('ri');if(ri)ri.focus();return}
+  if(x=c('[data-ok]')){const a=+document.getElementById('ri').value||0;if(a>0)(st.e[x.dataset.ok]=st.e[x.dataset.ok]||[]).push({d:iso(PRE?START:todayD),a});openInc=null;return change()}
+  if(x=c('[data-un]')){const l=st.e[x.dataset.un];if(l){l.pop();if(!l.length)delete st.e[x.dataset.un]}return change()}
+  if(x=c('[data-seg]')){UI.jv=x.dataset.seg;return paint()}
+  if(x=c('[data-mm]')){UI.m=(UI.m??curMonthIdx())+ +x.dataset.mm;return paint()}
+  if(x=c('[data-gm]')){UI.m=+x.dataset.gm;UI.jv='jours';return paint()}
+  if(x=c('[data-i]')){sel=+x.dataset.i;return paint()}
+  if(id==='prev'){sel=Math.max(0,sel-1);return paint()}
+  if(id==='next'){sel=Math.min(days.length-1,sel+1);return paint()}
+  if(id==='today'){sel=tIdx;return paint()}
+  if(id==='valAll'){for(const it of res[sel].items){if(it.auto||it.a===0)continue;const k=iso(days[sel])+':'+it.k;if(!st.v[k])st.v[k]={ok:true,a:Math.abs(+document.getElementById('a-'+it.k).value||0)}}return change()}
+  if(id==='relClear'){delete st.r[iso(days[sel])];return change()}
+  if(x=c('[data-delr]')){if(ask('Supprimer cette échéance ?')){st.s.R.splice(+x.dataset.delr,1);save();render()}return}
+  if(x=c('[data-delo]')){if(ask('Supprimer cette ligne ?')){st.s.O.splice(+x.dataset.delo,1);save();render()}return}
+  if(id==='addR'){st.s.R.push({id:'r'+Date.now().toString(36),l:'Nouvelle échéance',a:0,d:1,m:ALLM.slice(),by:{}});save();return render()}
+  if(id==='addO'){st.s.O.push({id:'o'+Date.now().toString(36),d:iso(PRE?START:todayD>END?END:todayD),l:'Nouvelle ligne',a:0,p:'c'});save();return render()}
+  if(id==='reset'){if(ask('Remettre tous les réglages à zéro ? Tes confirmations restent.')){st.s=fix({});save();render()}return}
+  if(id==='copyBk'){const m=document.getElementById('bkMsg');try{navigator.clipboard.writeText(btoa(unescape(encodeURIComponent(JSON.stringify(st))))).then(()=>{m.textContent='Sauvegarde copiée : colle-la dans tes notes.'},()=>{m.textContent='Copie impossible sur cet appareil.'})}catch(er){m.textContent='Copie impossible sur cet appareil.'}return}
+  if(id==='bkGo'){try{const v=JSON.parse(decodeURIComponent(escape(atob(document.getElementById('bkIn').value.trim()))));const nd=fix(v.s||{}).debut!==st.s.debut;st={s:fix(v.s||{}),v:v.v||{},r:v.r||{},e:v.e||{}};save();if(nd){try{location.reload();return}catch(er){}}render();document.getElementById('bkMsg').textContent='Sauvegarde restaurée.'}catch(er){document.getElementById('bkMsg').textContent='Ce texte n\'est pas une sauvegarde valide.'}return}
 });
-function setForm(){document.getElementById('set').innerHTML=Object.keys(DEF).map(k=>`<div><label for="s-${k}">${LAB[k]}</label><input type="number" inputmode="numeric" id="s-${k}" data-s="${k}" value="${st.s[k]}"></div>`).join('')}
-const sync=document.getElementById('sync');
-function save(){try{localStorage.setItem('treso-v1',JSON.stringify(st))}catch(e){}
+main.addEventListener('change',e=>{
+  const T=e.target,id=T.id;let row;
+  if(T.dataset.k){const k=T.dataset.k,key=iso(days[sel])+':'+k,a=document.getElementById('a-'+k),cb=document.getElementById('c-'+k);
+    if(T.type==='checkbox'){if(cb.checked)st.v[key]={ok:true,a:Math.abs(+a.value||0)};else delete st.v[key]}else st.v[key]={ok:true,a:Math.abs(+T.value||0)};return change()}
+  if(id==='relIn'){const k=iso(days[sel]);if(T.value==='')delete st.r[k];else st.r[k]=+T.value;return change()}
+  if(id==='rtD'&&T.value){st.s.rtD=T.value;return change()}
+  if(id==='rtB'){st.s.rtB=+T.value||0;return change()}
+  if(T.dataset.s){st.s[T.dataset.s]=+T.value||0;return change()}
+  if(T.dataset.sd){st.s[T.dataset.sd]=T.value||'';if(T.dataset.sd==='debut'){save();try{location.reload()}catch(er){}return}return change()}
+  if(T.dataset.tkm){const m=+T.dataset.tkm;st.s.tkM=st.s.tkM.filter(v=>v!==m);if(T.checked)st.s.tkM.push(m);return change()}
+  if(row=T.closest('[data-ri]')){editRow(T,st.s.R[+row.dataset.ri],true);return change()}
+  if(row=T.closest('[data-oi]')){editRow(T,st.s.O[+row.dataset.oi],false);if(T.dataset.f==='p'){save();return render()}return change()}
+});
+render();
+try{if(navigator.serviceWorker)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+window.__treso={res:()=>res,st:()=>st,sim,go,UI,days};
 }
-function change(){save();render()}
-document.getElementById('rows').addEventListener('change',e=>{
-  const k=e.target.dataset.k;if(!k)return;const id=iso(days[sel])+':'+k,a=document.getElementById('a-'+k),c=document.getElementById('c-'+k);
-  if(e.target.type==='checkbox'){if(c.checked)st.v[id]={ok:true,a:+a.value||0};else delete st.v[id]}
-  else{c.checked=true;st.v[id]={ok:true,a:+e.target.value||0}}
-  change()});
-document.getElementById('valAll').onclick=()=>{for(const it of res[sel].items){if(it.a===0&&it.k!=='aut'&&it.k!=='env')continue;if(it.a===0)continue;const id=iso(days[sel])+':'+it.k;if(!st.v[id])st.v[id]={ok:true,a:+document.getElementById('a-'+it.k).value||0}}change()};
-document.getElementById('strip').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){sel=+b.dataset.i;render()}});
-document.getElementById('prev').onclick=()=>{sel=Math.max(0,sel-1);render()};
-document.getElementById('next').onclick=()=>{sel=Math.min(days.length-1,sel+1);render()};
-document.getElementById('today').onclick=()=>{sel=tIdx;render()};
-document.getElementById('relIn').addEventListener('change',e=>{const k=iso(days[sel]);if(e.target.value==='')delete st.r[k];else st.r[k]=+e.target.value;change()});
-document.getElementById('relClear').onclick=()=>{delete st.r[iso(days[sel])];change()};
-document.getElementById('set').addEventListener('change',e=>{const k=e.target.dataset.s;if(k){st.s[k]=+e.target.value||0;change()}});
-document.getElementById('reset').onclick=()=>{st.s={...DEF};setForm();change()};
-const bkMsg=document.getElementById('bkMsg');
-document.getElementById('copyBk').onclick=async()=>{try{await navigator.clipboard.writeText(btoa(unescape(encodeURIComponent(JSON.stringify(st)))));bkMsg.textContent='Sauvegarde copiée : colle-la dans tes notes.'}catch(e){bkMsg.textContent='Copie impossible sur cet appareil.'}};
-document.getElementById('bkGo').onclick=()=>{try{const x=JSON.parse(decodeURIComponent(escape(atob(document.getElementById('bkIn').value.trim()))));st={s:{...DEF,...(x.s||{})},v:x.v||{},r:x.r||{},e:x.e||{}};setForm();change();bkMsg.textContent='Sauvegarde restaurée.'}catch(e){bkMsg.textContent='Ce texte n\'est pas une sauvegarde valide.'}};
-setForm();render();
-if(!st.s.sal&&!st.s.q1){document.getElementById('setBox').open=true;document.getElementById('sync').textContent='Commence par saisir tes montants dans Réglages'}
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-}
+
 </script>
 </body>
 </html>
