@@ -261010,7 +261010,10 @@
       "odds_source": "estimée",
       "p_win": 0.528,
       "p_push": 0.217,
-      "min_odds": 1.53
+      "min_odds": 1.53,
+      "goals": 4,
+      "score": "1-3",
+      "result": "won"
      }
     ],
     "odds": 2.58,
@@ -261177,7 +261180,10 @@
       "odds_source": "estimée",
       "p_win": 0.658,
       "p_push": 0.0,
-      "min_odds": 1.56
+      "min_odds": 1.56,
+      "goals": 4,
+      "score": "1-3",
+      "result": "lost"
      }
     ],
     "odds": 2.08,
@@ -262000,7 +262006,10 @@
       "odds_source": "marché",
       "p_win": 0.398,
       "p_push": 0.0,
-      "min_odds": 2.59
+      "min_odds": 2.59,
+      "goals": 4,
+      "score": "1-3",
+      "result": "lost"
      }
     ],
     "odds": 6.36,
@@ -263652,7 +263661,7 @@
  },
  "2026-12-22": {
   "frozen": false,
-  "created": "2026-12-21T20:41+00:00",
+  "created": "2026-12-21T21:39+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -263685,7 +263694,7 @@
     "p_win": 0.393,
     "p_not_lose": 0.393,
     "ev": -0.214,
-    "reliability": 1.015,
+    "reliability": 1.018,
     "priority": 1,
     "level": "basse"
    },
@@ -263720,7 +263729,7 @@
     "p_win": 0.28,
     "p_not_lose": 0.28,
     "ev": -0.228,
-    "reliability": 1.132,
+    "reliability": 1.139,
     "priority": 2,
     "level": "basse"
    },
@@ -263755,7 +263764,7 @@
     "p_win": 0.295,
     "p_not_lose": 0.295,
     "ev": -0.225,
-    "reliability": 1.015,
+    "reliability": 1.018,
     "priority": 3,
     "level": "basse"
    }
@@ -263764,13 +263773,13 @@
  },
  "2026-12-23": {
   "frozen": false,
-  "created": "2026-12-21T20:41+00:00",
+  "created": "2026-12-21T21:39+00:00",
   "coupons": [],
   "odds_fixed": true
  },
  "2026-12-26": {
   "frozen": false,
-  "created": "2026-12-21T20:41+00:00",
+  "created": "2026-12-21T21:39+00:00",
   "coupons": [
    {
     "kind": "autres",
@@ -266167,7 +266176,7 @@
  },
  "2026-12-27": {
   "frozen": false,
-  "created": "2026-12-21T20:41+00:00",
+  "created": "2026-12-21T21:39+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -266245,7 +266254,7 @@
     "p_win": 0.457,
     "p_not_lose": 0.457,
     "ev": -0.175,
-    "reliability": 1.093,
+    "reliability": 1.095,
     "priority": 2,
     "level": "moyenne"
    },
@@ -266290,7 +266299,7 @@
     "p_win": 0.167,
     "p_not_lose": 0.448,
     "ev": -0.165,
-    "reliability": 1.104,
+    "reliability": 1.106,
     "priority": 3,
     "level": "moyenne"
    },
@@ -266391,6 +266400,41 @@
     "stake_pct": 1.5,
     "legs": [
      {
+      "id": "20261227|I2|Catanzaro|Empoli",
+      "market": "o15",
+      "team": null,
+      "odds": 1.14,
+      "odds_source": "estimée",
+      "p_win": 0.79,
+      "p_push": 0.0,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20261227|P1|Santa Clara|Estrela",
+      "market": "1",
+      "team": "Santa Clara",
+      "odds": 1.84,
+      "odds_source": "estimée",
+      "p_win": 0.513,
+      "p_push": 0.0,
+      "min_odds": 2.01
+     }
+    ],
+    "odds": 2.1,
+    "p_win": 0.405,
+    "p_not_lose": 0.405,
+    "ev": -0.239,
+    "reliability": 1.098,
+    "priority": 6,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
       "id": "20261227|E0|Crystal Palace|Arsenal",
       "market": "o20",
       "team": null,
@@ -266416,41 +266460,6 @@
     "p_not_lose": 0.438,
     "ev": -0.172,
     "reliability": 1.014,
-    "priority": 6,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261227|I2|Catanzaro|Empoli",
-      "market": "o15",
-      "team": null,
-      "odds": 1.14,
-      "odds_source": "estimée",
-      "p_win": 0.79,
-      "p_push": 0.0,
-      "min_odds": 1.3
-     },
-     {
-      "id": "20261227|P1|Santa Clara|Estrela",
-      "market": "1",
-      "team": "Santa Clara",
-      "odds": 1.84,
-      "odds_source": "estimée",
-      "p_win": 0.513,
-      "p_push": 0.0,
-      "min_odds": 2.01
-     }
-    ],
-    "odds": 2.1,
-    "p_win": 0.405,
-    "p_not_lose": 0.405,
-    "ev": -0.239,
-    "reliability": 1.095,
     "priority": 7,
     "level": "moyenne"
    },
@@ -267045,7 +267054,7 @@
     "p_win": 0.216,
     "p_not_lose": 0.216,
     "ev": -0.426,
-    "reliability": 1.091,
+    "reliability": 1.092,
     "priority": 20,
     "level": "basse"
    },
@@ -267185,7 +267194,7 @@
     "p_win": 0.034,
     "p_not_lose": 0.034,
     "ev": -0.388,
-    "reliability": 1.086,
+    "reliability": 1.087,
     "priority": 22,
     "level": "basse"
    },
@@ -267280,7 +267289,7 @@
     "p_win": 0.01,
     "p_not_lose": 0.01,
     "ev": -0.46,
-    "reliability": 1.064,
+    "reliability": 1.065,
     "priority": 23,
     "level": "basse"
    },
@@ -267384,7 +267393,7 @@
  },
  "2026-12-28": {
   "frozen": false,
-  "created": "2026-12-21T20:41+00:00",
+  "created": "2026-12-21T21:39+00:00",
   "coupons": [
    {
     "kind": "large5",
@@ -267427,7 +267436,7 @@
     "p_win": 0.11,
     "p_not_lose": 0.141,
     "ev": -0.274,
-    "reliability": 1.132,
+    "reliability": 1.139,
     "priority": 1,
     "level": "basse"
    }
