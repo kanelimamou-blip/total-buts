@@ -271746,7 +271746,10 @@
       "odds_source": "marché",
       "p_win": 0.479,
       "p_push": 0.0,
-      "min_odds": 2.15
+      "min_odds": 2.15,
+      "goals": 6,
+      "score": "6-0",
+      "result": "won"
      }
     ],
     "odds": 2.19,
@@ -271755,7 +271758,9 @@
     "ev": -0.233,
     "reliability": 0.973,
     "priority": 9,
-    "level": "moyenne"
+    "level": "moyenne",
+    "status": "lost",
+    "return": 0.0
    },
    {
     "kind": "mix",
@@ -271873,7 +271878,10 @@
       "odds_source": "estimée",
       "p_win": 0.541,
       "p_push": 0.259,
-      "min_odds": 1.41
+      "min_odds": 1.41,
+      "goals": 6,
+      "score": "6-0",
+      "result": "won"
      },
      {
       "id": "20261226|E1|Charlton|Southampton",
@@ -271895,7 +271903,9 @@
     "ev": -0.202,
     "reliability": 0.984,
     "priority": 12,
-    "level": "moyenne"
+    "level": "moyenne",
+    "status": "won",
+    "return": 2.565
    },
    {
     "kind": "dc",
@@ -272404,7 +272414,10 @@
       "odds_source": "estimée",
       "p_win": 0.8,
       "p_push": 0.0,
-      "min_odds": 1.29
+      "min_odds": 1.29,
+      "goals": 6,
+      "score": "6-0",
+      "result": "won"
      }
     ],
     "odds": 2.0,
@@ -272413,7 +272426,9 @@
     "ev": -0.199,
     "reliability": 0.974,
     "priority": 22,
-    "level": "moyenne"
+    "level": "moyenne",
+    "status": "lost",
+    "return": 0.0
    },
    {
     "kind": "buts15",
@@ -279554,8 +279569,53 @@
  },
  "2026-12-27": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
+   {
+    "kind": "buts20",
+    "label": "Coupon +2 (remboursé à 2 buts)",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261227|I2|Mantova|Padova",
+      "market": "o20",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.586,
+      "p_push": 0.22,
+      "min_odds": 1.37
+     },
+     {
+      "id": "20261227|I2|Catanzaro|Empoli",
+      "market": "o20",
+      "team": null,
+      "odds": 1.34,
+      "odds_source": "estimée",
+      "p_win": 0.562,
+      "p_push": 0.217,
+      "min_odds": 1.44
+     },
+     {
+      "id": "20261227|P1|Santa Clara|Estrela",
+      "market": "o20",
+      "team": null,
+      "odds": 1.5,
+      "odds_source": "estimée",
+      "p_win": 0.486,
+      "p_push": 0.248,
+      "min_odds": 1.59
+     }
+    ],
+    "odds": 2.59,
+    "p_win": 0.16,
+    "p_not_lose": 0.461,
+    "ev": -0.168,
+    "reliability": 1.087,
+    "priority": 1,
+    "level": "moyenne"
+   },
    {
     "kind": "mix",
     "label": "Coupon mix",
@@ -279568,7 +279628,7 @@
       "team": null,
       "odds": 1.2,
       "odds_source": "estimée",
-      "p_win": 0.805,
+      "p_win": 0.806,
       "p_push": 0.0,
       "min_odds": 1.28
      },
@@ -279586,53 +279646,8 @@
     "odds": 2.02,
     "p_win": 0.439,
     "p_not_lose": 0.439,
-    "ev": -0.205,
+    "ev": -0.204,
     "reliability": 1.071,
-    "priority": 1,
-    "level": "moyenne"
-   },
-   {
-    "kind": "buts20",
-    "label": "Coupon +2 (remboursé à 2 buts)",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261227|I2|Mantova|Padova",
-      "market": "o20",
-      "team": null,
-      "odds": 1.29,
-      "odds_source": "estimée",
-      "p_win": 0.585,
-      "p_push": 0.22,
-      "min_odds": 1.37
-     },
-     {
-      "id": "20261227|I2|Catanzaro|Empoli",
-      "market": "o20",
-      "team": null,
-      "odds": 1.34,
-      "odds_source": "estimée",
-      "p_win": 0.561,
-      "p_push": 0.217,
-      "min_odds": 1.44
-     },
-     {
-      "id": "20261227|P1|Santa Clara|Estrela",
-      "market": "o20",
-      "team": null,
-      "odds": 1.5,
-      "odds_source": "estimée",
-      "p_win": 0.486,
-      "p_push": 0.248,
-      "min_odds": 1.59
-     }
-    ],
-    "odds": 2.59,
-    "p_win": 0.159,
-    "p_not_lose": 0.46,
-    "ev": -0.17,
-    "reliability": 1.087,
     "priority": 2,
     "level": "moyenne"
    },
@@ -279713,15 +279728,15 @@
       "team": null,
       "odds": 1.56,
       "odds_source": "estimée",
-      "p_win": 0.437,
+      "p_win": 0.438,
       "p_push": 0.295,
       "min_odds": 1.66
      }
     ],
     "odds": 2.69,
-    "p_win": 0.142,
+    "p_win": 0.143,
     "p_not_lose": 0.456,
-    "ev": -0.179,
+    "ev": -0.178,
     "reliability": 1.075,
     "priority": 4,
     "level": "moyenne"
@@ -279748,15 +279763,15 @@
       "team": "Catanzaro",
       "odds": 1.77,
       "odds_source": "marché",
-      "p_win": 0.519,
+      "p_win": 0.522,
       "p_push": 0.0,
-      "min_odds": 1.99
+      "min_odds": 1.98
      }
     ],
     "odds": 2.07,
-    "p_win": 0.424,
-    "p_not_lose": 0.424,
-    "ev": -0.213,
+    "p_win": 0.426,
+    "p_not_lose": 0.426,
+    "ev": -0.208,
     "reliability": 1.071,
     "priority": 5,
     "level": "moyenne"
@@ -279783,16 +279798,16 @@
       "team": null,
       "odds": 1.34,
       "odds_source": "estimée",
-      "p_win": 0.542,
+      "p_win": 0.543,
       "p_push": 0.251,
       "min_odds": 1.42
      }
     ],
     "odds": 2.18,
-    "p_win": 0.307,
+    "p_win": 0.308,
     "p_not_lose": 0.45,
-    "ev": -0.188,
-    "reliability": 0.997,
+    "ev": -0.186,
+    "reliability": 1.004,
     "priority": 6,
     "level": "moyenne"
    },
@@ -279842,51 +279857,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "buts15",
-    "label": "Coupon +1,5",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261227|SC0|Hearts|Hibernian",
-      "market": "o15",
-      "team": null,
-      "odds": 1.2,
-      "odds_source": "estimée",
-      "p_win": 0.808,
-      "p_push": 0.0,
-      "min_odds": 1.27
-     },
-     {
-      "id": "20261227|I2|Cesena|Pisa",
-      "market": "o15",
-      "team": null,
-      "odds": 1.22,
-      "odds_source": "estimée",
-      "p_win": 0.794,
-      "p_push": 0.0,
-      "min_odds": 1.3
-     },
-     {
-      "id": "20261227|I2|Arezzo|Vicenza",
-      "market": "o15",
-      "team": null,
-      "odds": 1.37,
-      "odds_source": "estimée",
-      "p_win": 0.709,
-      "p_push": 0.0,
-      "min_odds": 1.45
-     }
-    ],
-    "odds": 2.01,
-    "p_win": 0.455,
-    "p_not_lose": 0.455,
-    "ev": -0.179,
-    "reliability": 1.068,
-    "priority": 8,
-    "level": "moyenne"
-   },
-   {
     "kind": "buts20",
     "label": "Coupon +2 (remboursé à 2 buts)",
     "scope": "Toutes ligues",
@@ -279909,7 +279879,7 @@
       "odds": 1.29,
       "odds_source": "estimée",
       "p_win": 0.564,
-      "p_push": 0.252,
+      "p_push": 0.251,
       "min_odds": 1.37
      },
      {
@@ -279928,7 +279898,7 @@
       "team": null,
       "odds": 1.34,
       "odds_source": "estimée",
-      "p_win": 0.528,
+      "p_win": 0.529,
       "p_push": 0.272,
       "min_odds": 1.42
      }
@@ -279938,7 +279908,7 @@
     "p_not_lose": 0.447,
     "ev": -0.189,
     "reliability": 1.072,
-    "priority": 9,
+    "priority": 8,
     "level": "moyenne"
    },
    {
@@ -279983,7 +279953,97 @@
     "p_not_lose": 0.419,
     "ev": -0.235,
     "reliability": 1.095,
+    "priority": 9,
+    "level": "moyenne"
+   },
+   {
+    "kind": "buts15",
+    "label": "Coupon +1,5",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261227|SC0|Hearts|Hibernian",
+      "market": "o15",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.808,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
+      "id": "20261227|I2|Cesena|Pisa",
+      "market": "o15",
+      "team": null,
+      "odds": 1.22,
+      "odds_source": "estimée",
+      "p_win": 0.794,
+      "p_push": 0.0,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20261227|I2|Arezzo|Vicenza",
+      "market": "o15",
+      "team": null,
+      "odds": 1.37,
+      "odds_source": "estimée",
+      "p_win": 0.709,
+      "p_push": 0.0,
+      "min_odds": 1.45
+     }
+    ],
+    "odds": 2.01,
+    "p_win": 0.455,
+    "p_not_lose": 0.455,
+    "ev": -0.179,
+    "reliability": 1.068,
     "priority": 10,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261227|E0|Crystal Palace|Arsenal",
+      "market": "o15",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.827,
+      "p_push": 0.0,
+      "min_odds": 1.24
+     },
+     {
+      "id": "20261227|E0|Man United|Nott'm Forest",
+      "market": "o15",
+      "team": null,
+      "odds": 1.18,
+      "odds_source": "estimée",
+      "p_win": 0.824,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     },
+     {
+      "id": "20261227|SC0|Hearts|Hibernian",
+      "market": "1",
+      "team": "Hearts",
+      "odds": 1.56,
+      "odds_source": "marché",
+      "p_win": 0.598,
+      "p_push": 0.0,
+      "min_odds": 1.72
+     }
+    ],
+    "odds": 2.15,
+    "p_win": 0.408,
+    "p_not_lose": 0.408,
+    "ev": -0.216,
+    "reliability": 0.995,
+    "priority": 11,
     "level": "moyenne"
    },
    {
@@ -280028,51 +280088,6 @@
     "p_not_lose": 0.45,
     "ev": -0.186,
     "reliability": 1.066,
-    "priority": 11,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261227|E0|Crystal Palace|Arsenal",
-      "market": "o15",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.827,
-      "p_push": 0.0,
-      "min_odds": 1.24
-     },
-     {
-      "id": "20261227|E0|Man United|Nott'm Forest",
-      "market": "o15",
-      "team": null,
-      "odds": 1.18,
-      "odds_source": "estimée",
-      "p_win": 0.824,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20261227|SC0|Hearts|Hibernian",
-      "market": "1",
-      "team": "Hearts",
-      "odds": 1.56,
-      "odds_source": "marché",
-      "p_win": 0.598,
-      "p_push": 0.0,
-      "min_odds": 1.72
-     }
-    ],
-    "odds": 2.15,
-    "p_win": 0.408,
-    "p_not_lose": 0.408,
-    "ev": -0.216,
-    "reliability": 0.987,
     "priority": 12,
     "level": "moyenne"
    },
@@ -280133,7 +280148,7 @@
       "team": null,
       "odds": 1.23,
       "odds_source": "estimée",
-      "p_win": 0.778,
+      "p_win": 0.779,
       "p_push": 0.0,
       "min_odds": 1.32
      },
@@ -280155,13 +280170,13 @@
       "odds_source": "estimée",
       "p_win": 0.733,
       "p_push": 0.0,
-      "min_odds": 1.41
+      "min_odds": 1.4
      }
     ],
     "odds": 2.04,
-    "p_win": 0.429,
-    "p_not_lose": 0.429,
-    "ev": -0.212,
+    "p_win": 0.43,
+    "p_not_lose": 0.43,
+    "ev": -0.211,
     "reliability": 1.066,
     "priority": 14,
     "level": "moyenne"
@@ -280207,7 +280222,7 @@
     "p_win": 0.301,
     "p_not_lose": 0.412,
     "ev": -0.238,
-    "reliability": 1.026,
+    "reliability": 1.03,
     "priority": 15,
     "level": "moyenne"
    },
@@ -280252,7 +280267,7 @@
     "p_win": 0.377,
     "p_not_lose": 0.377,
     "ev": -0.257,
-    "reliability": 1.017,
+    "reliability": 1.022,
     "priority": 16,
     "level": "basse"
    },
@@ -280307,7 +280322,7 @@
     "p_win": 0.389,
     "p_not_lose": 0.389,
     "ev": -0.289,
-    "reliability": 1.028,
+    "reliability": 1.031,
     "priority": 17,
     "level": "basse"
    },
@@ -280378,7 +280393,7 @@
       "team": null,
       "odds": 1.2,
       "odds_source": "estimée",
-      "p_win": 0.805,
+      "p_win": 0.806,
       "p_push": 0.0,
       "min_odds": 1.28
      },
@@ -280414,10 +280429,10 @@
      }
     ],
     "odds": 1.92,
-    "p_win": 0.457,
-    "p_not_lose": 0.457,
-    "ev": -0.207,
-    "reliability": 0.997,
+    "p_win": 0.458,
+    "p_not_lose": 0.458,
+    "ev": -0.206,
+    "reliability": 1.004,
     "priority": 19,
     "level": "moyenne"
    },
@@ -280530,7 +280545,7 @@
       "odds_source": "estimée",
       "p_win": 0.733,
       "p_push": 0.0,
-      "min_odds": 1.41
+      "min_odds": 1.4
      },
      {
       "id": "20261227|I2|Arezzo|Vicenza",
@@ -280605,7 +280620,7 @@
       "odds_source": "estimée",
       "p_win": 0.733,
       "p_push": 0.0,
-      "min_odds": 1.41
+      "min_odds": 1.4
      },
      {
       "id": "20261227|I2|Arezzo|Vicenza",
@@ -280700,7 +280715,7 @@
       "odds_source": "estimée",
       "p_win": 0.733,
       "p_push": 0.0,
-      "min_odds": 1.41
+      "min_odds": 1.4
      },
      {
       "id": "20261227|I2|Arezzo|Vicenza",
@@ -280823,9 +280838,9 @@
       "team": "Sudtirol",
       "odds": 2.73,
       "odds_source": "marché",
-      "p_win": 0.342,
+      "p_win": 0.344,
       "p_push": 0.0,
-      "min_odds": 3.02
+      "min_odds": 2.99
      },
      {
       "id": "20261227|I2|Arezzo|Vicenza",
@@ -280883,9 +280898,19 @@
       "team": "Catanzaro",
       "odds": 1.77,
       "odds_source": "marché",
-      "p_win": 0.519,
+      "p_win": 0.522,
       "p_push": 0.0,
-      "min_odds": 1.99
+      "min_odds": 1.98
+     },
+     {
+      "id": "20261227|I2|Cremonese|Ascoli",
+      "market": "1",
+      "team": "Cremonese",
+      "odds": 2.01,
+      "odds_source": "marché",
+      "p_win": 0.449,
+      "p_push": 0.0,
+      "min_odds": 2.29
      },
      {
       "id": "20261227|SC0|Hearts|Hibernian",
@@ -280898,16 +280923,6 @@
       "min_odds": 1.72
      },
      {
-      "id": "20261227|I2|Cremonese|Ascoli",
-      "market": "1",
-      "team": "Cremonese",
-      "odds": 2.01,
-      "odds_source": "marché",
-      "p_win": 0.446,
-      "p_push": 0.0,
-      "min_odds": 2.31
-     },
-     {
       "id": "20261227|I2|Cesena|Pisa",
       "market": "o15",
       "team": null,
@@ -280918,6 +280933,16 @@
       "min_odds": 1.3
      },
      {
+      "id": "20261227|I2|Modena|Palermo",
+      "market": "1",
+      "team": "Modena",
+      "odds": 2.17,
+      "odds_source": "marché",
+      "p_win": 0.407,
+      "p_push": 0.0,
+      "min_odds": 2.53
+     },
+     {
       "id": "20261227|E0|Coventry|Chelsea",
       "market": "2",
       "team": "Chelsea",
@@ -280926,23 +280951,13 @@
       "p_win": 0.567,
       "p_push": 0.0,
       "min_odds": 1.82
-     },
-     {
-      "id": "20261227|E0|Man United|Nott'm Forest",
-      "market": "1",
-      "team": "Man United",
-      "odds": 2.0,
-      "odds_source": "marché",
-      "p_win": 0.447,
-      "p_push": 0.0,
-      "min_odds": 2.3
      }
     ],
-    "odds": 1218.46,
+    "odds": 1322.03,
     "p_win": 0.0,
     "p_not_lose": 0.0,
-    "ev": -0.651,
-    "reliability": 1.052,
+    "ev": -0.649,
+    "reliability": 1.062,
     "priority": 24,
     "level": "basse"
    }
@@ -280951,7 +280966,7 @@
  },
  "2026-12-28": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -281028,78 +281043,8 @@
  },
  "2026-12-29": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261229|E1|Middlesbrough|Bolton",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.14,
-      "odds_source": "estimée",
-      "p_win": 0.673,
-      "p_push": 0.189,
-      "min_odds": 1.24
-     },
-     {
-      "id": "20261229|P1|Casa Pia|Famalicao",
-      "market": "a15",
-      "team": null,
-      "odds": 1.96,
-      "odds_source": "estimée",
-      "p_win": 0.481,
-      "p_push": 0.0,
-      "min_odds": 2.14
-     }
-    ],
-    "odds": 2.23,
-    "p_win": 0.324,
-    "p_not_lose": 0.415,
-    "ev": -0.196,
-    "reliability": 1.016,
-    "priority": 1,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261229|E1|Watford|Wolves",
-      "market": "a15",
-      "team": null,
-      "odds": 1.79,
-      "odds_source": "estimée",
-      "p_win": 0.527,
-      "p_push": 0.0,
-      "min_odds": 1.96
-     },
-     {
-      "id": "20261229|P1|Benfica|Sp Lisbon",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.14,
-      "odds_source": "estimée",
-      "p_win": 0.829,
-      "p_push": 0.0,
-      "min_odds": 1.24
-     }
-    ],
-    "odds": 2.04,
-    "p_win": 0.437,
-    "p_not_lose": 0.437,
-    "ev": -0.199,
-    "reliability": 1.016,
-    "priority": 2,
-    "level": "moyenne"
-   },
    {
     "kind": "buts20",
     "label": "Coupon +2 (remboursé à 2 buts)",
@@ -281141,43 +281086,8 @@
     "p_win": 0.117,
     "p_not_lose": 0.455,
     "ev": -0.164,
-    "reliability": 0.989,
-    "priority": 3,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261229|E0|Tottenham|Brighton",
-      "market": "o20",
-      "team": null,
-      "odds": 1.29,
-      "odds_source": "estimée",
-      "p_win": 0.531,
-      "p_push": 0.293,
-      "min_odds": 1.37
-     },
-     {
-      "id": "20261229|E2|Reading|Peterboro",
-      "market": "1",
-      "team": "Reading",
-      "odds": 1.7,
-      "odds_source": "estimée",
-      "p_win": 0.556,
-      "p_push": 0.0,
-      "min_odds": 1.85
-     }
-    ],
-    "odds": 2.19,
-    "p_win": 0.295,
-    "p_not_lose": 0.458,
-    "ev": -0.169,
-    "reliability": 0.917,
-    "priority": 4,
+    "reliability": 1.023,
+    "priority": 1,
     "level": "moyenne"
    },
    {
@@ -281211,8 +281121,78 @@
     "p_win": 0.326,
     "p_not_lose": 0.441,
     "ev": -0.174,
-    "reliability": 0.952,
-    "priority": 5,
+    "reliability": 0.988,
+    "priority": 2,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261229|E1|West Brom|Preston",
+      "market": "h15",
+      "team": null,
+      "odds": 1.83,
+      "odds_source": "estimée",
+      "p_win": 0.516,
+      "p_push": 0.0,
+      "min_odds": 2.0
+     },
+     {
+      "id": "20261229|P1|Benfica|Sp Lisbon",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.14,
+      "odds_source": "estimée",
+      "p_win": 0.829,
+      "p_push": 0.0,
+      "min_odds": 1.24
+     }
+    ],
+    "odds": 2.09,
+    "p_win": 0.428,
+    "p_not_lose": 0.428,
+    "ev": -0.201,
+    "reliability": 1.03,
+    "priority": 3,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261229|E0|Tottenham|Brighton",
+      "market": "o20",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.531,
+      "p_push": 0.293,
+      "min_odds": 1.37
+     },
+     {
+      "id": "20261229|E1|Norwich|Charlton",
+      "market": "1",
+      "team": "Norwich",
+      "odds": 1.69,
+      "odds_source": "estimée",
+      "p_win": 0.559,
+      "p_push": 0.0,
+      "min_odds": 1.84
+     }
+    ],
+    "odds": 2.18,
+    "p_win": 0.297,
+    "p_not_lose": 0.461,
+    "ev": -0.169,
+    "reliability": 0.932,
+    "priority": 4,
     "level": "moyenne"
    },
    {
@@ -281256,7 +281236,42 @@
     "p_win": 0.457,
     "p_not_lose": 0.457,
     "ev": -0.172,
-    "reliability": 1.016,
+    "reliability": 1.06,
+    "priority": 5,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261229|E2|Plymouth|Milton Keynes Dons",
+      "market": "u45",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.843,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20261229|P1|Casa Pia|Famalicao",
+      "market": "a15",
+      "team": null,
+      "odds": 1.96,
+      "odds_source": "estimée",
+      "p_win": 0.481,
+      "p_push": 0.0,
+      "min_odds": 2.14
+     }
+    ],
+    "odds": 2.2,
+    "p_win": 0.405,
+    "p_not_lose": 0.405,
+    "ev": -0.207,
+    "reliability": 1.028,
     "priority": 6,
     "level": "moyenne"
    },
@@ -281311,7 +281326,7 @@
     "p_win": 0.266,
     "p_not_lose": 0.402,
     "ev": -0.276,
-    "reliability": 1.048,
+    "reliability": 1.081,
     "priority": 7,
     "level": "moyenne"
    },
@@ -281332,66 +281347,66 @@
       "min_odds": 1.22
      },
      {
-      "id": "20261229|E0|Everton|Man City",
-      "market": "2",
-      "team": "Man City",
-      "odds": 1.84,
+      "id": "20261229|E3|Crewe|Tranmere",
+      "market": "1",
+      "team": "Crewe",
+      "odds": 1.93,
       "odds_source": "estimée",
-      "p_win": 0.511,
+      "p_win": 0.488,
       "p_push": 0.0,
-      "min_odds": 2.01
+      "min_odds": 2.11
      }
     ],
-    "odds": 2.06,
-    "p_win": 0.433,
-    "p_not_lose": 0.433,
-    "ev": -0.199,
-    "reliability": 0.911,
+    "odds": 2.16,
+    "p_win": 0.414,
+    "p_not_lose": 0.414,
+    "ev": -0.202,
+    "reliability": 0.988,
     "priority": 8,
     "level": "moyenne"
    },
    {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "League Two",
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261229|E1|Watford|Wolves",
-      "market": "dnb2",
+      "id": "20261229|E3|Accrington|Rotherham",
+      "market": "o20",
       "team": null,
-      "odds": 1.33,
+      "odds": 1.32,
       "odds_source": "estimée",
-      "p_win": 0.528,
-      "p_push": 0.257,
-      "min_odds": 1.45
+      "p_win": 0.529,
+      "p_push": 0.228,
+      "min_odds": 1.5
      },
      {
-      "id": "20261229|E3|York|Fleetwood Town",
-      "market": "1X",
+      "id": "20261229|E3|Newport County|Shrewsbury",
+      "market": "o15",
       "team": null,
-      "odds": 1.28,
+      "odds": 1.25,
       "odds_source": "estimée",
-      "p_win": 0.74,
+      "p_win": 0.734,
       "p_push": 0.0,
-      "min_odds": 1.39
+      "min_odds": 1.4
      },
      {
-      "id": "20261229|E3|Rochdale|Salford",
-      "market": "X2",
+      "id": "20261229|E3|Colchester|Crawley Town",
+      "market": "o15",
       "team": null,
-      "odds": 1.28,
+      "odds": 1.34,
       "odds_source": "estimée",
-      "p_win": 0.739,
+      "p_win": 0.728,
       "p_push": 0.0,
-      "min_odds": 1.39
+      "min_odds": 1.42
      }
     ],
-    "odds": 2.18,
-    "p_win": 0.289,
-    "p_not_lose": 0.429,
-    "ev": -0.227,
-    "reliability": 0.973,
+    "odds": 2.21,
+    "p_win": 0.283,
+    "p_not_lose": 0.405,
+    "ev": -0.256,
+    "reliability": 1.06,
     "priority": 9,
     "level": "moyenne"
    },
@@ -281446,43 +281461,8 @@
     "p_win": 0.099,
     "p_not_lose": 0.422,
     "ev": -0.235,
-    "reliability": 1.028,
+    "reliability": 1.054,
     "priority": 10,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261229|E1|Norwich|Charlton",
-      "market": "o15",
-      "team": null,
-      "odds": 1.26,
-      "odds_source": "estimée",
-      "p_win": 0.769,
-      "p_push": 0.0,
-      "min_odds": 1.34
-     },
-     {
-      "id": "20261229|E1|Burnley|Lincoln",
-      "market": "1",
-      "team": "Burnley",
-      "odds": 1.64,
-      "odds_source": "estimée",
-      "p_win": 0.574,
-      "p_push": 0.0,
-      "min_odds": 1.79
-     }
-    ],
-    "odds": 2.07,
-    "p_win": 0.441,
-    "p_not_lose": 0.441,
-    "ev": -0.182,
-    "reliability": 0.887,
-    "priority": 11,
     "level": "moyenne"
    },
    {
@@ -281516,53 +281496,8 @@
     "p_win": 0.299,
     "p_not_lose": 0.449,
     "ev": -0.184,
-    "reliability": 0.958,
-    "priority": 12,
-    "level": "moyenne"
-   },
-   {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "League Two",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261229|E3|Accrington|Rotherham",
-      "market": "o20",
-      "team": null,
-      "odds": 1.32,
-      "odds_source": "estimée",
-      "p_win": 0.529,
-      "p_push": 0.228,
-      "min_odds": 1.5
-     },
-     {
-      "id": "20261229|E3|Newport County|Shrewsbury",
-      "market": "o15",
-      "team": null,
-      "odds": 1.25,
-      "odds_source": "estimée",
-      "p_win": 0.734,
-      "p_push": 0.0,
-      "min_odds": 1.4
-     },
-     {
-      "id": "20261229|E3|Colchester|Crawley Town",
-      "market": "o15",
-      "team": null,
-      "odds": 1.34,
-      "odds_source": "estimée",
-      "p_win": 0.728,
-      "p_push": 0.0,
-      "min_odds": 1.42
-     }
-    ],
-    "odds": 2.21,
-    "p_win": 0.283,
-    "p_not_lose": 0.405,
-    "ev": -0.256,
-    "reliability": 1.016,
-    "priority": 13,
+    "reliability": 0.986,
+    "priority": 11,
     "level": "moyenne"
    },
    {
@@ -281582,13 +281517,13 @@
       "min_odds": 1.48
      },
      {
-      "id": "20261229|E2|AFC Wimbledon|Luton",
+      "id": "20261229|E1|Burnley|Lincoln",
       "market": "o20",
       "team": null,
-      "odds": 1.38,
+      "odds": 1.36,
       "odds_source": "estimée",
-      "p_win": 0.556,
-      "p_push": 0.201,
+      "p_win": 0.553,
+      "p_push": 0.206,
       "min_odds": 1.48
      },
      {
@@ -281602,12 +281537,47 @@
       "min_odds": 1.52
      }
     ],
-    "odds": 2.63,
-    "p_win": 0.15,
-    "p_not_lose": 0.44,
-    "ev": -0.199,
-    "reliability": 0.934,
-    "priority": 14,
+    "odds": 2.59,
+    "p_win": 0.149,
+    "p_not_lose": 0.441,
+    "ev": -0.206,
+    "reliability": 0.963,
+    "priority": 12,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261229|E1|Burnley|Lincoln",
+      "market": "1",
+      "team": "Burnley",
+      "odds": 1.64,
+      "odds_source": "estimée",
+      "p_win": 0.574,
+      "p_push": 0.0,
+      "min_odds": 1.79
+     },
+     {
+      "id": "20261229|E2|AFC Wimbledon|Luton",
+      "market": "o15",
+      "team": null,
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.757,
+      "p_push": 0.0,
+      "min_odds": 1.36
+     }
+    ],
+    "odds": 2.07,
+    "p_win": 0.435,
+    "p_not_lose": 0.435,
+    "ev": -0.195,
+    "reliability": 0.913,
+    "priority": 13,
     "level": "moyenne"
    },
    {
@@ -281617,42 +281587,42 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261229|E3|Newport County|Shrewsbury",
-      "market": "dnb1",
+      "id": "20261229|E1|Watford|Wolves",
+      "market": "dnb2",
       "team": null,
-      "odds": 1.39,
+      "odds": 1.33,
       "odds_source": "estimée",
-      "p_win": 0.513,
-      "p_push": 0.245,
-      "min_odds": 1.51
+      "p_win": 0.528,
+      "p_push": 0.257,
+      "min_odds": 1.45
      },
      {
-      "id": "20261229|E0|Hull|Leeds",
-      "market": "1X",
+      "id": "20261229|E3|Rochdale|Salford",
+      "market": "X2",
       "team": null,
-      "odds": 1.26,
+      "odds": 1.28,
       "odds_source": "estimée",
-      "p_win": 0.748,
+      "p_win": 0.739,
       "p_push": 0.0,
-      "min_odds": 1.38
+      "min_odds": 1.39
      },
      {
-      "id": "20261229|E2|Stockport|Huddersfield",
-      "market": "1X",
+      "id": "20261229|E0|Tottenham|Brighton",
+      "market": "X2",
       "team": null,
-      "odds": 1.26,
+      "odds": 1.28,
       "odds_source": "estimée",
-      "p_win": 0.747,
+      "p_win": 0.736,
       "p_push": 0.0,
-      "min_odds": 1.38
+      "min_odds": 1.4
      }
     ],
-    "odds": 2.21,
+    "odds": 2.18,
     "p_win": 0.287,
-    "p_not_lose": 0.424,
-    "ev": -0.235,
-    "reliability": 0.95,
-    "priority": 15,
+    "p_not_lose": 0.427,
+    "ev": -0.231,
+    "reliability": 0.975,
+    "priority": 14,
     "level": "moyenne"
    },
    {
@@ -281672,67 +281642,67 @@
       "min_odds": 1.33
      },
      {
-      "id": "20261229|E0|Tottenham|Brighton",
-      "market": "X2",
+      "id": "20261229|E2|Stockport|Huddersfield",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.43,
+      "odds_source": "estimée",
+      "p_win": 0.498,
+      "p_push": 0.245,
+      "min_odds": 1.56
+     },
+     {
+      "id": "20261229|E3|York|Fleetwood Town",
+      "market": "1X",
       "team": null,
       "odds": 1.28,
       "odds_source": "estimée",
-      "p_win": 0.736,
+      "p_win": 0.74,
       "p_push": 0.0,
-      "min_odds": 1.4
-     },
-     {
-      "id": "20261229|E3|Gillingham|Barnet",
-      "market": "X2",
-      "team": null,
-      "odds": 1.29,
-      "odds_source": "estimée",
-      "p_win": 0.734,
-      "p_push": 0.0,
-      "min_odds": 1.4
+      "min_odds": 1.39
      }
     ],
-    "odds": 2.01,
-    "p_win": 0.418,
-    "p_not_lose": 0.418,
-    "ev": -0.243,
-    "reliability": 0.946,
-    "priority": 16,
+    "odds": 2.23,
+    "p_win": 0.285,
+    "p_not_lose": 0.426,
+    "ev": -0.23,
+    "reliability": 0.962,
+    "priority": 15,
     "level": "moyenne"
    },
    {
-    "kind": "ligue",
-    "label": "Coupon championnat",
-    "scope": "Championship",
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261229|E1|Bristol City|Stoke",
-      "market": "o15",
-      "team": null,
-      "odds": 1.42,
+      "id": "20261229|E2|Reading|Peterboro",
+      "market": "1",
+      "team": "Reading",
+      "odds": 1.7,
       "odds_source": "estimée",
-      "p_win": 0.677,
+      "p_win": 0.556,
       "p_push": 0.0,
-      "min_odds": 1.52
+      "min_odds": 1.85
      },
      {
-      "id": "20261229|E1|Millwall|Portsmouth",
+      "id": "20261229|E2|Barnsley|Burton",
       "market": "o15",
       "team": null,
-      "odds": 1.42,
+      "odds": 1.21,
       "odds_source": "estimée",
-      "p_win": 0.661,
+      "p_win": 0.75,
       "p_push": 0.0,
-      "min_odds": 1.56
+      "min_odds": 1.37
      }
     ],
-    "odds": 2.02,
-    "p_win": 0.447,
-    "p_not_lose": 0.447,
-    "ev": -0.189,
-    "reliability": 0.887,
-    "priority": 17,
+    "odds": 2.06,
+    "p_win": 0.417,
+    "p_not_lose": 0.417,
+    "ev": -0.23,
+    "reliability": 0.911,
+    "priority": 16,
     "level": "moyenne"
    },
    {
@@ -281741,16 +281711,6 @@
     "scope": "Toutes ligues",
     "stake_pct": 1.0,
     "legs": [
-     {
-      "id": "20261229|E3|Newport County|Shrewsbury",
-      "market": "h05",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.816,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     },
      {
       "id": "20261229|E3|Swindon|Exeter",
       "market": "u35",
@@ -281762,6 +281722,26 @@
       "min_odds": 1.27
      },
      {
+      "id": "20261229|E3|Gillingham|Barnet",
+      "market": "a05",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.808,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
+      "id": "20261229|E1|Swansea|QPR",
+      "market": "h05",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.806,
+      "p_push": 0.0,
+      "min_odds": 1.28
+     },
+     {
       "id": "20261229|E1|Millwall|Portsmouth",
       "market": "dnb1",
       "team": null,
@@ -281770,23 +281750,58 @@
       "p_win": 0.49,
       "p_push": 0.278,
       "min_odds": 1.52
-     },
-     {
-      "id": "20261229|E2|Cambridge|Doncaster",
-      "market": "h05",
-      "team": null,
-      "odds": 1.19,
-      "odds_source": "estimée",
-      "p_win": 0.794,
-      "p_push": 0.0,
-      "min_odds": 1.3
      }
     ],
-    "odds": 2.24,
-    "p_win": 0.257,
-    "p_not_lose": 0.403,
-    "ev": -0.27,
-    "reliability": 0.955,
+    "odds": 2.23,
+    "p_win": 0.258,
+    "p_not_lose": 0.405,
+    "ev": -0.272,
+    "reliability": 0.988,
+    "priority": 17,
+    "level": "moyenne"
+   },
+   {
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "Championship",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261229|E1|Middlesbrough|Bolton",
+      "market": "o15",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.815,
+      "p_push": 0.0,
+      "min_odds": 1.26
+     },
+     {
+      "id": "20261229|E1|Watford|Wolves",
+      "market": "o20",
+      "team": null,
+      "odds": 1.46,
+      "odds_source": "estimée",
+      "p_win": 0.511,
+      "p_push": 0.232,
+      "min_odds": 1.55
+     },
+     {
+      "id": "20261229|E1|West Brom|Preston",
+      "market": "o15",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.716,
+      "p_push": 0.0,
+      "min_odds": 1.44
+     }
+    ],
+    "odds": 2.22,
+    "p_win": 0.298,
+    "p_not_lose": 0.434,
+    "ev": -0.218,
+    "reliability": 0.915,
     "priority": 18,
     "level": "moyenne"
    },
@@ -281831,8 +281846,63 @@
     "p_win": 0.292,
     "p_not_lose": 0.43,
     "ev": -0.226,
-    "reliability": 0.899,
+    "reliability": 0.911,
     "priority": 19,
+    "level": "moyenne"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261229|E1|Middlesbrough|Bolton",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.14,
+      "odds_source": "estimée",
+      "p_win": 0.673,
+      "p_push": 0.189,
+      "min_odds": 1.24
+     },
+     {
+      "id": "20261229|E1|West Brom|Preston",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.566,
+      "p_push": 0.263,
+      "min_odds": 1.34
+     },
+     {
+      "id": "20261229|E3|Newport County|Shrewsbury",
+      "market": "1X",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.762,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20261229|E0|Hull|Leeds",
+      "market": "1X",
+      "team": null,
+      "odds": 1.26,
+      "odds_source": "estimée",
+      "p_win": 0.748,
+      "p_push": 0.0,
+      "min_odds": 1.38
+     }
+    ],
+    "odds": 2.19,
+    "p_win": 0.217,
+    "p_not_lose": 0.407,
+    "ev": -0.265,
+    "reliability": 0.96,
+    "priority": 20,
     "level": "moyenne"
    },
    {
@@ -281842,52 +281912,67 @@
     "stake_pct": 1.0,
     "legs": [
      {
-      "id": "20261229|E2|Reading|Peterboro",
-      "market": "dnb1",
+      "id": "20261229|E2|Barnsley|Burton",
+      "market": "u45",
       "team": null,
-      "odds": 1.23,
+      "odds": 1.12,
       "odds_source": "estimée",
-      "p_win": 0.604,
-      "p_push": 0.214,
-      "min_odds": 1.34
+      "p_win": 0.841,
+      "p_push": 0.0,
+      "min_odds": 1.22
      },
      {
-      "id": "20261229|E2|Leyton Orient|Leicester",
-      "market": "h05",
+      "id": "20261229|E2|Stockport|Huddersfield",
+      "market": "h15",
       "team": null,
-      "odds": 1.18,
+      "odds": 2.0,
       "odds_source": "estimée",
-      "p_win": 0.798,
+      "p_win": 0.472,
       "p_push": 0.0,
-      "min_odds": 1.29
-     },
-     {
-      "id": "20261229|E3|Walsall|Chesterfield",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.2,
-      "odds_source": "estimée",
-      "p_win": 0.785,
-      "p_push": 0.0,
-      "min_odds": 1.31
-     },
-     {
-      "id": "20261229|E3|Northampton|Cheltenham",
-      "market": "u35",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.777,
-      "p_push": 0.0,
-      "min_odds": 1.33
+      "min_odds": 2.18
      }
     ],
-    "odds": 2.11,
-    "p_win": 0.294,
-    "p_not_lose": 0.398,
-    "ev": -0.282,
-    "reliability": 0.958,
-    "priority": 20,
+    "odds": 2.24,
+    "p_win": 0.397,
+    "p_not_lose": 0.397,
+    "ev": -0.209,
+    "reliability": 0.911,
+    "priority": 21,
+    "level": "basse"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261229|E0|Everton|Man City",
+      "market": "2",
+      "team": "Man City",
+      "odds": 1.84,
+      "odds_source": "estimée",
+      "p_win": 0.511,
+      "p_push": 0.0,
+      "min_odds": 2.01
+     },
+     {
+      "id": "20261229|E2|Plymouth|Milton Keynes Dons",
+      "market": "o20",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.523,
+      "p_push": 0.234,
+      "min_odds": 1.51
+     }
+    ],
+    "odds": 2.19,
+    "p_win": 0.267,
+    "p_not_lose": 0.387,
+    "ev": -0.278,
+    "reliability": 0.93,
+    "priority": 22,
     "level": "basse"
    },
    {
@@ -281917,6 +282002,16 @@
       "min_odds": 1.26
      },
      {
+      "id": "20261229|E0|Hull|Leeds",
+      "market": "o15",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.783,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     },
+     {
       "id": "20261229|E3|Rochdale|Salford",
       "market": "o15",
       "team": null,
@@ -281925,59 +282020,79 @@
       "p_win": 0.783,
       "p_push": 0.0,
       "min_odds": 1.32
-     },
-     {
-      "id": "20261229|E3|Accrington|Rotherham",
-      "market": "o15",
-      "team": null,
-      "odds": 1.22,
-      "odds_source": "estimée",
-      "p_win": 0.757,
-      "p_push": 0.0,
-      "min_odds": 1.36
      }
     ],
-    "odds": 2.0,
-    "p_win": 0.399,
-    "p_not_lose": 0.399,
-    "ev": -0.282,
-    "reliability": 1.028,
-    "priority": 21,
-    "level": "basse"
+    "odds": 2.04,
+    "p_win": 0.412,
+    "p_not_lose": 0.412,
+    "ev": -0.246,
+    "reliability": 1.026,
+    "priority": 23,
+    "level": "moyenne"
    },
    {
-    "kind": "mix",
-    "label": "Coupon mix",
+    "kind": "autres",
+    "label": "Autres paris",
     "scope": "Toutes ligues",
-    "stake_pct": 1.5,
+    "stake_pct": 1.0,
     "legs": [
      {
-      "id": "20261229|E3|Crewe|Tranmere",
-      "market": "1",
-      "team": "Crewe",
-      "odds": 1.93,
+      "id": "20261229|E1|Norwich|Charlton",
+      "market": "1X",
+      "team": null,
+      "odds": 1.12,
       "odds_source": "estimée",
-      "p_win": 0.488,
+      "p_win": 0.845,
       "p_push": 0.0,
-      "min_odds": 2.11
+      "min_odds": 1.22
      },
      {
-      "id": "20261229|E2|Plymouth|Milton Keynes Dons",
-      "market": "o15",
+      "id": "20261229|E2|Reading|Peterboro",
+      "market": "dnb1",
       "team": null,
-      "odds": 1.14,
+      "odds": 1.23,
       "odds_source": "estimée",
-      "p_win": 0.757,
+      "p_win": 0.604,
+      "p_push": 0.214,
+      "min_odds": 1.34
+     },
+     {
+      "id": "20261229|E3|Colchester|Crawley Town",
+      "market": "h05",
+      "team": null,
+      "odds": 1.13,
+      "odds_source": "estimée",
+      "p_win": 0.835,
       "p_push": 0.0,
-      "min_odds": 1.36
+      "min_odds": 1.23
+     },
+     {
+      "id": "20261229|E3|Port Vale|Bristol Rvs",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.579,
+      "p_push": 0.24,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20261229|E3|Newport County|Shrewsbury",
+      "market": "h05",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.816,
+      "p_push": 0.0,
+      "min_odds": 1.26
      }
     ],
-    "odds": 2.2,
-    "p_win": 0.369,
-    "p_not_lose": 0.369,
-    "ev": -0.276,
-    "reliability": 0.958,
-    "priority": 22,
+    "odds": 2.24,
+    "p_win": 0.201,
+    "p_not_lose": 0.386,
+    "ev": -0.303,
+    "reliability": 1.001,
+    "priority": 24,
     "level": "basse"
    },
    {
@@ -282021,74 +282136,9 @@
     "p_win": 0.439,
     "p_not_lose": 0.439,
     "ev": -0.201,
-    "reliability": 0.895,
-    "priority": 23,
+    "reliability": 0.912,
+    "priority": 25,
     "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261229|E3|Colchester|Crawley Town",
-      "market": "h05",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.835,
-      "p_push": 0.0,
-      "min_odds": 1.23
-     },
-     {
-      "id": "20261229|E3|Port Vale|Bristol Rvs",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.24,
-      "odds_source": "estimée",
-      "p_win": 0.579,
-      "p_push": 0.24,
-      "min_odds": 1.35
-     },
-     {
-      "id": "20261229|E2|AFC Wimbledon|Luton",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.821,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20261229|E2|Wigan|Notts County",
-      "market": "u35",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.821,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20261229|E2|Stockport|Huddersfield",
-      "market": "h05",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.817,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     }
-    ],
-    "odds": 2.13,
-    "p_win": 0.266,
-    "p_not_lose": 0.377,
-    "ev": -0.319,
-    "reliability": 0.946,
-    "priority": 24,
-    "level": "basse"
    },
    {
     "kind": "buts15",
@@ -282117,14 +282167,14 @@
       "min_odds": 1.22
      },
      {
-      "id": "20261229|E0|Hull|Leeds",
+      "id": "20261229|E3|Accrington|Rotherham",
       "market": "o15",
       "team": null,
-      "odds": 1.24,
+      "odds": 1.22,
       "odds_source": "estimée",
-      "p_win": 0.783,
+      "p_win": 0.757,
       "p_push": 0.0,
-      "min_odds": 1.32
+      "min_odds": 1.36
      },
      {
       "id": "20261229|E3|York|Fleetwood Town",
@@ -282137,12 +282187,12 @@
       "min_odds": 1.36
      }
     ],
-    "odds": 2.03,
-    "p_win": 0.42,
-    "p_not_lose": 0.42,
-    "ev": -0.232,
-    "reliability": 0.944,
-    "priority": 25,
+    "odds": 2.0,
+    "p_win": 0.406,
+    "p_not_lose": 0.406,
+    "ev": -0.269,
+    "reliability": 0.996,
+    "priority": 26,
     "level": "moyenne"
    },
    {
@@ -282196,8 +282246,8 @@
     "p_win": 0.481,
     "p_not_lose": 0.481,
     "ev": -0.231,
-    "reliability": 0.976,
-    "priority": 26,
+    "reliability": 0.989,
+    "priority": 27,
     "level": "moyenne"
    },
    {
@@ -282231,8 +282281,8 @@
     "p_win": 0.418,
     "p_not_lose": 0.418,
     "ev": -0.201,
-    "reliability": 0.893,
-    "priority": 27,
+    "reliability": 0.913,
+    "priority": 28,
     "level": "moyenne"
    },
    {
@@ -282242,14 +282292,14 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20261229|E1|West Brom|Preston",
+      "id": "20261229|E2|Wigan|Notts County",
       "market": "o20",
       "team": null,
-      "odds": 1.55,
+      "odds": 2.04,
       "odds_source": "estimée",
-      "p_win": 0.481,
-      "p_push": 0.235,
-      "min_odds": 1.64
+      "p_win": 0.358,
+      "p_push": 0.247,
+      "min_odds": 2.17
      },
      {
       "id": "20261229|E3|Grimsby|Oldham",
@@ -282270,68 +282320,13 @@
       "p_win": 0.484,
       "p_push": 0.211,
       "min_odds": 1.68
-     },
-     {
-      "id": "20261229|E1|Swansea|QPR",
-      "market": "h05",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.806,
-      "p_push": 0.0,
-      "min_odds": 1.28
      }
     ],
-    "odds": 4.44,
-    "p_win": 0.087,
-    "p_not_lose": 0.291,
-    "ev": -0.235,
-    "reliability": 0.984,
-    "priority": 28,
-    "level": "basse"
-   },
-   {
-    "kind": "large3",
-    "label": "Ticket large · cote 3 à 5",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E1|Bristol City|Stoke",
-      "market": "o20",
-      "team": null,
-      "odds": 1.71,
-      "odds_source": "estimée",
-      "p_win": 0.428,
-      "p_push": 0.249,
-      "min_odds": 1.81
-     },
-     {
-      "id": "20261229|E2|Wigan|Notts County",
-      "market": "o20",
-      "team": null,
-      "odds": 2.04,
-      "odds_source": "estimée",
-      "p_win": 0.358,
-      "p_push": 0.247,
-      "min_odds": 2.17
-     },
-     {
-      "id": "20261229|E3|Swindon|Exeter",
-      "market": "h05",
-      "team": null,
-      "odds": 1.31,
-      "odds_source": "estimée",
-      "p_win": 0.722,
-      "p_push": 0.0,
-      "min_odds": 1.43
-     }
-    ],
-    "odds": 4.57,
-    "p_win": 0.111,
-    "p_not_lose": 0.296,
-    "ev": -0.216,
-    "reliability": 0.934,
+    "odds": 5.0,
+    "p_win": 0.08,
+    "p_not_lose": 0.305,
+    "ev": -0.192,
+    "reliability": 1.039,
     "priority": 29,
     "level": "basse"
    },
@@ -282342,34 +282337,24 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20261229|E1|Middlesbrough|Bolton",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.835,
-      "p_push": 0.0,
-      "min_odds": 1.23
-     },
-     {
-      "id": "20261229|E1|Burnley|Lincoln",
+      "id": "20261229|E1|Southampton|West Ham",
       "market": "o20",
       "team": null,
-      "odds": 1.36,
+      "odds": 1.16,
       "odds_source": "estimée",
-      "p_win": 0.553,
-      "p_push": 0.206,
-      "min_odds": 1.48
+      "p_win": 0.625,
+      "p_push": 0.222,
+      "min_odds": 1.28
      },
      {
-      "id": "20261229|E2|Wycombe|Stevenage",
+      "id": "20261229|E1|Swansea|QPR",
       "market": "o20",
       "team": null,
-      "odds": 1.73,
+      "odds": 1.45,
       "odds_source": "estimée",
-      "p_win": 0.422,
-      "p_push": 0.25,
-      "min_odds": 1.83
+      "p_win": 0.479,
+      "p_push": 0.258,
+      "min_odds": 1.6
      },
      {
       "id": "20261229|E3|Northampton|Cheltenham",
@@ -282380,13 +282365,23 @@
       "p_win": 0.425,
       "p_push": 0.252,
       "min_odds": 1.81
+     },
+     {
+      "id": "20261229|E1|Bristol City|Stoke",
+      "market": "o20",
+      "team": null,
+      "odds": 1.71,
+      "odds_source": "estimée",
+      "p_win": 0.428,
+      "p_push": 0.249,
+      "min_odds": 1.81
      }
     ],
-    "odds": 4.55,
-    "p_win": 0.083,
-    "p_not_lose": 0.288,
-    "ev": -0.249,
-    "reliability": 0.922,
+    "odds": 4.92,
+    "p_win": 0.054,
+    "p_not_lose": 0.286,
+    "ev": -0.25,
+    "reliability": 0.951,
     "priority": 30,
     "level": "basse"
    },
@@ -282397,255 +282392,15 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20261229|E2|AFC Wimbledon|Luton",
-      "market": "u45",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.82,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     },
-     {
-      "id": "20261229|E2|Leyton Orient|Leicester",
-      "market": "o20",
-      "team": null,
-      "odds": 1.45,
-      "odds_source": "estimée",
-      "p_win": 0.499,
-      "p_push": 0.238,
-      "min_odds": 1.57
-     },
-     {
-      "id": "20261229|E2|Blackpool|Bradford",
-      "market": "o20",
-      "team": null,
-      "odds": 1.85,
-      "odds_source": "estimée",
-      "p_win": 0.404,
-      "p_push": 0.233,
-      "min_odds": 1.96
-     },
-     {
-      "id": "20261229|E2|Cambridge|Doncaster",
-      "market": "o20",
-      "team": null,
-      "odds": 1.46,
-      "odds_source": "estimée",
-      "p_win": 0.477,
-      "p_push": 0.251,
-      "min_odds": 1.62
-     }
-    ],
-    "odds": 4.5,
-    "p_win": 0.079,
-    "p_not_lose": 0.28,
-    "ev": -0.27,
-    "reliability": 0.899,
-    "priority": 31,
-    "level": "basse"
-   },
-   {
-    "kind": "favplus",
-    "label": "Favoris malins · cote 3 à 4,5 (victoire, une mi-temps ou buts)",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E3|Port Vale|Bristol Rvs",
-      "market": "h15",
-      "team": null,
-      "odds": 1.88,
-      "odds_source": "estimée",
-      "p_win": 0.501,
-      "p_push": 0.0,
-      "min_odds": 2.06
-     },
-     {
-      "id": "20261229|E1|Norwich|Charlton",
-      "market": "wh1",
-      "team": null,
-      "odds": 1.3,
-      "odds_source": "estimée",
-      "p_win": 0.725,
-      "p_push": 0.0,
-      "min_odds": 1.42
-     },
-     {
       "id": "20261229|E1|Birmingham|Cardiff",
-      "market": "wh1",
+      "market": "1X",
       "team": null,
-      "odds": 1.32,
+      "odds": 1.18,
       "odds_source": "estimée",
-      "p_win": 0.713,
+      "p_win": 0.803,
       "p_push": 0.0,
-      "min_odds": 1.44
-     }
-    ],
-    "odds": 3.23,
-    "p_win": 0.259,
-    "p_not_lose": 0.259,
-    "ev": -0.28,
-    "reliability": 0.93,
-    "priority": 32,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E1|West Brom|Preston",
-      "market": "1",
-      "team": "West Brom",
-      "odds": 1.83,
-      "odds_source": "estimée",
-      "p_win": 0.516,
-      "p_push": 0.0,
-      "min_odds": 2.0
+      "min_odds": 1.28
      },
-     {
-      "id": "20261229|E2|Stockport|Huddersfield",
-      "market": "1",
-      "team": "Stockport",
-      "odds": 2.05,
-      "odds_source": "estimée",
-      "p_win": 0.46,
-      "p_push": 0.0,
-      "min_odds": 2.24
-     }
-    ],
-    "odds": 3.75,
-    "p_win": 0.237,
-    "p_not_lose": 0.237,
-    "ev": -0.24,
-    "reliability": 0.893,
-    "priority": 33,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E1|Wrexham|Blackburn",
-      "market": "1",
-      "team": "Wrexham",
-      "odds": 2.08,
-      "odds_source": "estimée",
-      "p_win": 0.453,
-      "p_push": 0.0,
-      "min_odds": 2.27
-     },
-     {
-      "id": "20261229|E1|Southampton|West Ham",
-      "market": "1",
-      "team": "Southampton",
-      "odds": 2.12,
-      "odds_source": "estimée",
-      "p_win": 0.446,
-      "p_push": 0.0,
-      "min_odds": 2.31
-     }
-    ],
-    "odds": 4.41,
-    "p_win": 0.202,
-    "p_not_lose": 0.202,
-    "ev": -0.247,
-    "reliability": 0.887,
-    "priority": 34,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E1|Swansea|QPR",
-      "market": "1",
-      "team": "Swansea",
-      "odds": 2.15,
-      "odds_source": "estimée",
-      "p_win": 0.439,
-      "p_push": 0.0,
-      "min_odds": 2.35
-     },
-     {
-      "id": "20261229|E2|Cambridge|Doncaster",
-      "market": "1",
-      "team": "Cambridge",
-      "odds": 2.29,
-      "odds_source": "estimée",
-      "p_win": 0.412,
-      "p_push": 0.0,
-      "min_odds": 2.5
-     }
-    ],
-    "odds": 4.92,
-    "p_win": 0.181,
-    "p_not_lose": 0.181,
-    "ev": -0.251,
-    "reliability": 0.893,
-    "priority": 35,
-    "level": "basse"
-   },
-   {
-    "kind": "large5",
-    "label": "Ticket large · cote 5 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20261229|E1|Southampton|West Ham",
-      "market": "o45",
-      "team": null,
-      "odds": 4.04,
-      "odds_source": "estimée",
-      "p_win": 0.234,
-      "p_push": 0.0,
-      "min_odds": 4.41
-     },
-     {
-      "id": "20261229|E2|Plymouth|Milton Keynes Dons",
-      "market": "u45",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.843,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20261229|E2|Barnsley|Burton",
-      "market": "u45",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.841,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     }
-    ],
-    "odds": 5.07,
-    "p_win": 0.166,
-    "p_not_lose": 0.166,
-    "ev": -0.294,
-    "reliability": 0.895,
-    "priority": 36,
-    "level": "basse"
-   },
-   {
-    "kind": "large5",
-    "label": "Ticket large · cote 5 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
      {
       "id": "20261229|E1|Wrexham|Blackburn",
       "market": "o20",
@@ -282658,61 +282413,191 @@
      },
      {
       "id": "20261229|E2|Blackpool|Bradford",
-      "market": "u35",
+      "market": "o20",
+      "team": null,
+      "odds": 1.85,
+      "odds_source": "estimée",
+      "p_win": 0.404,
+      "p_push": 0.233,
+      "min_odds": 1.96
+     },
+     {
+      "id": "20261229|E3|Walsall|Chesterfield",
+      "market": "sh05",
       "team": null,
       "odds": 1.2,
       "odds_source": "estimée",
-      "p_win": 0.789,
+      "p_win": 0.785,
       "p_push": 0.0,
       "min_odds": 1.31
+     }
+    ],
+    "odds": 4.27,
+    "p_win": 0.107,
+    "p_not_lose": 0.275,
+    "ev": -0.281,
+    "reliability": 0.95,
+    "priority": 31,
+    "level": "basse"
+   },
+   {
+    "kind": "large3",
+    "label": "Ticket large · cote 3 à 5",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261229|E3|Port Vale|Bristol Rvs",
+      "market": "o20",
+      "team": null,
+      "odds": 1.44,
+      "odds_source": "estimée",
+      "p_win": 0.472,
+      "p_push": 0.224,
+      "min_odds": 1.7
      },
      {
-      "id": "20261229|E2|Wycombe|Stevenage",
-      "market": "u35",
+      "id": "20261229|E2|AFC Wimbledon|Luton",
+      "market": "o20",
       "team": null,
-      "odds": 1.22,
+      "odds": 1.38,
       "odds_source": "estimée",
-      "p_win": 0.775,
+      "p_win": 0.556,
+      "p_push": 0.201,
+      "min_odds": 1.48
+     },
+     {
+      "id": "20261229|E2|Leyton Orient|Leicester",
+      "market": "o20",
+      "team": null,
+      "odds": 1.45,
+      "odds_source": "estimée",
+      "p_win": 0.499,
+      "p_push": 0.238,
+      "min_odds": 1.57
+     },
+     {
+      "id": "20261229|E1|Millwall|Portsmouth",
+      "market": "o20",
+      "team": null,
+      "odds": 1.72,
+      "odds_source": "estimée",
+      "p_win": 0.393,
+      "p_push": 0.268,
+      "min_odds": 1.92
+     }
+    ],
+    "odds": 4.96,
+    "p_win": 0.051,
+    "p_not_lose": 0.257,
+    "ev": -0.313,
+    "reliability": 0.949,
+    "priority": 32,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261229|E2|Stockport|Huddersfield",
+      "market": "1",
+      "team": "Stockport",
+      "odds": 2.05,
+      "odds_source": "estimée",
+      "p_win": 0.46,
       "p_push": 0.0,
-      "min_odds": 1.33
+      "min_odds": 2.24
+     },
+     {
+      "id": "20261229|E1|Wrexham|Blackburn",
+      "market": "1",
+      "team": "Wrexham",
+      "odds": 2.08,
+      "odds_source": "estimée",
+      "p_win": 0.453,
+      "p_push": 0.0,
+      "min_odds": 2.27
+     }
+    ],
+    "odds": 4.26,
+    "p_win": 0.208,
+    "p_not_lose": 0.208,
+    "ev": -0.247,
+    "reliability": 0.913,
+    "priority": 33,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261229|E1|Southampton|West Ham",
+      "market": "1",
+      "team": "Southampton",
+      "odds": 2.12,
+      "odds_source": "estimée",
+      "p_win": 0.446,
+      "p_push": 0.0,
+      "min_odds": 2.31
+     },
+     {
+      "id": "20261229|E1|Swansea|QPR",
+      "market": "1",
+      "team": "Swansea",
+      "odds": 2.15,
+      "odds_source": "estimée",
+      "p_win": 0.439,
+      "p_push": 0.0,
+      "min_odds": 2.35
+     }
+    ],
+    "odds": 4.56,
+    "p_win": 0.196,
+    "p_not_lose": 0.196,
+    "ev": -0.247,
+    "reliability": 0.915,
+    "priority": 34,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261229|E2|Sheffield Weds|Mansfield",
+      "market": "1",
+      "team": "Sheffield Weds",
+      "odds": 2.15,
+      "odds_source": "estimée",
+      "p_win": 0.439,
+      "p_push": 0.0,
+      "min_odds": 2.34
      },
      {
       "id": "20261229|E3|Northampton|Cheltenham",
-      "market": "h05",
-      "team": null,
-      "odds": 1.24,
+      "market": "1",
+      "team": "Northampton",
+      "odds": 2.31,
       "odds_source": "estimée",
-      "p_win": 0.76,
+      "p_win": 0.409,
       "p_push": 0.0,
-      "min_odds": 1.36
-     },
-     {
-      "id": "20261229|E2|Wigan|Notts County",
-      "market": "X2",
-      "team": null,
-      "odds": 1.31,
-      "odds_source": "estimée",
-      "p_win": 0.723,
-      "p_push": 0.0,
-      "min_odds": 1.43
-     },
-     {
-      "id": "20261229|E3|Swindon|Exeter",
-      "market": "o20",
-      "team": null,
-      "odds": 1.88,
-      "odds_source": "estimée",
-      "p_win": 0.381,
-      "p_push": 0.263,
-      "min_odds": 1.99
+      "min_odds": 2.52
      }
     ],
-    "odds": 7.29,
-    "p_win": 0.054,
-    "p_not_lose": 0.148,
-    "ev": -0.377,
-    "reliability": 0.936,
-    "priority": 37,
+    "odds": 4.97,
+    "p_win": 0.18,
+    "p_not_lose": 0.18,
+    "ev": -0.251,
+    "reliability": 0.986,
+    "priority": 35,
     "level": "basse"
    },
    {
@@ -282722,42 +282607,42 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20261229|E1|West Brom|Preston",
-      "market": "h05",
+      "id": "20261229|E1|Burnley|Lincoln",
+      "market": "u45",
       "team": null,
-      "odds": 1.12,
+      "odds": 1.14,
       "odds_source": "estimée",
-      "p_win": 0.842,
+      "p_win": 0.825,
       "p_push": 0.0,
-      "min_odds": 1.22
+      "min_odds": 1.25
      },
      {
-      "id": "20261229|E1|Burnley|Lincoln",
+      "id": "20261229|E2|AFC Wimbledon|Luton",
       "market": "o45",
       "team": null,
-      "odds": 5.4,
+      "odds": 5.25,
       "odds_source": "estimée",
-      "p_win": 0.175,
+      "p_win": 0.18,
       "p_push": 0.0,
-      "min_odds": 5.89
+      "min_odds": 5.73
      },
      {
-      "id": "20261229|E2|Sheffield Weds|Mansfield",
-      "market": "h05",
+      "id": "20261229|E2|Wigan|Notts County",
+      "market": "u35",
       "team": null,
       "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.817,
+      "p_win": 0.821,
       "p_push": 0.0,
-      "min_odds": 1.26
+      "min_odds": 1.25
      }
     ],
-    "odds": 6.96,
-    "p_win": 0.12,
-    "p_not_lose": 0.12,
-    "ev": -0.306,
-    "reliability": 0.891,
-    "priority": 38,
+    "odds": 6.88,
+    "p_win": 0.122,
+    "p_not_lose": 0.122,
+    "ev": -0.304,
+    "reliability": 0.912,
+    "priority": 36,
     "level": "basse"
    },
    {
@@ -282777,6 +282662,16 @@
       "min_odds": 1.24
      },
      {
+      "id": "20261229|E3|Crewe|Tranmere",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.809,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
       "id": "20261229|E3|Colchester|Crawley Town",
       "market": "sh05",
       "team": null,
@@ -282787,24 +282682,14 @@
       "min_odds": 1.32
      },
      {
-      "id": "20261229|E3|Port Vale|Bristol Rvs",
+      "id": "20261229|E3|Rochdale|Salford",
       "market": "sh05",
       "team": null,
-      "odds": 1.22,
+      "odds": 1.17,
       "odds_source": "estimée",
-      "p_win": 0.773,
+      "p_win": 0.808,
       "p_push": 0.0,
-      "min_odds": 1.33
-     },
-     {
-      "id": "20261229|E3|Newport County|Shrewsbury",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.78,
-      "p_push": 0.0,
-      "min_odds": 1.32
+      "min_odds": 1.27
      },
      {
       "id": "20261229|E3|York|Fleetwood Town",
@@ -282817,32 +282702,32 @@
       "min_odds": 1.3
      },
      {
-      "id": "20261229|E3|Walsall|Chesterfield",
+      "id": "20261229|E3|Newport County|Shrewsbury",
       "market": "sh05",
       "team": null,
-      "odds": 1.2,
+      "odds": 1.21,
       "odds_source": "estimée",
-      "p_win": 0.785,
+      "p_win": 0.78,
       "p_push": 0.0,
-      "min_odds": 1.31
+      "min_odds": 1.32
      },
      {
-      "id": "20261229|E3|Crewe|Tranmere",
+      "id": "20261229|E3|Port Vale|Bristol Rvs",
       "market": "sh05",
       "team": null,
-      "odds": 1.17,
+      "odds": 1.22,
       "odds_source": "estimée",
-      "p_win": 0.809,
+      "p_win": 0.773,
       "p_push": 0.0,
-      "min_odds": 1.27
+      "min_odds": 1.33
      }
     ],
-    "odds": 3.4,
-    "p_win": 0.197,
-    "p_not_lose": 0.197,
-    "ev": -0.424,
-    "reliability": 1.034,
-    "priority": 39,
+    "odds": 3.32,
+    "p_win": 0.203,
+    "p_not_lose": 0.203,
+    "ev": -0.421,
+    "reliability": 1.072,
+    "priority": 37,
     "level": "basse"
    },
    {
@@ -282916,8 +282801,8 @@
     "p_win": 0.079,
     "p_not_lose": 0.079,
     "ev": -0.301,
-    "reliability": 0.979,
-    "priority": 40,
+    "reliability": 1.0,
+    "priority": 38,
     "level": "basse"
    },
    {
@@ -283021,8 +282906,8 @@
     "p_win": 0.021,
     "p_not_lose": 0.021,
     "ev": -0.382,
-    "reliability": 0.977,
-    "priority": 41,
+    "reliability": 1.004,
+    "priority": 39,
     "level": "basse"
    },
    {
@@ -283136,8 +283021,8 @@
     "p_win": 0.011,
     "p_not_lose": 0.011,
     "ev": -0.418,
-    "reliability": 0.969,
-    "priority": 42,
+    "reliability": 0.994,
+    "priority": 40,
     "level": "basse"
    },
    {
@@ -283231,8 +283116,8 @@
     "p_win": 0.001,
     "p_not_lose": 0.001,
     "ev": -0.479,
-    "reliability": 0.925,
-    "priority": 43,
+    "reliability": 0.949,
+    "priority": 41,
     "level": "basse"
    }
   ],
@@ -283240,43 +283125,8 @@
  },
  "2026-12-30": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20261230|SC0|Dundee United|Celtic",
-      "market": "ht05",
-      "team": null,
-      "odds": 1.18,
-      "odds_source": "estimée",
-      "p_win": 0.799,
-      "p_push": 0.0,
-      "min_odds": 1.29
-     },
-     {
-      "id": "20261230|SC0|Rangers|Dundee",
-      "market": "u35",
-      "team": null,
-      "odds": 1.81,
-      "odds_source": "estimée",
-      "p_win": 0.522,
-      "p_push": 0.0,
-      "min_odds": 1.97
-     }
-    ],
-    "odds": 2.14,
-    "p_win": 0.417,
-    "p_not_lose": 0.417,
-    "ev": -0.204,
-    "reliability": 1.088,
-    "priority": 1,
-    "level": "moyenne"
-   },
    {
     "kind": "mix",
     "label": "Coupon mix",
@@ -283318,7 +283168,42 @@
     "p_win": 0.24,
     "p_not_lose": 0.436,
     "ev": -0.202,
-    "reliability": 0.987,
+    "reliability": 0.995,
+    "priority": 1,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20261230|SC0|Dundee United|Celtic",
+      "market": "ht05",
+      "team": null,
+      "odds": 1.18,
+      "odds_source": "estimée",
+      "p_win": 0.799,
+      "p_push": 0.0,
+      "min_odds": 1.29
+     },
+     {
+      "id": "20261230|SC0|Rangers|Dundee",
+      "market": "u35",
+      "team": null,
+      "odds": 1.81,
+      "odds_source": "estimée",
+      "p_win": 0.522,
+      "p_push": 0.0,
+      "min_odds": 1.97
+     }
+    ],
+    "odds": 2.14,
+    "p_win": 0.417,
+    "p_not_lose": 0.417,
+    "ev": -0.204,
+    "reliability": 1.088,
     "priority": 2,
     "level": "moyenne"
    },
@@ -283473,7 +283358,7 @@
     "p_win": 0.141,
     "p_not_lose": 0.456,
     "ev": -0.178,
-    "reliability": 1.05,
+    "reliability": 1.053,
     "priority": 5,
     "level": "moyenne"
    },
@@ -283508,7 +283393,7 @@
     "p_win": 0.455,
     "p_not_lose": 0.455,
     "ev": -0.179,
-    "reliability": 0.936,
+    "reliability": 0.949,
     "priority": 6,
     "level": "moyenne"
    },
@@ -283543,7 +283428,7 @@
     "p_win": 0.436,
     "p_not_lose": 0.436,
     "ev": -0.198,
-    "reliability": 0.936,
+    "reliability": 0.949,
     "priority": 7,
     "level": "moyenne"
    },
@@ -283554,14 +283439,14 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20261230|E0|Ipswich|Chelsea",
+      "id": "20261230|E0|Fulham|Arsenal",
       "market": "dnb2",
       "team": null,
-      "odds": 1.16,
+      "odds": 1.17,
       "odds_source": "estimée",
-      "p_win": 0.646,
-      "p_push": 0.208,
-      "min_odds": 1.26
+      "p_win": 0.589,
+      "p_push": 0.273,
+      "min_odds": 1.27
      },
      {
       "id": "20261230|E0|Newcastle|Nott'm Forest",
@@ -283584,57 +283469,12 @@
       "min_odds": 1.59
      }
     ],
-    "odds": 2.13,
-    "p_win": 0.314,
-    "p_not_lose": 0.414,
-    "ev": -0.233,
-    "reliability": 1.006,
+    "odds": 2.15,
+    "p_win": 0.286,
+    "p_not_lose": 0.418,
+    "ev": -0.229,
+    "reliability": 1.014,
     "priority": 8,
-    "level": "moyenne"
-   },
-   {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20261230|E0|Fulham|Arsenal",
-      "market": "dnb2",
-      "team": null,
-      "odds": 1.17,
-      "odds_source": "estimée",
-      "p_win": 0.589,
-      "p_push": 0.273,
-      "min_odds": 1.27
-     },
-     {
-      "id": "20261230|SC0|Aberdeen|Motherwell",
-      "market": "X2",
-      "team": null,
-      "odds": 1.36,
-      "odds_source": "estimée",
-      "p_win": 0.692,
-      "p_push": 0.0,
-      "min_odds": 1.49
-     },
-     {
-      "id": "20261230|SC0|Kilmarnock|Falkirk",
-      "market": "X2",
-      "team": null,
-      "odds": 1.4,
-      "odds_source": "estimée",
-      "p_win": 0.673,
-      "p_push": 0.0,
-      "min_odds": 1.53
-     }
-    ],
-    "odds": 2.23,
-    "p_win": 0.274,
-    "p_not_lose": 0.401,
-    "ev": -0.237,
-    "reliability": 1.037,
-    "priority": 9,
     "level": "moyenne"
    },
    {
@@ -283668,8 +283508,88 @@
     "p_win": 0.418,
     "p_not_lose": 0.418,
     "ev": -0.179,
-    "reliability": 0.936,
+    "reliability": 0.949,
+    "priority": 9,
+    "level": "moyenne"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20261230|E0|Ipswich|Chelsea",
+      "market": "dnb2",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.646,
+      "p_push": 0.208,
+      "min_odds": 1.26
+     },
+     {
+      "id": "20261230|SC0|Aberdeen|Motherwell",
+      "market": "X2",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.692,
+      "p_push": 0.0,
+      "min_odds": 1.49
+     },
+     {
+      "id": "20261230|SC0|Kilmarnock|Falkirk",
+      "market": "X2",
+      "team": null,
+      "odds": 1.4,
+      "odds_source": "estimée",
+      "p_win": 0.673,
+      "p_push": 0.0,
+      "min_odds": 1.53
+     }
+    ],
+    "odds": 2.21,
+    "p_win": 0.301,
+    "p_not_lose": 0.398,
+    "ev": -0.241,
+    "reliability": 1.042,
     "priority": 10,
+    "level": "basse"
+   },
+   {
+    "kind": "favoris",
+    "label": "Ticket favoris",
+    "scope": "Toutes ligues",
+    "stake_pct": 2.0,
+    "legs": [
+     {
+      "id": "20261230|SC0|Dundee United|Celtic",
+      "market": "2",
+      "team": "Celtic",
+      "odds": 1.42,
+      "odds_source": "estimée",
+      "p_win": 0.666,
+      "p_push": 0.0,
+      "min_odds": 1.55
+     },
+     {
+      "id": "20261230|SC0|St Johnstone|Hearts",
+      "market": "2",
+      "team": "Hearts",
+      "odds": 1.55,
+      "odds_source": "estimée",
+      "p_win": 0.608,
+      "p_push": 0.0,
+      "min_odds": 1.69
+     }
+    ],
+    "odds": 2.2,
+    "p_win": 0.405,
+    "p_not_lose": 0.405,
+    "ev": -0.206,
+    "reliability": 1.088,
+    "priority": 11,
     "level": "moyenne"
    },
    {
@@ -283723,42 +283643,7 @@
     "p_win": 0.442,
     "p_not_lose": 0.442,
     "ev": -0.199,
-    "reliability": 1.012,
-    "priority": 11,
-    "level": "moyenne"
-   },
-   {
-    "kind": "favoris",
-    "label": "Ticket favoris",
-    "scope": "Toutes ligues",
-    "stake_pct": 2.0,
-    "legs": [
-     {
-      "id": "20261230|SC0|Dundee United|Celtic",
-      "market": "2",
-      "team": "Celtic",
-      "odds": 1.42,
-      "odds_source": "estimée",
-      "p_win": 0.666,
-      "p_push": 0.0,
-      "min_odds": 1.55
-     },
-     {
-      "id": "20261230|SC0|St Johnstone|Hearts",
-      "market": "2",
-      "team": "Hearts",
-      "odds": 1.55,
-      "odds_source": "estimée",
-      "p_win": 0.608,
-      "p_push": 0.0,
-      "min_odds": 1.69
-     }
-    ],
-    "odds": 2.2,
-    "p_win": 0.405,
-    "p_not_lose": 0.405,
-    "ev": -0.206,
-    "reliability": 1.088,
+    "reliability": 1.018,
     "priority": 12,
     "level": "moyenne"
    },
@@ -283803,7 +283688,7 @@
     "p_win": 0.315,
     "p_not_lose": 0.424,
     "ev": -0.232,
-    "reliability": 0.936,
+    "reliability": 0.949,
     "priority": 13,
     "level": "moyenne"
    },
@@ -283838,7 +283723,7 @@
     "p_win": 0.173,
     "p_not_lose": 0.251,
     "ev": -0.211,
-    "reliability": 1.012,
+    "reliability": 1.018,
     "priority": 14,
     "level": "basse"
    },
@@ -283943,7 +283828,7 @@
     "p_win": 0.181,
     "p_not_lose": 0.181,
     "ev": -0.493,
-    "reliability": 1.061,
+    "reliability": 1.063,
     "priority": 15,
     "level": "basse"
    },
@@ -283998,7 +283883,7 @@
     "p_win": 0.074,
     "p_not_lose": 0.074,
     "ev": -0.351,
-    "reliability": 1.012,
+    "reliability": 1.018,
     "priority": 16,
     "level": "basse"
    },
@@ -284073,7 +283958,7 @@
     "p_win": 0.023,
     "p_not_lose": 0.023,
     "ev": -0.429,
-    "reliability": 1.012,
+    "reliability": 1.018,
     "priority": 17,
     "level": "basse"
    },
@@ -284158,7 +284043,7 @@
     "p_win": 0.013,
     "p_not_lose": 0.013,
     "ev": -0.461,
-    "reliability": 1.001,
+    "reliability": 1.009,
     "priority": 18,
     "level": "basse"
    },
@@ -284273,7 +284158,7 @@
     "p_win": 0.001,
     "p_not_lose": 0.001,
     "ev": -0.539,
-    "reliability": 1.002,
+    "reliability": 1.01,
     "priority": 19,
     "level": "basse"
    }
@@ -286568,43 +286453,8 @@
  },
  "2027-01-01": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E3|Walsall|Cheltenham",
-      "market": "1",
-      "team": "Walsall",
-      "odds": 1.63,
-      "odds_source": "estimée",
-      "p_win": 0.58,
-      "p_push": 0.0,
-      "min_odds": 1.77
-     },
-     {
-      "id": "20270101|E1|Middlesbrough|Preston",
-      "market": "o15",
-      "team": null,
-      "odds": 1.23,
-      "odds_source": "estimée",
-      "p_win": 0.789,
-      "p_push": 0.0,
-      "min_odds": 1.31
-     }
-    ],
-    "odds": 2.0,
-    "p_win": 0.458,
-    "p_not_lose": 0.458,
-    "ev": -0.174,
-    "reliability": 0.952,
-    "priority": 1,
-    "level": "moyenne"
-   },
    {
     "kind": "mix",
     "label": "Coupon mix",
@@ -286636,7 +286486,42 @@
     "p_win": 0.285,
     "p_not_lose": 0.422,
     "ev": -0.229,
-    "reliability": 1.016,
+    "reliability": 1.06,
+    "priority": 1,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E3|Walsall|Cheltenham",
+      "market": "1",
+      "team": "Walsall",
+      "odds": 1.63,
+      "odds_source": "estimée",
+      "p_win": 0.58,
+      "p_push": 0.0,
+      "min_odds": 1.77
+     },
+     {
+      "id": "20270101|E2|Leyton Orient|Oxford",
+      "market": "o15",
+      "team": null,
+      "odds": 1.25,
+      "odds_source": "estimée",
+      "p_win": 0.778,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     }
+    ],
+    "odds": 2.04,
+    "p_win": 0.451,
+    "p_not_lose": 0.451,
+    "ev": -0.174,
+    "reliability": 0.986,
     "priority": 2,
     "level": "moyenne"
    },
@@ -286671,88 +286556,8 @@
     "p_win": 0.438,
     "p_not_lose": 0.438,
     "ev": -0.201,
-    "reliability": 0.958,
+    "reliability": 0.986,
     "priority": 3,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E2|Reading|Milton Keynes Dons",
-      "market": "o15",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.781,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     },
-     {
-      "id": "20270101|E3|Accrington|Shrewsbury",
-      "market": "1",
-      "team": "Accrington",
-      "odds": 1.74,
-      "odds_source": "estimée",
-      "p_win": 0.543,
-      "p_push": 0.0,
-      "min_odds": 1.9
-     }
-    ],
-    "odds": 2.0,
-    "p_win": 0.424,
-    "p_not_lose": 0.424,
-    "ev": -0.236,
-    "reliability": 0.958,
-    "priority": 4,
-    "level": "moyenne"
-   },
-   {
-    "kind": "buts20",
-    "label": "Coupon +2 (remboursé à 2 buts)",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20270101|E1|Middlesbrough|Preston",
-      "market": "o20",
-      "team": null,
-      "odds": 1.34,
-      "odds_source": "estimée",
-      "p_win": 0.563,
-      "p_push": 0.226,
-      "min_odds": 1.42
-     },
-     {
-      "id": "20270101|E2|Leyton Orient|Oxford",
-      "market": "o20",
-      "team": null,
-      "odds": 1.38,
-      "odds_source": "estimée",
-      "p_win": 0.524,
-      "p_push": 0.254,
-      "min_odds": 1.47
-     },
-     {
-      "id": "20270101|E3|Swindon|Crawley Town",
-      "market": "o20",
-      "team": null,
-      "odds": 1.43,
-      "odds_source": "estimée",
-      "p_win": 0.528,
-      "p_push": 0.223,
-      "min_odds": 1.51
-     }
-    ],
-    "odds": 2.64,
-    "p_win": 0.156,
-    "p_not_lose": 0.461,
-    "ev": -0.158,
-    "reliability": 0.934,
-    "priority": 5,
     "level": "moyenne"
    },
    {
@@ -286796,7 +286601,87 @@
     "p_win": 0.123,
     "p_not_lose": 0.441,
     "ev": -0.204,
-    "reliability": 0.973,
+    "reliability": 1.012,
+    "priority": 4,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E2|Reading|Milton Keynes Dons",
+      "market": "o15",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.781,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     },
+     {
+      "id": "20270101|E3|Accrington|Shrewsbury",
+      "market": "1",
+      "team": "Accrington",
+      "odds": 1.74,
+      "odds_source": "estimée",
+      "p_win": 0.543,
+      "p_push": 0.0,
+      "min_odds": 1.9
+     }
+    ],
+    "odds": 2.0,
+    "p_win": 0.424,
+    "p_not_lose": 0.424,
+    "ev": -0.236,
+    "reliability": 0.986,
+    "priority": 5,
+    "level": "moyenne"
+   },
+   {
+    "kind": "buts20",
+    "label": "Coupon +2 (remboursé à 2 buts)",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270101|E1|Middlesbrough|Preston",
+      "market": "o20",
+      "team": null,
+      "odds": 1.34,
+      "odds_source": "estimée",
+      "p_win": 0.563,
+      "p_push": 0.226,
+      "min_odds": 1.42
+     },
+     {
+      "id": "20270101|E2|Leyton Orient|Oxford",
+      "market": "o20",
+      "team": null,
+      "odds": 1.38,
+      "odds_source": "estimée",
+      "p_win": 0.524,
+      "p_push": 0.254,
+      "min_odds": 1.47
+     },
+     {
+      "id": "20270101|E3|Swindon|Crawley Town",
+      "market": "o20",
+      "team": null,
+      "odds": 1.43,
+      "odds_source": "estimée",
+      "p_win": 0.528,
+      "p_push": 0.223,
+      "min_odds": 1.51
+     }
+    ],
+    "odds": 2.64,
+    "p_win": 0.156,
+    "p_not_lose": 0.461,
+    "ev": -0.158,
+    "reliability": 0.962,
     "priority": 6,
     "level": "moyenne"
    },
@@ -286851,7 +286736,7 @@
     "p_win": 0.093,
     "p_not_lose": 0.445,
     "ev": -0.181,
-    "reliability": 0.996,
+    "reliability": 1.032,
     "priority": 7,
     "level": "moyenne"
    },
@@ -286896,7 +286781,7 @@
     "p_win": 0.435,
     "p_not_lose": 0.435,
     "ev": -0.211,
-    "reliability": 1.016,
+    "reliability": 1.06,
     "priority": 8,
     "level": "moyenne"
    },
@@ -286941,8 +286826,78 @@
     "p_win": 0.283,
     "p_not_lose": 0.421,
     "ev": -0.237,
-    "reliability": 0.989,
+    "reliability": 1.023,
     "priority": 9,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E1|Middlesbrough|Preston",
+      "market": "1",
+      "team": "Middlesbrough",
+      "odds": 1.56,
+      "odds_source": "estimée",
+      "p_win": 0.603,
+      "p_push": 0.0,
+      "min_odds": 1.71
+     },
+     {
+      "id": "20270101|E1|Derby|Blackburn",
+      "market": "o15",
+      "team": null,
+      "odds": 1.34,
+      "odds_source": "estimée",
+      "p_win": 0.726,
+      "p_push": 0.0,
+      "min_odds": 1.42
+     }
+    ],
+    "odds": 2.09,
+    "p_win": 0.438,
+    "p_not_lose": 0.438,
+    "ev": -0.18,
+    "reliability": 0.915,
+    "priority": 10,
+    "level": "moyenne"
+   },
+   {
+    "kind": "mix",
+    "label": "Coupon mix",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E1|Bristol City|West Ham",
+      "market": "o15",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.779,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     },
+     {
+      "id": "20270101|E3|Swindon|Crawley Town",
+      "market": "1",
+      "team": "Swindon",
+      "odds": 1.82,
+      "odds_source": "estimée",
+      "p_win": 0.517,
+      "p_push": 0.0,
+      "min_odds": 1.99
+     }
+    ],
+    "odds": 2.18,
+    "p_win": 0.403,
+    "p_not_lose": 0.403,
+    "ev": -0.216,
+    "reliability": 0.988,
+    "priority": 11,
     "level": "moyenne"
    },
    {
@@ -286953,13 +286908,13 @@
     "legs": [
      {
       "id": "20270101|E2|Sheffield Weds|Huddersfield",
-      "market": "o20",
+      "market": "o15",
       "team": null,
-      "odds": 1.38,
+      "odds": 1.25,
       "odds_source": "estimée",
-      "p_win": 0.511,
-      "p_push": 0.258,
-      "min_odds": 1.5
+      "p_win": 0.769,
+      "p_push": 0.0,
+      "min_odds": 1.34
      },
      {
       "id": "20270101|E2|Wigan|Bradford",
@@ -286972,12 +286927,12 @@
       "min_odds": 1.69
      }
     ],
-    "odds": 2.21,
-    "p_win": 0.311,
+    "odds": 2.0,
+    "p_win": 0.468,
     "p_not_lose": 0.468,
-    "ev": -0.157,
-    "reliability": 0.899,
-    "priority": 10,
+    "ev": -0.158,
+    "reliability": 0.911,
+    "priority": 12,
     "level": "moyenne"
    },
    {
@@ -287031,43 +286986,8 @@
     "p_win": 0.446,
     "p_not_lose": 0.446,
     "ev": -0.196,
-    "reliability": 0.996,
-    "priority": 11,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E1|Bristol City|West Ham",
-      "market": "o15",
-      "team": null,
-      "odds": 1.2,
-      "odds_source": "estimée",
-      "p_win": 0.779,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     },
-     {
-      "id": "20270101|E3|Swindon|Crawley Town",
-      "market": "1",
-      "team": "Swindon",
-      "odds": 1.82,
-      "odds_source": "estimée",
-      "p_win": 0.517,
-      "p_push": 0.0,
-      "min_odds": 1.99
-     }
-    ],
-    "odds": 2.18,
-    "p_win": 0.403,
-    "p_not_lose": 0.403,
-    "ev": -0.216,
-    "reliability": 0.952,
-    "priority": 12,
+    "reliability": 1.032,
+    "priority": 13,
     "level": "moyenne"
    },
    {
@@ -287077,14 +286997,14 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20270101|E1|Middlesbrough|Preston",
+      "id": "20270101|E1|Southampton|Cardiff",
       "market": "dnb1",
       "team": null,
       "odds": 1.12,
       "odds_source": "estimée",
-      "p_win": 0.657,
-      "p_push": 0.218,
-      "min_odds": 1.23
+      "p_win": 0.695,
+      "p_push": 0.173,
+      "min_odds": 1.22
      },
      {
       "id": "20270101|E3|Colchester|Rotherham",
@@ -287118,55 +287038,10 @@
      }
     ],
     "odds": 2.25,
-    "p_win": 0.213,
-    "p_not_lose": 0.404,
-    "ev": -0.27,
-    "reliability": 0.984,
-    "priority": 13,
-    "level": "moyenne"
-   },
-   {
-    "kind": "buts15",
-    "label": "Coupon +1,5",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E2|Leyton Orient|Oxford",
-      "market": "o15",
-      "team": null,
-      "odds": 1.25,
-      "odds_source": "estimée",
-      "p_win": 0.778,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     },
-     {
-      "id": "20270101|E2|Sheffield Weds|Huddersfield",
-      "market": "o15",
-      "team": null,
-      "odds": 1.25,
-      "odds_source": "estimée",
-      "p_win": 0.769,
-      "p_push": 0.0,
-      "min_odds": 1.34
-     },
-     {
-      "id": "20270101|E3|Colchester|Rotherham",
-      "market": "o15",
-      "team": null,
-      "odds": 1.29,
-      "odds_source": "estimée",
-      "p_win": 0.747,
-      "p_push": 0.0,
-      "min_odds": 1.38
-     }
-    ],
-    "odds": 2.02,
-    "p_win": 0.447,
-    "p_not_lose": 0.447,
-    "ev": -0.19,
-    "reliability": 0.938,
+    "p_win": 0.225,
+    "p_not_lose": 0.401,
+    "ev": -0.273,
+    "reliability": 1.024,
     "priority": 14,
     "level": "moyenne"
    },
@@ -287177,24 +287052,24 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20270101|E1|Southampton|Cardiff",
-      "market": "dnb1",
+      "id": "20270101|E2|Bromley|Stevenage",
+      "market": "dnb2",
       "team": null,
-      "odds": 1.12,
+      "odds": 1.28,
       "odds_source": "estimée",
-      "p_win": 0.695,
-      "p_push": 0.173,
-      "min_odds": 1.22
+      "p_win": 0.531,
+      "p_push": 0.28,
+      "min_odds": 1.4
      },
      {
-      "id": "20270101|E2|Barnsley|Notts County",
-      "market": "X2",
+      "id": "20270101|E1|West Brom|Stoke",
+      "market": "1X",
       "team": null,
-      "odds": 1.31,
+      "odds": 1.21,
       "odds_source": "estimée",
-      "p_win": 0.722,
+      "p_win": 0.78,
       "p_push": 0.0,
-      "min_odds": 1.43
+      "min_odds": 1.32
      },
      {
       "id": "20270101|E3|York|Salford",
@@ -287207,12 +287082,57 @@
       "min_odds": 1.53
      }
     ],
-    "odds": 2.05,
-    "p_win": 0.338,
-    "p_not_lose": 0.422,
-    "ev": -0.237,
-    "reliability": 0.934,
+    "odds": 2.17,
+    "p_win": 0.279,
+    "p_not_lose": 0.426,
+    "ev": -0.232,
+    "reliability": 0.962,
     "priority": 15,
+    "level": "moyenne"
+   },
+   {
+    "kind": "buts15",
+    "label": "Coupon +1,5",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E1|Middlesbrough|Preston",
+      "market": "o15",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.789,
+      "p_push": 0.0,
+      "min_odds": 1.31
+     },
+     {
+      "id": "20270101|E1|Swansea|Charlton",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.761,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20270101|E3|Colchester|Rotherham",
+      "market": "o15",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.747,
+      "p_push": 0.0,
+      "min_odds": 1.38
+     }
+    ],
+    "odds": 2.03,
+    "p_win": 0.449,
+    "p_not_lose": 0.449,
+    "ev": -0.182,
+    "reliability": 0.963,
+    "priority": 16,
     "level": "moyenne"
    },
    {
@@ -287246,8 +287166,53 @@
     "p_win": 0.408,
     "p_not_lose": 0.408,
     "ev": -0.206,
-    "reliability": 0.899,
-    "priority": 16,
+    "reliability": 0.911,
+    "priority": 17,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270101|E1|Bristol City|West Ham",
+      "market": "u45",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.84,
+      "p_push": 0.0,
+      "min_odds": 1.23
+     },
+     {
+      "id": "20270101|E1|Norwich|Lincoln",
+      "market": "h15",
+      "team": null,
+      "odds": 1.51,
+      "odds_source": "estimée",
+      "p_win": 0.623,
+      "p_push": 0.0,
+      "min_odds": 1.65
+     },
+     {
+      "id": "20270101|E3|Port Vale|Fleetwood Town",
+      "market": "h05",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.787,
+      "p_push": 0.0,
+      "min_odds": 1.31
+     }
+    ],
+    "odds": 2.03,
+    "p_win": 0.412,
+    "p_not_lose": 0.412,
+    "ev": -0.249,
+    "reliability": 0.963,
+    "priority": 18,
     "level": "moyenne"
    },
    {
@@ -287257,42 +287222,87 @@
     "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20270101|E1|Norwich|Lincoln",
-      "market": "o15",
+      "id": "20270101|E1|Bristol City|West Ham",
+      "market": "o20",
       "team": null,
-      "odds": 1.17,
+      "odds": 1.29,
       "odds_source": "estimée",
-      "p_win": 0.794,
-      "p_push": 0.0,
-      "min_odds": 1.3
+      "p_win": 0.531,
+      "p_push": 0.247,
+      "min_odds": 1.46
      },
      {
-      "id": "20270101|E1|Swansea|Charlton",
+      "id": "20270101|E1|Millwall|Wolves",
       "market": "o15",
       "team": null,
       "odds": 1.28,
       "odds_source": "estimée",
-      "p_win": 0.761,
+      "p_win": 0.758,
       "p_push": 0.0,
-      "min_odds": 1.35
+      "min_odds": 1.36
      },
      {
-      "id": "20270101|E1|Derby|Blackburn",
+      "id": "20270101|E1|Watford|QPR",
       "market": "o15",
       "team": null,
-      "odds": 1.34,
+      "odds": 1.33,
       "odds_source": "estimée",
-      "p_win": 0.726,
+      "p_win": 0.725,
       "p_push": 0.0,
       "min_odds": 1.42
      }
     ],
-    "odds": 2.01,
-    "p_win": 0.439,
-    "p_not_lose": 0.439,
-    "ev": -0.208,
-    "reliability": 0.887,
-    "priority": 17,
+    "odds": 2.2,
+    "p_win": 0.292,
+    "p_not_lose": 0.428,
+    "ev": -0.217,
+    "reliability": 0.915,
+    "priority": 19,
+    "level": "moyenne"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270101|E1|Swansea|Charlton",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.54,
+      "p_push": 0.269,
+      "min_odds": 1.39
+     },
+     {
+      "id": "20270101|E2|Blackpool|Doncaster",
+      "market": "1X",
+      "team": null,
+      "odds": 1.29,
+      "odds_source": "estimée",
+      "p_win": 0.732,
+      "p_push": 0.0,
+      "min_odds": 1.41
+     },
+     {
+      "id": "20270101|E2|Barnsley|Notts County",
+      "market": "X2",
+      "team": null,
+      "odds": 1.31,
+      "odds_source": "estimée",
+      "p_win": 0.722,
+      "p_push": 0.0,
+      "min_odds": 1.43
+     }
+    ],
+    "odds": 2.16,
+    "p_win": 0.285,
+    "p_not_lose": 0.428,
+    "ev": -0.228,
+    "reliability": 0.912,
+    "priority": 20,
     "level": "moyenne"
    },
    {
@@ -287336,152 +287346,7 @@
     "p_win": 0.43,
     "p_not_lose": 0.43,
     "ev": -0.218,
-    "reliability": 0.934,
-    "priority": 18,
-    "level": "moyenne"
-   },
-   {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E2|Bromley|Stevenage",
-      "market": "dnb2",
-      "team": null,
-      "odds": 1.28,
-      "odds_source": "estimée",
-      "p_win": 0.531,
-      "p_push": 0.28,
-      "min_odds": 1.4
-     },
-     {
-      "id": "20270101|E2|Blackpool|Doncaster",
-      "market": "1X",
-      "team": null,
-      "odds": 1.29,
-      "odds_source": "estimée",
-      "p_win": 0.732,
-      "p_push": 0.0,
-      "min_odds": 1.41
-     },
-     {
-      "id": "20270101|E2|Wigan|Bradford",
-      "market": "X2",
-      "team": null,
-      "odds": 1.32,
-      "odds_source": "estimée",
-      "p_win": 0.713,
-      "p_push": 0.0,
-      "min_odds": 1.44
-     }
-    ],
-    "odds": 2.18,
-    "p_win": 0.277,
-    "p_not_lose": 0.423,
-    "ev": -0.233,
-    "reliability": 0.899,
-    "priority": 19,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20270101|E2|Wycombe|Leicester",
-      "market": "u45",
-      "team": null,
-      "odds": 1.12,
-      "odds_source": "estimée",
-      "p_win": 0.841,
-      "p_push": 0.0,
-      "min_odds": 1.22
-     },
-     {
-      "id": "20270101|E1|Norwich|Lincoln",
-      "market": "h15",
-      "team": null,
-      "odds": 1.51,
-      "odds_source": "estimée",
-      "p_win": 0.623,
-      "p_push": 0.0,
-      "min_odds": 1.65
-     },
-     {
-      "id": "20270101|E3|Port Vale|Fleetwood Town",
-      "market": "h05",
-      "team": null,
-      "odds": 1.2,
-      "odds_source": "estimée",
-      "p_win": 0.787,
-      "p_push": 0.0,
-      "min_odds": 1.31
-     }
-    ],
-    "odds": 2.03,
-    "p_win": 0.412,
-    "p_not_lose": 0.412,
-    "ev": -0.248,
-    "reliability": 0.934,
-    "priority": 20,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20270101|E1|Wrexham|Bolton",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.33,
-      "odds_source": "estimée",
-      "p_win": 0.553,
-      "p_push": 0.222,
-      "min_odds": 1.45
-     },
-     {
-      "id": "20270101|E2|Wigan|Bradford",
-      "market": "u35",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.823,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
-      "id": "20270101|E2|Blackpool|Doncaster",
-      "market": "h05",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.814,
-      "p_push": 0.0,
-      "min_odds": 1.27
-     },
-     {
-      "id": "20270101|E3|Crewe|Oldham",
-      "market": "u35",
-      "team": null,
-      "odds": 1.22,
-      "odds_source": "estimée",
-      "p_win": 0.772,
-      "p_push": 0.0,
-      "min_odds": 1.33
-     }
-    ],
-    "odds": 2.16,
-    "p_win": 0.286,
-    "p_not_lose": 0.401,
-    "ev": -0.275,
-    "reliability": 0.925,
+    "reliability": 0.962,
     "priority": 21,
     "level": "moyenne"
    },
@@ -287536,7 +287401,7 @@
     "p_win": 0.498,
     "p_not_lose": 0.498,
     "ev": -0.181,
-    "reliability": 0.984,
+    "reliability": 1.024,
     "priority": 22,
     "level": "moyenne"
    },
@@ -287547,88 +287412,53 @@
     "stake_pct": 1.0,
     "legs": [
      {
-      "id": "20270101|E2|Reading|Milton Keynes Dons",
-      "market": "u45",
-      "team": null,
-      "odds": 1.14,
-      "odds_source": "estimée",
-      "p_win": 0.829,
-      "p_push": 0.0,
-      "min_odds": 1.24
-     },
-     {
-      "id": "20270101|E1|Birmingham|Portsmouth",
+      "id": "20270101|E1|Wrexham|Bolton",
       "market": "dnb1",
       "team": null,
-      "odds": 1.3,
+      "odds": 1.33,
       "odds_source": "estimée",
-      "p_win": 0.532,
-      "p_push": 0.266,
-      "min_odds": 1.42
+      "p_win": 0.553,
+      "p_push": 0.222,
+      "min_odds": 1.45
      },
      {
-      "id": "20270101|E2|Barnsley|Notts County",
-      "market": "a05",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.78,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     },
-     {
-      "id": "20270101|E2|AFC Wimbledon|Peterboro",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.779,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     }
-    ],
-    "odds": 2.17,
-    "p_win": 0.268,
-    "p_not_lose": 0.402,
-    "ev": -0.276,
-    "reliability": 0.896,
-    "priority": 23,
-    "level": "moyenne"
-   },
-   {
-    "kind": "mix",
-    "label": "Coupon mix",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270101|E1|Swansea|Charlton",
-      "market": "1",
-      "team": "Swansea",
-      "odds": 1.91,
-      "odds_source": "estimée",
-      "p_win": 0.493,
-      "p_push": 0.0,
-      "min_odds": 2.09
-     },
-     {
-      "id": "20270101|E1|Wrexham|Bolton",
-      "market": "o15",
+      "id": "20270101|E2|Wigan|Bradford",
+      "market": "u35",
       "team": null,
       "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.752,
+      "p_win": 0.823,
       "p_push": 0.0,
-      "min_odds": 1.37
+      "min_odds": 1.25
+     },
+     {
+      "id": "20270101|E2|Blackpool|Doncaster",
+      "market": "h05",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.814,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
+      "id": "20270101|E3|Crewe|Oldham",
+      "market": "u35",
+      "team": null,
+      "odds": 1.22,
+      "odds_source": "estimée",
+      "p_win": 0.772,
+      "p_push": 0.0,
+      "min_odds": 1.33
      }
     ],
-    "odds": 2.2,
-    "p_win": 0.371,
-    "p_not_lose": 0.371,
-    "ev": -0.274,
-    "reliability": 0.887,
-    "priority": 24,
-    "level": "basse"
+    "odds": 2.16,
+    "p_win": 0.286,
+    "p_not_lose": 0.401,
+    "ev": -0.275,
+    "reliability": 0.949,
+    "priority": 23,
+    "level": "moyenne"
    },
    {
     "kind": "autres",
@@ -287647,14 +287477,14 @@
       "min_odds": 1.25
      },
      {
-      "id": "20270101|E2|Sheffield Weds|Huddersfield",
-      "market": "sh05",
+      "id": "20270101|E1|Birmingham|Portsmouth",
+      "market": "dnb1",
       "team": null,
-      "odds": 1.18,
+      "odds": 1.3,
       "odds_source": "estimée",
-      "p_win": 0.798,
-      "p_push": 0.0,
-      "min_odds": 1.29
+      "p_win": 0.532,
+      "p_push": 0.266,
+      "min_odds": 1.42
      },
      {
       "id": "20270101|E1|West Brom|Stoke",
@@ -287667,23 +287497,23 @@
       "min_odds": 1.29
      },
      {
-      "id": "20270101|E1|Watford|QPR",
-      "market": "sh05",
+      "id": "20270101|E1|Derby|Blackburn",
+      "market": "h05",
       "team": null,
-      "odds": 1.24,
+      "odds": 1.22,
       "odds_source": "estimée",
-      "p_win": 0.762,
+      "p_win": 0.776,
       "p_push": 0.0,
-      "min_odds": 1.35
+      "min_odds": 1.33
      }
     ],
-    "odds": 2.0,
-    "p_win": 0.398,
-    "p_not_lose": 0.398,
-    "ev": -0.283,
-    "reliability": 0.89,
-    "priority": 25,
-    "level": "basse"
+    "odds": 2.17,
+    "p_win": 0.27,
+    "p_not_lose": 0.405,
+    "ev": -0.27,
+    "reliability": 0.915,
+    "priority": 24,
+    "level": "moyenne"
    },
    {
     "kind": "favoris",
@@ -287716,8 +287546,8 @@
     "p_win": 0.407,
     "p_not_lose": 0.407,
     "ev": -0.21,
-    "reliability": 0.887,
-    "priority": 26,
+    "reliability": 0.915,
+    "priority": 25,
     "level": "moyenne"
    },
    {
@@ -287727,24 +287557,24 @@
     "stake_pct": 1.0,
     "legs": [
      {
-      "id": "20270101|E1|Bristol City|West Ham",
+      "id": "20270101|E2|Reading|Milton Keynes Dons",
       "market": "u45",
       "team": null,
-      "odds": 1.12,
+      "odds": 1.14,
       "odds_source": "estimée",
-      "p_win": 0.84,
+      "p_win": 0.829,
       "p_push": 0.0,
-      "min_odds": 1.23
+      "min_odds": 1.24
      },
      {
-      "id": "20270101|E1|Derby|Blackburn",
-      "market": "h05",
+      "id": "20270101|E2|Sheffield Weds|Huddersfield",
+      "market": "sh05",
       "team": null,
-      "odds": 1.22,
+      "odds": 1.18,
       "odds_source": "estimée",
-      "p_win": 0.776,
+      "p_win": 0.798,
       "p_push": 0.0,
-      "min_odds": 1.33
+      "min_odds": 1.29
      },
      {
       "id": "20270101|E1|Millwall|Wolves",
@@ -287767,11 +287597,66 @@
       "min_odds": 1.34
      }
     ],
-    "odds": 2.03,
-    "p_win": 0.388,
-    "p_not_lose": 0.388,
+    "odds": 2.0,
+    "p_win": 0.394,
+    "p_not_lose": 0.394,
     "ev": -0.29,
-    "reliability": 0.887,
+    "reliability": 0.913,
+    "priority": 26,
+    "level": "basse"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270101|E2|Wycombe|Leicester",
+      "market": "u45",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.841,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20270101|E2|Barnsley|Notts County",
+      "market": "a05",
+      "team": null,
+      "odds": 1.21,
+      "odds_source": "estimée",
+      "p_win": 0.78,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     },
+     {
+      "id": "20270101|E2|AFC Wimbledon|Peterboro",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.21,
+      "odds_source": "estimée",
+      "p_win": 0.779,
+      "p_push": 0.0,
+      "min_odds": 1.32
+     },
+     {
+      "id": "20270101|E1|Watford|QPR",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.762,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     }
+    ],
+    "odds": 2.03,
+    "p_win": 0.389,
+    "p_not_lose": 0.389,
+    "ev": -0.289,
+    "reliability": 0.912,
     "priority": 27,
     "level": "basse"
    },
@@ -287782,16 +287667,6 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20270101|E1|Bristol City|West Ham",
-      "market": "a05",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.831,
-      "p_push": 0.0,
-      "min_odds": 1.24
-     },
-     {
       "id": "20270101|E2|Bromley|Stevenage",
       "market": "o20",
       "team": null,
@@ -287800,6 +287675,16 @@
       "p_win": 0.43,
       "p_push": 0.249,
       "min_odds": 1.8
+     },
+     {
+      "id": "20270101|E2|Sheffield Weds|Huddersfield",
+      "market": "o20",
+      "team": null,
+      "odds": 1.38,
+      "odds_source": "estimée",
+      "p_win": 0.511,
+      "p_push": 0.258,
+      "min_odds": 1.5
      },
      {
       "id": "20270101|E3|Port Vale|Fleetwood Town",
@@ -287813,20 +287698,20 @@
      },
      {
       "id": "20270101|E3|Crewe|Oldham",
-      "market": "o20",
+      "market": "h05",
       "team": null,
-      "odds": 1.63,
+      "odds": 1.23,
       "odds_source": "estimée",
-      "p_win": 0.428,
-      "p_push": 0.279,
-      "min_odds": 1.73
+      "p_win": 0.767,
+      "p_push": 0.0,
+      "min_odds": 1.34
      }
     ],
-    "odds": 4.95,
-    "p_win": 0.066,
-    "p_not_lose": 0.284,
-    "ev": -0.252,
-    "reliability": 0.955,
+    "odds": 4.56,
+    "p_win": 0.072,
+    "p_not_lose": 0.285,
+    "ev": -0.258,
+    "reliability": 0.986,
     "priority": 28,
     "level": "basse"
    },
@@ -287837,16 +287722,6 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20270101|E2|Wycombe|Leicester",
-      "market": "h05",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.814,
-      "p_push": 0.0,
-      "min_odds": 1.27
-     },
-     {
       "id": "20270101|E1|Birmingham|Portsmouth",
       "market": "o20",
       "team": null,
@@ -287855,6 +287730,16 @@
       "p_win": 0.416,
       "p_push": 0.288,
       "min_odds": 1.76
+     },
+     {
+      "id": "20270101|E1|Millwall|Wolves",
+      "market": "o20",
+      "team": null,
+      "odds": 1.47,
+      "odds_source": "estimée",
+      "p_win": 0.468,
+      "p_push": 0.289,
+      "min_odds": 1.56
      },
      {
       "id": "20270101|E1|Derby|Blackburn",
@@ -287867,27 +287752,117 @@
       "min_odds": 1.65
      },
      {
-      "id": "20270101|E2|Barnsley|Notts County",
-      "market": "o20",
+      "id": "20270101|E1|Watford|QPR",
+      "market": "u35",
       "team": null,
-      "odds": 1.61,
+      "odds": 1.25,
       "odds_source": "estimée",
-      "p_win": 0.451,
-      "p_push": 0.252,
-      "min_odds": 1.71
+      "p_win": 0.753,
+      "p_push": 0.0,
+      "min_odds": 1.37
      }
     ],
-    "odds": 4.78,
-    "p_win": 0.069,
-    "p_not_lose": 0.292,
-    "ev": -0.239,
-    "reliability": 0.893,
+    "odds": 4.7,
+    "p_win": 0.066,
+    "p_not_lose": 0.291,
+    "ev": -0.242,
+    "reliability": 0.915,
     "priority": 29,
     "level": "basse"
    },
    {
     "kind": "large3",
     "label": "Ticket large · cote 3 à 5",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270101|E2|Wycombe|Leicester",
+      "market": "o20",
+      "team": null,
+      "odds": 1.34,
+      "odds_source": "estimée",
+      "p_win": 0.526,
+      "p_push": 0.243,
+      "min_odds": 1.48
+     },
+     {
+      "id": "20270101|E1|Burnley|Sheffield United",
+      "market": "h05",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.769,
+      "p_push": 0.0,
+      "min_odds": 1.34
+     },
+     {
+      "id": "20270101|E2|AFC Wimbledon|Peterboro",
+      "market": "a05",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.768,
+      "p_push": 0.0,
+      "min_odds": 1.34
+     },
+     {
+      "id": "20270101|E2|Wigan|Bradford",
+      "market": "o20",
+      "team": null,
+      "odds": 2.04,
+      "odds_source": "estimée",
+      "p_win": 0.357,
+      "p_push": 0.251,
+      "min_odds": 2.16
+     }
+    ],
+    "odds": 4.14,
+    "p_win": 0.111,
+    "p_not_lose": 0.276,
+    "ev": -0.281,
+    "reliability": 0.912,
+    "priority": 30,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270101|E1|Wrexham|Bolton",
+      "market": "1",
+      "team": "Wrexham",
+      "odds": 1.86,
+      "odds_source": "estimée",
+      "p_win": 0.507,
+      "p_push": 0.0,
+      "min_odds": 2.03
+     },
+     {
+      "id": "20270101|E1|Birmingham|Portsmouth",
+      "market": "1",
+      "team": "Birmingham",
+      "odds": 1.94,
+      "odds_source": "estimée",
+      "p_win": 0.486,
+      "p_push": 0.0,
+      "min_odds": 2.12
+     }
+    ],
+    "odds": 3.61,
+    "p_win": 0.246,
+    "p_not_lose": 0.246,
+    "ev": -0.239,
+    "reliability": 0.915,
+    "priority": 31,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
     "scope": "Toutes ligues",
     "stake_pct": 0.5,
     "legs": [
@@ -287902,6 +287877,16 @@
       "min_odds": 1.25
      },
      {
+      "id": "20270101|E1|Norwich|Lincoln",
+      "market": "o45",
+      "team": null,
+      "odds": 5.11,
+      "odds_source": "estimée",
+      "p_win": 0.185,
+      "p_push": 0.0,
+      "min_odds": 5.58
+     },
+     {
       "id": "20270101|E2|Reading|Milton Keynes Dons",
       "market": "h05",
       "team": null,
@@ -287910,79 +287895,14 @@
       "p_win": 0.821,
       "p_push": 0.0,
       "min_odds": 1.25
-     },
-     {
-      "id": "20270101|E1|West Brom|Stoke",
-      "market": "o20",
-      "team": null,
-      "odds": 1.58,
-      "odds_source": "estimée",
-      "p_win": 0.431,
-      "p_push": 0.301,
-      "min_odds": 1.67
-     },
-     {
-      "id": "20270101|E1|Millwall|Wolves",
-      "market": "o20",
-      "team": null,
-      "odds": 1.47,
-      "odds_source": "estimée",
-      "p_win": 0.468,
-      "p_push": 0.289,
-      "min_odds": 1.56
-     },
-     {
-      "id": "20270101|E1|Watford|QPR",
-      "market": "o20",
-      "team": null,
-      "odds": 1.52,
-      "odds_source": "estimée",
-      "p_win": 0.451,
-      "p_push": 0.274,
-      "min_odds": 1.66
      }
     ],
-    "odds": 4.63,
-    "p_win": 0.062,
-    "p_not_lose": 0.272,
-    "ev": -0.292,
-    "reliability": 0.889,
-    "priority": 30,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20270101|E1|Birmingham|Portsmouth",
-      "market": "1",
-      "team": "Birmingham",
-      "odds": 1.94,
-      "odds_source": "estimée",
-      "p_win": 0.486,
-      "p_push": 0.0,
-      "min_odds": 2.12
-     },
-     {
-      "id": "20270101|E1|Burnley|Sheffield United",
-      "market": "1",
-      "team": "Burnley",
-      "odds": 2.52,
-      "odds_source": "estimée",
-      "p_win": 0.375,
-      "p_push": 0.0,
-      "min_odds": 2.75
-     }
-    ],
-    "odds": 4.89,
-    "p_win": 0.182,
-    "p_not_lose": 0.182,
-    "ev": -0.251,
-    "reliability": 0.887,
-    "priority": 31,
+    "odds": 6.7,
+    "p_win": 0.125,
+    "p_not_lose": 0.125,
+    "ev": -0.303,
+    "reliability": 0.914,
+    "priority": 32,
     "level": "basse"
    },
    {
@@ -287991,16 +287911,6 @@
     "scope": "Toutes ligues",
     "stake_pct": 0.25,
     "legs": [
-     {
-      "id": "20270101|E3|Newport County|Barnet",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.21,
-      "odds_source": "estimée",
-      "p_win": 0.782,
-      "p_push": 0.0,
-      "min_odds": 1.32
-     },
      {
       "id": "20270101|E3|Colchester|Rotherham",
       "market": "sh05",
@@ -288012,34 +287922,24 @@
       "min_odds": 1.31
      },
      {
-      "id": "20270101|E3|Accrington|Shrewsbury",
+      "id": "20270101|E3|Walsall|Cheltenham",
       "market": "sh05",
       "team": null,
-      "odds": 1.19,
+      "odds": 1.12,
       "odds_source": "estimée",
-      "p_win": 0.794,
+      "p_win": 0.844,
       "p_push": 0.0,
-      "min_odds": 1.3
+      "min_odds": 1.22
      },
      {
-      "id": "20270101|E3|Rochdale|Chesterfield",
+      "id": "20270101|E3|Newport County|Barnet",
       "market": "sh05",
       "team": null,
-      "odds": 1.17,
+      "odds": 1.21,
       "odds_source": "estimée",
-      "p_win": 0.806,
+      "p_win": 0.782,
       "p_push": 0.0,
-      "min_odds": 1.28
-     },
-     {
-      "id": "20270101|E3|York|Salford",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.813,
-      "p_push": 0.0,
-      "min_odds": 1.27
+      "min_odds": 1.32
      },
      {
       "id": "20270101|E3|Grimsby|Tranmere",
@@ -288052,22 +287952,42 @@
       "min_odds": 1.25
      },
      {
-      "id": "20270101|E3|Swindon|Crawley Town",
+      "id": "20270101|E3|Accrington|Shrewsbury",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.794,
+      "p_push": 0.0,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20270101|E3|York|Salford",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.813,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
+      "id": "20270101|E3|Rochdale|Chesterfield",
       "market": "sh05",
       "team": null,
       "odds": 1.17,
       "odds_source": "estimée",
-      "p_win": 0.803,
+      "p_win": 0.806,
       "p_push": 0.0,
       "min_odds": 1.28
      }
     ],
-    "odds": 3.16,
-    "p_win": 0.212,
-    "p_not_lose": 0.212,
-    "ev": -0.423,
-    "reliability": 1.016,
-    "priority": 32,
+    "odds": 3.02,
+    "p_win": 0.223,
+    "p_not_lose": 0.223,
+    "ev": -0.417,
+    "reliability": 1.06,
+    "priority": 33,
     "level": "basse"
    },
    {
@@ -288151,8 +288071,8 @@
     "p_win": 0.055,
     "p_not_lose": 0.055,
     "ev": -0.354,
-    "reliability": 0.892,
-    "priority": 33,
+    "reliability": 0.913,
+    "priority": 34,
     "level": "basse"
    },
    {
@@ -288246,8 +288166,8 @@
     "p_win": 0.028,
     "p_not_lose": 0.028,
     "ev": -0.395,
-    "reliability": 0.908,
-    "priority": 34,
+    "reliability": 0.932,
+    "priority": 35,
     "level": "basse"
    },
    {
@@ -288361,8 +288281,8 @@
     "p_win": 0.007,
     "p_not_lose": 0.007,
     "ev": -0.465,
-    "reliability": 0.916,
-    "priority": 35,
+    "reliability": 0.943,
+    "priority": 36,
     "level": "basse"
    },
    {
@@ -288456,8 +288376,8 @@
     "p_win": 0.0,
     "p_not_lose": 0.0,
     "ev": -0.498,
-    "reliability": 0.893,
-    "priority": 36,
+    "reliability": 0.913,
+    "priority": 37,
     "level": "basse"
    }
   ],
@@ -290720,7 +290640,7 @@
  },
  "2027-01-02": {
   "frozen": false,
-  "created": "2026-12-26T17:45+00:00",
+  "created": "2026-12-26T18:43+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -290758,41 +290678,6 @@
     "level": "moyenne"
    },
    {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20270102|SP2|Eibar|Sociedad B",
-      "market": "h15",
-      "team": null,
-      "odds": 1.6,
-      "odds_source": "estimée",
-      "p_win": 0.589,
-      "p_push": 0.0,
-      "min_odds": 1.75
-     },
-     {
-      "id": "20270102|F2|Dunkerque|Boulogne",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.39,
-      "odds_source": "estimée",
-      "p_win": 0.515,
-      "p_push": 0.242,
-      "min_odds": 1.52
-     }
-    ],
-    "odds": 2.22,
-    "p_win": 0.303,
-    "p_not_lose": 0.446,
-    "ev": -0.189,
-    "reliability": 1.018,
-    "priority": 2,
-    "level": "moyenne"
-   },
-   {
     "kind": "mix",
     "label": "Coupon mix",
     "scope": "Toutes ligues",
@@ -290823,8 +290708,8 @@
     "p_win": 0.35,
     "p_not_lose": 0.453,
     "ev": -0.172,
-    "reliability": 1.023,
-    "priority": 3,
+    "reliability": 1.03,
+    "priority": 2,
     "level": "moyenne"
    },
    {
@@ -290858,8 +290743,8 @@
     "p_win": 0.326,
     "p_not_lose": 0.448,
     "ev": -0.17,
-    "reliability": 1.023,
-    "priority": 4,
+    "reliability": 1.03,
+    "priority": 3,
     "level": "moyenne"
    },
    {
@@ -290893,8 +290778,8 @@
     "p_win": 0.322,
     "p_not_lose": 0.457,
     "ev": -0.173,
-    "reliability": 0.994,
-    "priority": 5,
+    "reliability": 1.0,
+    "priority": 4,
     "level": "moyenne"
    },
    {
@@ -290914,31 +290799,66 @@
       "min_odds": 1.37
      },
      {
-      "id": "20270102|SP2|Granada|Almeria",
-      "market": "o15",
+      "id": "20270102|E0|Nott'm Forest|Fulham",
+      "market": "o20",
       "team": null,
-      "odds": 1.22,
+      "odds": 1.38,
       "odds_source": "estimée",
-      "p_win": 0.76,
-      "p_push": 0.0,
-      "min_odds": 1.35
+      "p_win": 0.492,
+      "p_push": 0.301,
+      "min_odds": 1.46
      },
      {
       "id": "20270102|F2|Dunkerque|Boulogne",
-      "market": "o20",
+      "market": "o15",
       "team": null,
-      "odds": 1.44,
+      "odds": 1.29,
       "odds_source": "estimée",
-      "p_win": 0.54,
-      "p_push": 0.201,
-      "min_odds": 1.53
+      "p_win": 0.741,
+      "p_push": 0.0,
+      "min_odds": 1.39
      }
     ],
-    "odds": 2.21,
-    "p_win": 0.308,
-    "p_not_lose": 0.422,
-    "ev": -0.23,
-    "reliability": 0.99,
+    "odds": 2.24,
+    "p_win": 0.273,
+    "p_not_lose": 0.441,
+    "ev": -0.204,
+    "reliability": 0.966,
+    "priority": 5,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270102|I1|Roma|Frosinone",
+      "market": "ht05",
+      "team": null,
+      "odds": 1.15,
+      "odds_source": "estimée",
+      "p_win": 0.818,
+      "p_push": 0.0,
+      "min_odds": 1.26
+     },
+     {
+      "id": "20270102|SC0|Hearts|Kilmarnock",
+      "market": "u35",
+      "team": null,
+      "odds": 1.79,
+      "odds_source": "estimée",
+      "p_win": 0.526,
+      "p_push": 0.0,
+      "min_odds": 1.96
+     }
+    ],
+    "odds": 2.06,
+    "p_win": 0.43,
+    "p_not_lose": 0.43,
+    "ev": -0.205,
+    "reliability": 1.034,
     "priority": 6,
     "level": "moyenne"
    },
@@ -291018,7 +290938,7 @@
     "p_win": 0.304,
     "p_not_lose": 0.459,
     "ev": -0.172,
-    "reliability": 0.936,
+    "reliability": 0.949,
     "priority": 8,
     "level": "moyenne"
    },
@@ -291056,6 +290976,51 @@
     "reliability": 1.0,
     "priority": 9,
     "level": "moyenne"
+   },
+   {
+    "kind": "lignes",
+    "label": "Lignes de buts (une ligne par match, la plus sûre)",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270102|SP1|Vallecano|Ath Madrid",
+      "market": "o15",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.808,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     },
+     {
+      "id": "20270102|SP1|Sociedad|Osasuna",
+      "market": "o15",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.807,
+      "p_push": 0.0,
+      "min_odds": 1.28
+     },
+     {
+      "id": "20270102|SC0|Motherwell|St Johnstone",
+      "market": "o15",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.82,
+      "p_push": 0.0,
+      "min_odds": 1.26
+     }
+    ],
+    "odds": 1.71,
+    "p_win": 0.535,
+    "p_not_lose": 0.535,
+    "ev": -0.16,
+    "reliability": 1.103,
+    "priority": 10,
+    "level": "haute"
    },
    {
     "kind": "buts15",
@@ -291109,42 +291074,42 @@
     "p_not_lose": 0.442,
     "ev": -0.203,
     "reliability": 1.113,
-    "priority": 10,
+    "priority": 11,
     "level": "moyenne"
    },
    {
-    "kind": "autres",
-    "label": "Autres paris",
+    "kind": "favoris",
+    "label": "Ticket favoris",
     "scope": "Toutes ligues",
-    "stake_pct": 1.0,
+    "stake_pct": 2.0,
     "legs": [
      {
-      "id": "20270102|F2|Montpellier|Guingamp",
-      "market": "h15",
-      "team": null,
-      "odds": 1.83,
+      "id": "20270102|P1|Sp Lisbon|Santa Clara",
+      "market": "1",
+      "team": "Sp Lisbon",
+      "odds": 1.37,
       "odds_source": "estimée",
-      "p_win": 0.516,
+      "p_win": 0.69,
       "p_push": 0.0,
-      "min_odds": 2.0
+      "min_odds": 1.49
      },
      {
-      "id": "20270102|SC0|Dundee|Dundee United",
-      "market": "sh05",
-      "team": null,
-      "odds": 1.14,
+      "id": "20270102|SP2|Eibar|Sociedad B",
+      "market": "1",
+      "team": "Eibar",
+      "odds": 1.49,
       "odds_source": "estimée",
-      "p_win": 0.826,
+      "p_win": 0.634,
       "p_push": 0.0,
-      "min_odds": 1.25
+      "min_odds": 1.63
      }
     ],
-    "odds": 2.09,
-    "p_win": 0.426,
-    "p_not_lose": 0.426,
-    "ev": -0.203,
-    "reliability": 1.044,
-    "priority": 11,
+    "odds": 2.04,
+    "p_win": 0.437,
+    "p_not_lose": 0.437,
+    "ev": -0.198,
+    "reliability": 1.09,
+    "priority": 12,
     "level": "moyenne"
    },
    {
@@ -291184,16 +291149,6 @@
       "min_odds": 1.21
      },
      {
-      "id": "20270102|F1|Brest|Marseille",
-      "market": "o15",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.825,
-      "p_push": 0.0,
-      "min_odds": 1.25
-     },
-     {
       "id": "20270102|SC0|Motherwell|St Johnstone",
       "market": "o15",
       "team": null,
@@ -291202,94 +291157,114 @@
       "p_win": 0.82,
       "p_push": 0.0,
       "min_odds": 1.26
+     },
+     {
+      "id": "20270102|E0|Nott'm Forest|Fulham",
+      "market": "o15",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.793,
+      "p_push": 0.0,
+      "min_odds": 1.3
      }
     ],
-    "odds": 2.01,
-    "p_win": 0.425,
-    "p_not_lose": 0.425,
-    "ev": -0.231,
-    "reliability": 0.986,
-    "priority": 12,
+    "odds": 2.15,
+    "p_win": 0.409,
+    "p_not_lose": 0.409,
+    "ev": -0.216,
+    "reliability": 1.009,
+    "priority": 13,
     "level": "moyenne"
    },
    {
-    "kind": "lignes",
-    "label": "Lignes de buts (une ligne par match, la plus sûre)",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
+    "kind": "ligue",
+    "label": "Coupon championnat",
+    "scope": "LaLiga 2",
+    "stake_pct": 1.5,
     "legs": [
      {
-      "id": "20270102|SP1|Vallecano|Ath Madrid",
+      "id": "20270102|SP2|Granada|Almeria",
       "market": "o15",
       "team": null,
-      "odds": 1.2,
+      "odds": 1.22,
       "odds_source": "estimée",
-      "p_win": 0.808,
+      "p_win": 0.76,
       "p_push": 0.0,
-      "min_odds": 1.27
-     },
-     {
-      "id": "20270102|SP1|Sociedad|Osasuna",
-      "market": "o15",
-      "team": null,
-      "odds": 1.2,
-      "odds_source": "estimée",
-      "p_win": 0.807,
-      "p_push": 0.0,
-      "min_odds": 1.28
-     },
-     {
-      "id": "20270102|SC0|Motherwell|St Johnstone",
-      "market": "o15",
-      "team": null,
-      "odds": 1.19,
-      "odds_source": "estimée",
-      "p_win": 0.82,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     }
-    ],
-    "odds": 1.71,
-    "p_win": 0.535,
-    "p_not_lose": 0.535,
-    "ev": -0.16,
-    "reliability": 1.103,
-    "priority": 13,
-    "level": "haute"
-   },
-   {
-    "kind": "favoris",
-    "label": "Ticket favoris",
-    "scope": "Toutes ligues",
-    "stake_pct": 2.0,
-    "legs": [
-     {
-      "id": "20270102|P1|Sp Lisbon|Santa Clara",
-      "market": "1",
-      "team": "Sp Lisbon",
-      "odds": 1.37,
-      "odds_source": "estimée",
-      "p_win": 0.69,
-      "p_push": 0.0,
-      "min_odds": 1.49
+      "min_odds": 1.35
      },
      {
       "id": "20270102|SP2|Eibar|Sociedad B",
-      "market": "1",
-      "team": "Eibar",
-      "odds": 1.49,
+      "market": "o15",
+      "team": null,
+      "odds": 1.31,
       "odds_source": "estimée",
-      "p_win": 0.634,
+      "p_win": 0.741,
       "p_push": 0.0,
-      "min_odds": 1.63
+      "min_odds": 1.39
+     },
+     {
+      "id": "20270102|SP2|Valladolid|Burgos",
+      "market": "o15",
+      "team": null,
+      "odds": 1.35,
+      "odds_source": "estimée",
+      "p_win": 0.72,
+      "p_push": 0.0,
+      "min_odds": 1.43
      }
     ],
-    "odds": 2.04,
-    "p_win": 0.437,
-    "p_not_lose": 0.437,
-    "ev": -0.198,
-    "reliability": 1.09,
+    "odds": 2.16,
+    "p_win": 0.405,
+    "p_not_lose": 0.405,
+    "ev": -0.219,
+    "reliability": 1.035,
     "priority": 14,
+    "level": "moyenne"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270102|E0|Brentford|Crystal Palace",
+      "market": "1X",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.84,
+      "p_push": 0.0,
+      "min_odds": 1.23
+     },
+     {
+      "id": "20270102|E3|Northampton|Bristol Rvs",
+      "market": "1X",
+      "team": null,
+      "odds": 1.32,
+      "odds_source": "estimée",
+      "p_win": 0.716,
+      "p_push": 0.0,
+      "min_odds": 1.44
+     },
+     {
+      "id": "20270102|F2|Rodez|Red Star",
+      "market": "1X",
+      "team": null,
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.692,
+      "p_push": 0.0,
+      "min_odds": 1.49
+     }
+    ],
+    "odds": 2.01,
+    "p_win": 0.416,
+    "p_not_lose": 0.416,
+    "ev": -0.247,
+    "reliability": 1.003,
+    "priority": 15,
     "level": "moyenne"
    },
    {
@@ -291334,7 +291309,7 @@
     "p_not_lose": 0.419,
     "ev": -0.24,
     "reliability": 0.994,
-    "priority": 15,
+    "priority": 16,
     "level": "moyenne"
    },
    {
@@ -291369,51 +291344,6 @@
     "p_not_lose": 0.436,
     "ev": -0.202,
     "reliability": 1.034,
-    "priority": 16,
-    "level": "moyenne"
-   },
-   {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270102|F2|Montpellier|Guingamp",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.3,
-      "odds_source": "estimée",
-      "p_win": 0.529,
-      "p_push": 0.269,
-      "min_odds": 1.42
-     },
-     {
-      "id": "20270102|E0|Sunderland|Hull",
-      "market": "X2",
-      "team": null,
-      "odds": 1.23,
-      "odds_source": "estimée",
-      "p_win": 0.768,
-      "p_push": 0.0,
-      "min_odds": 1.34
-     },
-     {
-      "id": "20270102|F2|Rodez|Red Star",
-      "market": "1X",
-      "team": null,
-      "odds": 1.36,
-      "odds_source": "estimée",
-      "p_win": 0.692,
-      "p_push": 0.0,
-      "min_odds": 1.49
-     }
-    ],
-    "odds": 2.17,
-    "p_win": 0.281,
-    "p_not_lose": 0.424,
-    "ev": -0.235,
-    "reliability": 0.979,
     "priority": 17,
     "level": "moyenne"
    },
@@ -291513,63 +291443,8 @@
     "p_win": 0.449,
     "p_not_lose": 0.449,
     "ev": -0.191,
-    "reliability": 0.974,
+    "reliability": 0.983,
     "priority": 19,
-    "level": "moyenne"
-   },
-   {
-    "kind": "dc",
-    "label": "Double chance",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.5,
-    "legs": [
-     {
-      "id": "20270102|I1|Roma|Frosinone",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.13,
-      "odds_source": "estimée",
-      "p_win": 0.698,
-      "p_push": 0.16,
-      "min_odds": 1.24
-     },
-     {
-      "id": "20270102|I1|Torino|Venezia",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.28,
-      "odds_source": "estimée",
-      "p_win": 0.543,
-      "p_push": 0.263,
-      "min_odds": 1.4
-     },
-     {
-      "id": "20270102|SP1|Sociedad|Osasuna",
-      "market": "1X",
-      "team": null,
-      "odds": 1.23,
-      "odds_source": "estimée",
-      "p_win": 0.765,
-      "p_push": 0.0,
-      "min_odds": 1.35
-     },
-     {
-      "id": "20270102|F2|Dunkerque|Boulogne",
-      "market": "1X",
-      "team": null,
-      "odds": 1.24,
-      "odds_source": "estimée",
-      "p_win": 0.761,
-      "p_push": 0.0,
-      "min_odds": 1.35
-     }
-    ],
-    "odds": 2.21,
-    "p_win": 0.221,
-    "p_not_lose": 0.403,
-    "ev": -0.274,
-    "reliability": 1.018,
-    "priority": 20,
     "level": "moyenne"
    },
    {
@@ -291634,8 +291509,63 @@
     "p_not_lose": 0.379,
     "ev": -0.316,
     "reliability": 1.05,
-    "priority": 21,
+    "priority": 20,
     "level": "basse"
+   },
+   {
+    "kind": "dc",
+    "label": "Double chance",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.5,
+    "legs": [
+     {
+      "id": "20270102|I1|Roma|Frosinone",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.13,
+      "odds_source": "estimée",
+      "p_win": 0.698,
+      "p_push": 0.16,
+      "min_odds": 1.24
+     },
+     {
+      "id": "20270102|I1|Torino|Venezia",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.543,
+      "p_push": 0.263,
+      "min_odds": 1.4
+     },
+     {
+      "id": "20270102|SP1|Sociedad|Osasuna",
+      "market": "1X",
+      "team": null,
+      "odds": 1.23,
+      "odds_source": "estimée",
+      "p_win": 0.765,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     },
+     {
+      "id": "20270102|F2|Dunkerque|Boulogne",
+      "market": "1X",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.761,
+      "p_push": 0.0,
+      "min_odds": 1.35
+     }
+    ],
+    "odds": 2.21,
+    "p_win": 0.221,
+    "p_not_lose": 0.403,
+    "ev": -0.274,
+    "reliability": 1.018,
+    "priority": 21,
+    "level": "moyenne"
    },
    {
     "kind": "ligue",
@@ -291689,6 +291619,36 @@
     "stake_pct": 1.0,
     "legs": [
      {
+      "id": "20270102|F2|Montpellier|Guingamp",
+      "market": "dnb1",
+      "team": null,
+      "odds": 1.3,
+      "odds_source": "estimée",
+      "p_win": 0.529,
+      "p_push": 0.269,
+      "min_odds": 1.42
+     },
+     {
+      "id": "20270102|F2|Dunkerque|Boulogne",
+      "market": "h05",
+      "team": null,
+      "odds": 1.13,
+      "odds_source": "estimée",
+      "p_win": 0.833,
+      "p_push": 0.0,
+      "min_odds": 1.24
+     },
+     {
+      "id": "20270102|SC0|Dundee|Dundee United",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.14,
+      "odds_source": "estimée",
+      "p_win": 0.826,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     },
+     {
       "id": "20270102|E3|Northampton|Bristol Rvs",
       "market": "u35",
       "team": null,
@@ -291699,23 +291659,23 @@
       "min_odds": 1.25
      },
      {
-      "id": "20270102|SC0|Hearts|Kilmarnock",
+      "id": "20270102|E3|Gillingham|Exeter",
       "market": "u35",
       "team": null,
-      "odds": 1.79,
+      "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.526,
+      "p_win": 0.819,
       "p_push": 0.0,
-      "min_odds": 1.96
+      "min_odds": 1.26
      }
     ],
-    "odds": 2.06,
-    "p_win": 0.433,
-    "p_not_lose": 0.433,
-    "ev": -0.201,
-    "reliability": 1.052,
+    "odds": 2.21,
+    "p_win": 0.245,
+    "p_not_lose": 0.37,
+    "ev": -0.321,
+    "reliability": 1.042,
     "priority": 23,
-    "level": "moyenne"
+    "level": "basse"
    },
    {
     "kind": "ligue",
@@ -291763,6 +291723,96 @@
     "level": "moyenne"
    },
    {
+    "kind": "favoris",
+    "label": "Ticket favoris",
+    "scope": "Toutes ligues",
+    "stake_pct": 2.0,
+    "legs": [
+     {
+      "id": "20270102|SP1|Espanol|Barcelona",
+      "market": "2",
+      "team": "Barcelona",
+      "odds": 1.36,
+      "odds_source": "estimée",
+      "p_win": 0.695,
+      "p_push": 0.0,
+      "min_odds": 1.48
+     },
+     {
+      "id": "20270102|F1|Toulouse|Angers",
+      "market": "1",
+      "team": "Toulouse",
+      "odds": 1.57,
+      "odds_source": "estimée",
+      "p_win": 0.6,
+      "p_push": 0.0,
+      "min_odds": 1.72
+     }
+    ],
+    "odds": 2.14,
+    "p_win": 0.417,
+    "p_not_lose": 0.417,
+    "ev": -0.204,
+    "reliability": 0.984,
+    "priority": 25,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270102|F2|Dijon|Nantes",
+      "market": "h05",
+      "team": null,
+      "odds": 1.18,
+      "odds_source": "estimée",
+      "p_win": 0.798,
+      "p_push": 0.0,
+      "min_odds": 1.29
+     },
+     {
+      "id": "20270102|E0|Sunderland|Hull",
+      "market": "a05",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.79,
+      "p_push": 0.0,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20270102|SC0|Falkirk|Hibernian",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.19,
+      "odds_source": "estimée",
+      "p_win": 0.79,
+      "p_push": 0.0,
+      "min_odds": 1.3
+     },
+     {
+      "id": "20270102|F2|Grenoble|Sochaux",
+      "market": "u35",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.787,
+      "p_push": 0.0,
+      "min_odds": 1.31
+     }
+    ],
+    "odds": 2.01,
+    "p_win": 0.392,
+    "p_not_lose": 0.392,
+    "ev": -0.293,
+    "reliability": 1.009,
+    "priority": 26,
+    "level": "basse"
+   },
+   {
     "kind": "buts15",
     "label": "Coupon +1,5",
     "scope": "Toutes ligues",
@@ -291804,108 +291854,8 @@
     "p_not_lose": 0.422,
     "ev": -0.229,
     "reliability": 0.946,
-    "priority": 25,
-    "level": "moyenne"
-   },
-   {
-    "kind": "favoris",
-    "label": "Ticket favoris",
-    "scope": "Toutes ligues",
-    "stake_pct": 2.0,
-    "legs": [
-     {
-      "id": "20270102|SP1|Espanol|Barcelona",
-      "market": "2",
-      "team": "Barcelona",
-      "odds": 1.36,
-      "odds_source": "estimée",
-      "p_win": 0.695,
-      "p_push": 0.0,
-      "min_odds": 1.48
-     },
-     {
-      "id": "20270102|F1|Toulouse|Angers",
-      "market": "1",
-      "team": "Toulouse",
-      "odds": 1.57,
-      "odds_source": "estimée",
-      "p_win": 0.6,
-      "p_push": 0.0,
-      "min_odds": 1.72
-     }
-    ],
-    "odds": 2.14,
-    "p_win": 0.417,
-    "p_not_lose": 0.417,
-    "ev": -0.204,
-    "reliability": 0.984,
-    "priority": 26,
-    "level": "moyenne"
-   },
-   {
-    "kind": "autres",
-    "label": "Autres paris",
-    "scope": "Toutes ligues",
-    "stake_pct": 1.0,
-    "legs": [
-     {
-      "id": "20270102|E0|Brentford|Crystal Palace",
-      "market": "dnb1",
-      "team": null,
-      "odds": 1.19,
-      "odds_source": "estimée",
-      "p_win": 0.611,
-      "p_push": 0.227,
-      "min_odds": 1.3
-     },
-     {
-      "id": "20270102|E3|Gillingham|Exeter",
-      "market": "u35",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.819,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     },
-     {
-      "id": "20270102|I1|Roma|Frosinone",
-      "market": "ht05",
-      "team": null,
-      "odds": 1.15,
-      "odds_source": "estimée",
-      "p_win": 0.818,
-      "p_push": 0.0,
-      "min_odds": 1.26
-     },
-     {
-      "id": "20270102|I1|Cagliari|Genoa",
-      "market": "u35",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.813,
-      "p_push": 0.0,
-      "min_odds": 1.27
-     },
-     {
-      "id": "20270102|E0|Brighton|Man United",
-      "market": "1X",
-      "team": null,
-      "odds": 1.16,
-      "odds_source": "estimée",
-      "p_win": 0.813,
-      "p_push": 0.0,
-      "min_odds": 1.27
-     }
-    ],
-    "odds": 2.12,
-    "p_win": 0.271,
-    "p_not_lose": 0.371,
-    "ev": -0.324,
-    "reliability": 0.97,
     "priority": 27,
-    "level": "basse"
+    "level": "moyenne"
    },
    {
     "kind": "autres",
@@ -291938,8 +291888,43 @@
     "p_win": 0.31,
     "p_not_lose": 0.413,
     "ev": -0.198,
-    "reliability": 0.917,
+    "reliability": 0.93,
     "priority": 28,
+    "level": "moyenne"
+   },
+   {
+    "kind": "autres",
+    "label": "Autres paris",
+    "scope": "Toutes ligues",
+    "stake_pct": 1.0,
+    "legs": [
+     {
+      "id": "20270102|E0|Bournemouth|Aston Villa",
+      "market": "u45",
+      "team": null,
+      "odds": 1.14,
+      "odds_source": "estimée",
+      "p_win": 0.827,
+      "p_push": 0.0,
+      "min_odds": 1.25
+     },
+     {
+      "id": "20270102|E0|Arsenal|Ipswich",
+      "market": "u35",
+      "team": null,
+      "odds": 1.79,
+      "odds_source": "estimée",
+      "p_win": 0.528,
+      "p_push": 0.0,
+      "min_odds": 1.95
+     }
+    ],
+    "odds": 2.04,
+    "p_win": 0.437,
+    "p_not_lose": 0.437,
+    "ev": -0.2,
+    "reliability": 0.949,
+    "priority": 29,
     "level": "moyenne"
    },
    {
@@ -291973,62 +291958,7 @@
     "p_win": 0.235,
     "p_not_lose": 0.283,
     "ev": -0.217,
-    "reliability": 1.012,
-    "priority": 29,
-    "level": "basse"
-   },
-   {
-    "kind": "large3",
-    "label": "Ticket large · cote 3 à 5",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20270102|E0|Sunderland|Hull",
-      "market": "o20",
-      "team": null,
-      "odds": 1.46,
-      "odds_source": "estimée",
-      "p_win": 0.461,
-      "p_push": 0.31,
-      "min_odds": 1.54
-     },
-     {
-      "id": "20270102|F2|Grenoble|Sochaux",
-      "market": "o20",
-      "team": null,
-      "odds": 1.85,
-      "odds_source": "estimée",
-      "p_win": 0.429,
-      "p_push": 0.186,
-      "min_odds": 1.96
-     },
-     {
-      "id": "20270102|SP2|Granada|Almeria",
-      "market": "o20",
-      "team": null,
-      "odds": 1.32,
-      "odds_source": "estimée",
-      "p_win": 0.516,
-      "p_push": 0.244,
-      "min_odds": 1.51
-     },
-     {
-      "id": "20270102|SP1|Levante|Valencia",
-      "market": "u35",
-      "team": null,
-      "odds": 1.22,
-      "odds_source": "estimée",
-      "p_win": 0.772,
-      "p_push": 0.0,
-      "min_odds": 1.33
-     }
-    ],
-    "odds": 4.35,
-    "p_win": 0.079,
-    "p_not_lose": 0.278,
-    "ev": -0.273,
-    "reliability": 1.02,
+    "reliability": 1.018,
     "priority": 30,
     "level": "basse"
    },
@@ -292039,52 +291969,87 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20270102|E0|Bournemouth|Aston Villa",
-      "market": "u45",
+      "id": "20270102|F2|Montpellier|Guingamp",
+      "market": "o20",
       "team": null,
-      "odds": 1.14,
+      "odds": 1.47,
       "odds_source": "estimée",
-      "p_win": 0.827,
+      "p_win": 0.522,
+      "p_push": 0.207,
+      "min_odds": 1.56
+     },
+     {
+      "id": "20270102|I1|Cagliari|Genoa",
+      "market": "o20",
+      "team": null,
+      "odds": 1.79,
+      "odds_source": "estimée",
+      "p_win": 0.396,
+      "p_push": 0.272,
+      "min_odds": 1.89
+     },
+     {
+      "id": "20270102|SP2|Granada|Almeria",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.2,
+      "odds_source": "estimée",
+      "p_win": 0.783,
       "p_push": 0.0,
-      "min_odds": 1.25
+      "min_odds": 1.31
+     },
+     {
+      "id": "20270102|SP1|Levante|Valencia",
+      "market": "o20",
+      "team": null,
+      "odds": 1.47,
+      "odds_source": "estimée",
+      "p_win": 0.444,
+      "p_push": 0.284,
+      "min_odds": 1.66
+     }
+    ],
+    "odds": 4.64,
+    "p_win": 0.072,
+    "p_not_lose": 0.278,
+    "ev": -0.272,
+    "reliability": 1.032,
+    "priority": 31,
+    "level": "basse"
+   },
+   {
+    "kind": "large3",
+    "label": "Ticket large · cote 3 à 5",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270102|E0|Brighton|Man United",
+      "market": "o20",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.635,
+      "p_push": 0.236,
+      "min_odds": 1.24
      },
      {
       "id": "20270102|I1|Roma|Frosinone",
-      "market": "wh1",
+      "market": "o45",
       "team": null,
-      "odds": 1.21,
+      "odds": 2.81,
       "odds_source": "estimée",
-      "p_win": 0.78,
+      "p_win": 0.336,
       "p_push": 0.0,
-      "min_odds": 1.32
-     },
-     {
-      "id": "20270102|SP2|Valladolid|Burgos",
-      "market": "o20",
-      "team": null,
-      "odds": 1.55,
-      "odds_source": "estimée",
-      "p_win": 0.472,
-      "p_push": 0.247,
-      "min_odds": 1.64
-     },
-     {
-      "id": "20270102|E3|Northampton|Bristol Rvs",
-      "market": "o20",
-      "team": null,
-      "odds": 2.01,
-      "odds_source": "estimée",
-      "p_win": 0.364,
-      "p_push": 0.248,
-      "min_odds": 2.13
+      "min_odds": 3.07
      }
     ],
-    "odds": 4.3,
-    "p_win": 0.111,
-    "p_not_lose": 0.284,
-    "ev": -0.261,
-    "reliability": 0.992,
-    "priority": 31,
+    "odds": 3.29,
+    "p_win": 0.213,
+    "p_not_lose": 0.293,
+    "ev": -0.202,
+    "reliability": 0.965,
+    "priority": 32,
     "level": "basse"
    },
    {
@@ -292128,8 +292093,8 @@
     "p_win": 0.276,
     "p_not_lose": 0.276,
     "ev": -0.273,
-    "reliability": 0.984,
-    "priority": 32,
+    "reliability": 0.988,
+    "priority": 33,
     "level": "basse"
    },
    {
@@ -292139,62 +292104,62 @@
     "stake_pct": 0.5,
     "legs": [
      {
-      "id": "20270102|F2|Montpellier|Guingamp",
-      "market": "o20",
+      "id": "20270102|E2|Plymouth|Luton",
+      "market": "u45",
       "team": null,
-      "odds": 1.47,
+      "odds": 1.15,
       "odds_source": "estimée",
-      "p_win": 0.522,
-      "p_push": 0.207,
-      "min_odds": 1.56
+      "p_win": 0.824,
+      "p_push": 0.0,
+      "min_odds": 1.25
      },
      {
-      "id": "20270102|F1|Lorient|Auxerre",
+      "id": "20270102|E0|Sunderland|Hull",
       "market": "o20",
       "team": null,
-      "odds": 1.52,
+      "odds": 1.46,
       "odds_source": "estimée",
-      "p_win": 0.468,
-      "p_push": 0.27,
-      "min_odds": 1.61
-     },
-     {
-      "id": "20270102|E0|Nott'm Forest|Fulham",
-      "market": "o20",
-      "team": null,
-      "odds": 1.38,
-      "odds_source": "estimée",
-      "p_win": 0.492,
-      "p_push": 0.301,
-      "min_odds": 1.46
+      "p_win": 0.461,
+      "p_push": 0.31,
+      "min_odds": 1.54
      },
      {
       "id": "20270102|F2|Dijon|Nantes",
-      "market": "h05",
-      "team": null,
-      "odds": 1.18,
-      "odds_source": "estimée",
-      "p_win": 0.798,
-      "p_push": 0.0,
-      "min_odds": 1.29
-     },
-     {
-      "id": "20270102|SC0|Falkirk|Hibernian",
       "market": "sh05",
       "team": null,
-      "odds": 1.19,
+      "odds": 1.23,
       "odds_source": "estimée",
-      "p_win": 0.79,
+      "p_win": 0.766,
       "p_push": 0.0,
-      "min_odds": 1.3
+      "min_odds": 1.34
+     },
+     {
+      "id": "20270102|SP2|Valladolid|Burgos",
+      "market": "o20",
+      "team": null,
+      "odds": 1.55,
+      "odds_source": "estimée",
+      "p_win": 0.472,
+      "p_push": 0.247,
+      "min_odds": 1.64
+     },
+     {
+      "id": "20270102|F2|Clermont|Pau FC",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.24,
+      "odds_source": "estimée",
+      "p_win": 0.76,
+      "p_push": 0.0,
+      "min_odds": 1.36
      }
     ],
-    "odds": 4.33,
-    "p_win": 0.076,
-    "p_not_lose": 0.269,
-    "ev": -0.283,
-    "reliability": 0.976,
-    "priority": 33,
+    "odds": 3.97,
+    "p_win": 0.104,
+    "p_not_lose": 0.266,
+    "ev": -0.299,
+    "reliability": 0.979,
+    "priority": 34,
     "level": "basse"
    },
    {
@@ -292229,77 +292194,7 @@
     "p_not_lose": 0.261,
     "ev": -0.234,
     "reliability": 0.858,
-    "priority": 34,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20270102|E0|Nott'm Forest|Fulham",
-      "market": "1",
-      "team": "Nott'm Forest",
-      "odds": 2.18,
-      "odds_source": "estimée",
-      "p_win": 0.433,
-      "p_push": 0.0,
-      "min_odds": 2.38
-     },
-     {
-      "id": "20270102|SP1|Levante|Valencia",
-      "market": "1",
-      "team": "Levante",
-      "odds": 2.27,
-      "odds_source": "estimée",
-      "p_win": 0.415,
-      "p_push": 0.0,
-      "min_odds": 2.48
-     }
-    ],
-    "odds": 4.95,
-    "p_win": 0.18,
-    "p_not_lose": 0.18,
-    "ev": -0.253,
-    "reliability": 1.023,
     "priority": 35,
-    "level": "basse"
-   },
-   {
-    "kind": "large_dom",
-    "label": "Large favoris à domicile · cote 3 à 8",
-    "scope": "Toutes ligues",
-    "stake_pct": 0.5,
-    "legs": [
-     {
-      "id": "20270102|SP2|Granada|Almeria",
-      "market": "1",
-      "team": "Granada",
-      "odds": 2.29,
-      "odds_source": "estimée",
-      "p_win": 0.412,
-      "p_push": 0.0,
-      "min_odds": 2.5
-     },
-     {
-      "id": "20270102|SP2|Valladolid|Burgos",
-      "market": "1",
-      "team": "Valladolid",
-      "odds": 2.34,
-      "odds_source": "estimée",
-      "p_win": 0.403,
-      "p_push": 0.0,
-      "min_odds": 2.55
-     }
-    ],
-    "odds": 5.36,
-    "p_win": 0.166,
-    "p_not_lose": 0.166,
-    "ev": -0.255,
-    "reliability": 1.035,
-    "priority": 36,
     "level": "basse"
    },
    {
@@ -292319,14 +292214,69 @@
       "min_odds": 3.65
      },
      {
-      "id": "20270102|F2|Dijon|Nantes",
+      "id": "20270102|SP1|Levante|Valencia",
+      "market": "u35",
+      "team": null,
+      "odds": 1.22,
+      "odds_source": "estimée",
+      "p_win": 0.772,
+      "p_push": 0.0,
+      "min_odds": 1.33
+     },
+     {
+      "id": "20270102|E2|Cambridge|Mansfield",
       "market": "sh05",
       "team": null,
-      "odds": 1.23,
+      "odds": 1.24,
       "odds_source": "estimée",
-      "p_win": 0.766,
+      "p_win": 0.763,
       "p_push": 0.0,
-      "min_odds": 1.34
+      "min_odds": 1.35
+     }
+    ],
+    "odds": 5.07,
+    "p_win": 0.166,
+    "p_not_lose": 0.166,
+    "ev": -0.293,
+    "reliability": 0.99,
+    "priority": 36,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270102|F1|Lorient|Auxerre",
+      "market": "o20",
+      "team": null,
+      "odds": 1.52,
+      "odds_source": "estimée",
+      "p_win": 0.468,
+      "p_push": 0.27,
+      "min_odds": 1.61
+     },
+     {
+      "id": "20270102|E0|Nott'm Forest|Fulham",
+      "market": "h05",
+      "team": null,
+      "odds": 1.17,
+      "odds_source": "estimée",
+      "p_win": 0.806,
+      "p_push": 0.0,
+      "min_odds": 1.28
+     },
+     {
+      "id": "20270102|SP2|Granada|Almeria",
+      "market": "h05",
+      "team": null,
+      "odds": 1.22,
+      "odds_source": "estimée",
+      "p_win": 0.774,
+      "p_push": 0.0,
+      "min_odds": 1.33
      },
      {
       "id": "20270102|SP2|Valladolid|Burgos",
@@ -292337,14 +292287,114 @@
       "p_win": 0.76,
       "p_push": 0.0,
       "min_odds": 1.36
+     },
+     {
+      "id": "20270102|E3|Northampton|Bristol Rvs",
+      "market": "o20",
+      "team": null,
+      "odds": 2.01,
+      "odds_source": "estimée",
+      "p_win": 0.364,
+      "p_push": 0.248,
+      "min_odds": 2.13
+     },
+     {
+      "id": "20270102|E3|Gillingham|Exeter",
+      "market": "sh05",
+      "team": null,
+      "odds": 1.33,
+      "odds_source": "estimée",
+      "p_win": 0.708,
+      "p_push": 0.0,
+      "min_odds": 1.45
      }
     ],
-    "odds": 5.11,
-    "p_win": 0.164,
-    "p_not_lose": 0.164,
-    "ev": -0.296,
-    "reliability": 0.99,
+    "odds": 7.19,
+    "p_win": 0.057,
+    "p_not_lose": 0.152,
+    "ev": -0.362,
+    "reliability": 0.999,
     "priority": 37,
+    "level": "basse"
+   },
+   {
+    "kind": "large_dom",
+    "label": "Large favoris à domicile · cote 3 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270102|SP1|Levante|Valencia",
+      "market": "1",
+      "team": "Levante",
+      "odds": 2.27,
+      "odds_source": "estimée",
+      "p_win": 0.415,
+      "p_push": 0.0,
+      "min_odds": 2.48
+     },
+     {
+      "id": "20270102|I1|Cagliari|Genoa",
+      "market": "1",
+      "team": "Cagliari",
+      "odds": 2.6,
+      "odds_source": "estimée",
+      "p_win": 0.363,
+      "p_push": 0.0,
+      "min_odds": 2.84
+     }
+    ],
+    "odds": 5.9,
+    "p_win": 0.151,
+    "p_not_lose": 0.151,
+    "ev": -0.259,
+    "reliability": 1.046,
+    "priority": 38,
+    "level": "basse"
+   },
+   {
+    "kind": "large5",
+    "label": "Ticket large · cote 5 à 8",
+    "scope": "Toutes ligues",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20270102|F2|Montpellier|Guingamp",
+      "market": "h05",
+      "team": null,
+      "odds": 1.12,
+      "odds_source": "estimée",
+      "p_win": 0.842,
+      "p_push": 0.0,
+      "min_odds": 1.22
+     },
+     {
+      "id": "20270102|F1|Troyes|Rennes",
+      "market": "o45",
+      "team": null,
+      "odds": 4.93,
+      "odds_source": "estimée",
+      "p_win": 0.191,
+      "p_push": 0.0,
+      "min_odds": 5.38
+     },
+     {
+      "id": "20270102|I1|Cagliari|Genoa",
+      "market": "u35",
+      "team": null,
+      "odds": 1.16,
+      "odds_source": "estimée",
+      "p_win": 0.813,
+      "p_push": 0.0,
+      "min_odds": 1.27
+     }
+    ],
+    "odds": 6.41,
+    "p_win": 0.131,
+    "p_not_lose": 0.131,
+    "ev": -0.304,
+    "reliability": 0.946,
+    "priority": 39,
     "level": "basse"
    },
    {
@@ -292449,7 +292499,7 @@
     "p_not_lose": 0.165,
     "ev": -0.497,
     "reliability": 1.096,
-    "priority": 38,
+    "priority": 40,
     "level": "basse"
    },
    {
@@ -292523,8 +292573,8 @@
     "p_win": 0.055,
     "p_not_lose": 0.055,
     "ev": -0.336,
-    "reliability": 0.984,
-    "priority": 39,
+    "reliability": 0.999,
+    "priority": 41,
     "level": "basse"
    },
    {
@@ -292608,8 +292658,8 @@
     "p_win": 0.04,
     "p_not_lose": 0.04,
     "ev": -0.357,
-    "reliability": 0.984,
-    "priority": 40,
+    "reliability": 0.996,
+    "priority": 42,
     "level": "basse"
    },
    {
@@ -292713,8 +292763,8 @@
     "p_win": 0.01,
     "p_not_lose": 0.01,
     "ev": -0.432,
-    "reliability": 0.998,
-    "priority": 41,
+    "reliability": 1.007,
+    "priority": 43,
     "level": "basse"
    },
    {
@@ -292808,8 +292858,8 @@
     "p_win": 0.001,
     "p_not_lose": 0.001,
     "ev": -0.48,
-    "reliability": 0.979,
-    "priority": 42,
+    "reliability": 0.995,
+    "priority": 44,
     "level": "basse"
    }
   ],
