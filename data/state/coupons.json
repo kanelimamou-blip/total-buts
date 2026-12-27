@@ -279907,7 +279907,10 @@
       "odds_source": "estimée",
       "p_win": 0.613,
       "p_push": 0.202,
-      "min_odds": 1.34
+      "min_odds": 1.34,
+      "goals": 4,
+      "score": "2-2",
+      "result": "won"
      },
      {
       "id": "20261227|B1|Gent|Antwerp",
@@ -279952,7 +279955,10 @@
       "odds_source": "estimée",
       "p_win": 0.814,
       "p_push": 0.0,
-      "min_odds": 1.27
+      "min_odds": 1.27,
+      "goals": 4,
+      "score": "2-2",
+      "result": "won"
      },
      {
       "id": "20261227|I2|Catanzaro|Empoli",
@@ -280032,7 +280038,10 @@
       "odds_source": "estimée",
       "p_win": 0.521,
       "p_push": 0.237,
-      "min_odds": 1.51
+      "min_odds": 1.51,
+      "goals": 4,
+      "score": "2-2",
+      "result": "push"
      },
      {
       "id": "20261227|I2|Modena|Palermo",
@@ -280648,7 +280657,10 @@
       "odds_source": "estimée",
       "p_win": 0.814,
       "p_push": 0.0,
-      "min_odds": 1.27
+      "min_odds": 1.27,
+      "goals": 4,
+      "score": "2-2",
+      "result": "won"
      },
      {
       "id": "20261227|SC0|Hearts|Hibernian",
@@ -280853,6 +280865,45 @@
     "level": "moyenne"
    },
    {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "2 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261227|I2|Arezzo|Vicenza",
+      "market": "u35",
+      "team": null,
+      "odds": 1.45,
+      "odds_source": "estimée",
+      "p_win": 0.641,
+      "p_push": 0.0,
+      "min_odds": 1.61,
+      "live_minute": 45,
+      "live_score": "1-1"
+     },
+     {
+      "id": "20261227|I2|Catanzaro|Empoli",
+      "market": "h05",
+      "team": "Catanzaro",
+      "odds": 1.48,
+      "odds_source": "estimée",
+      "p_win": 0.627,
+      "p_push": 0.0,
+      "min_odds": 1.64,
+      "live_minute": 45,
+      "live_score": "0-0"
+     }
+    ],
+    "odds": 2.15,
+    "p_win": 0.402,
+    "p_not_lose": 0.402,
+    "ev": -0.23,
+    "reliability": 1.0,
+    "priority": 23,
+    "level": "moyenne"
+   },
+   {
     "kind": "periode_long",
     "label": "Combiné longue durée",
     "scope": "1 semaine · cote 3",
@@ -280905,7 +280956,7 @@
     "ev": -0.249,
     "reliability": 0.984,
     "target": 3.0,
-    "priority": 23,
+    "priority": 24,
     "level": "basse"
    },
    {
@@ -280950,7 +281001,7 @@
     "p_not_lose": 0.35,
     "ev": -0.258,
     "reliability": 1.114,
-    "priority": 24,
+    "priority": 25,
     "level": "basse"
    },
    {
@@ -281016,7 +281067,58 @@
     "ev": -0.275,
     "reliability": 1.015,
     "target": 5.0,
-    "priority": 25,
+    "priority": 26,
+    "level": "basse"
+   },
+   {
+    "kind": "live_combi",
+    "label": "Coupon live",
+    "scope": "3 matchs en cours",
+    "stake_pct": 0.5,
+    "legs": [
+     {
+      "id": "20261227|I2|Virtus Entella|Benevento",
+      "market": "o15",
+      "team": null,
+      "odds": 1.28,
+      "odds_source": "estimée",
+      "p_win": 0.724,
+      "p_push": 0.0,
+      "min_odds": 1.42,
+      "live_minute": 45,
+      "live_score": "1-0"
+     },
+     {
+      "id": "20261227|E0|Coventry|Chelsea",
+      "market": "a15",
+      "team": "Chelsea",
+      "odds": 1.41,
+      "odds_source": "estimée",
+      "p_win": 0.657,
+      "p_push": 0.0,
+      "min_odds": 1.57,
+      "live_minute": 45,
+      "live_score": "0-1"
+     },
+     {
+      "id": "20261227|I2|Sudtirol|Carrarese",
+      "market": "u35",
+      "team": null,
+      "odds": 1.44,
+      "odds_source": "estimée",
+      "p_win": 0.644,
+      "p_push": 0.0,
+      "min_odds": 1.6,
+      "live_minute": 45,
+      "live_score": "0-2"
+     }
+    ],
+    "odds": 2.6,
+    "p_win": 0.306,
+    "p_not_lose": 0.306,
+    "ev": -0.302,
+    "reliability": 1.0,
+    "priority": 27,
     "level": "basse"
    },
    {
@@ -281082,7 +281184,7 @@
     "ev": -0.272,
     "reliability": 0.973,
     "target": 5.0,
-    "priority": 26,
+    "priority": 28,
     "level": "basse"
    },
    {
@@ -281127,7 +281229,7 @@
     "p_not_lose": 0.346,
     "ev": -0.287,
     "reliability": 1.087,
-    "priority": 27,
+    "priority": 29,
     "level": "basse"
    },
    {
@@ -281192,7 +281294,7 @@
     "p_not_lose": 0.318,
     "ev": -0.341,
     "reliability": 1.106,
-    "priority": 28,
+    "priority": 30,
     "level": "basse"
    },
    {
@@ -281257,7 +281359,7 @@
     "p_not_lose": 0.332,
     "ev": -0.335,
     "reliability": 1.052,
-    "priority": 29,
+    "priority": 31,
     "level": "basse"
    },
    {
@@ -281322,7 +281424,7 @@
     "p_not_lose": 0.324,
     "ev": -0.337,
     "reliability": 1.05,
-    "priority": 30,
+    "priority": 32,
     "level": "basse"
    },
    {
@@ -281388,7 +281490,7 @@
     "ev": -0.278,
     "reliability": 0.999,
     "target": 5.0,
-    "priority": 31,
+    "priority": 33,
     "level": "basse"
    },
    {
@@ -281474,7 +281576,7 @@
     "ev": -0.333,
     "reliability": 1.028,
     "target": 10.0,
-    "priority": 32,
+    "priority": 34,
     "level": "basse"
    },
    {
@@ -281570,7 +281672,7 @@
     "ev": -0.356,
     "reliability": 1.042,
     "target": 10.0,
-    "priority": 33,
+    "priority": 35,
     "level": "basse"
    },
    {
@@ -281666,7 +281768,7 @@
     "ev": -0.353,
     "reliability": 1.006,
     "target": 10.0,
-    "priority": 34,
+    "priority": 36,
     "level": "basse"
    },
    {
@@ -281762,7 +281864,7 @@
     "ev": -0.346,
     "reliability": 0.978,
     "target": 20.0,
-    "priority": 35,
+    "priority": 37,
     "level": "basse"
    },
    {
@@ -281878,7 +281980,7 @@
     "ev": -0.42,
     "reliability": 1.011,
     "target": 20.0,
-    "priority": 36,
+    "priority": 38,
     "level": "basse"
    },
    {
@@ -281994,7 +282096,7 @@
     "ev": -0.42,
     "reliability": 0.994,
     "target": 20.0,
-    "priority": 37,
+    "priority": 39,
     "level": "basse"
    },
    {
@@ -282130,7 +282232,7 @@
     "ev": -0.451,
     "reliability": 0.992,
     "target": 50.0,
-    "priority": 38,
+    "priority": 40,
     "level": "basse"
    },
    {
@@ -282256,7 +282358,7 @@
     "ev": -0.4,
     "reliability": 0.995,
     "target": 50.0,
-    "priority": 39,
+    "priority": 41,
     "level": "basse"
    },
    {
@@ -282402,7 +282504,7 @@
     "ev": -0.465,
     "reliability": 1.023,
     "target": 50.0,
-    "priority": 40,
+    "priority": 42,
     "level": "basse"
    },
    {
@@ -282568,7 +282670,7 @@
     "ev": -0.495,
     "reliability": 1.018,
     "target": 100.0,
-    "priority": 41,
+    "priority": 43,
     "level": "basse"
    },
    {
@@ -282734,7 +282836,7 @@
     "ev": -0.495,
     "reliability": 1.006,
     "target": 100.0,
-    "priority": 42,
+    "priority": 44,
     "level": "basse"
    },
    {
@@ -282890,7 +282992,7 @@
     "ev": -0.449,
     "reliability": 0.996,
     "target": 100.0,
-    "priority": 43,
+    "priority": 45,
     "level": "basse"
    },
    {
@@ -282917,7 +283019,9 @@
       "odds_source": "estimée",
       "p_win": 0.843,
       "p_push": 0.0,
-      "min_odds": 1.22
+      "min_odds": 1.22,
+      "goals": 4,
+      "score": "2-2"
      },
      {
       "id": "20261227|SC0|Hearts|Hibernian",
@@ -282989,7 +283093,7 @@
     "p_not_lose": 0.206,
     "ev": -0.453,
     "reliability": 1.076,
-    "priority": 44,
+    "priority": 46,
     "level": "basse"
    },
    {
@@ -283046,7 +283150,10 @@
       "odds_source": "marché",
       "p_win": 0.519,
       "p_push": 0.0,
-      "min_odds": 1.98
+      "min_odds": 1.98,
+      "goals": 4,
+      "score": "2-2",
+      "result": "lost"
      },
      {
       "id": "20261227|I2|Virtus Entella|Benevento",
@@ -283064,7 +283171,7 @@
     "p_not_lose": 0.072,
     "ev": -0.348,
     "reliability": 1.063,
-    "priority": 45,
+    "priority": 47,
     "level": "basse"
    },
    {
@@ -283121,7 +283228,10 @@
       "odds_source": "marché",
       "p_win": 0.519,
       "p_push": 0.0,
-      "min_odds": 1.98
+      "min_odds": 1.98,
+      "goals": 4,
+      "score": "2-2",
+      "result": "lost"
      },
      {
       "id": "20261227|I2|Virtus Entella|Benevento",
@@ -283159,7 +283269,7 @@
     "p_not_lose": 0.021,
     "ev": -0.428,
     "reliability": 1.069,
-    "priority": 46,
+    "priority": 48,
     "level": "basse"
    },
    {
@@ -283216,7 +283326,10 @@
       "odds_source": "marché",
       "p_win": 0.519,
       "p_push": 0.0,
-      "min_odds": 1.98
+      "min_odds": 1.98,
+      "goals": 4,
+      "score": "2-2",
+      "result": "lost"
      },
      {
       "id": "20261227|I2|Virtus Entella|Benevento",
@@ -283274,7 +283387,7 @@
     "p_not_lose": 0.009,
     "ev": -0.48,
     "reliability": 1.075,
-    "priority": 47,
+    "priority": 49,
     "level": "basse"
    },
    {
@@ -283331,7 +283444,10 @@
       "odds_source": "marché",
       "p_win": 0.519,
       "p_push": 0.0,
-      "min_odds": 1.98
+      "min_odds": 1.98,
+      "goals": 4,
+      "score": "2-2",
+      "result": "lost"
      },
      {
       "id": "20261227|B1|Mechelen|Waregem",
@@ -283425,7 +283541,7 @@
     "p_not_lose": 0.0,
     "ev": -0.644,
     "reliability": 1.073,
-    "priority": 48,
+    "priority": 50,
     "level": "basse"
    }
   ],
@@ -283436,7 +283552,7 @@
  },
  "2026-12-28": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -283513,7 +283629,7 @@
  },
  "2026-12-29": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "buts20",
@@ -285560,7 +285676,7 @@
  },
  "2026-12-30": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -288907,7 +289023,7 @@
  },
  "2027-01-01": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -293102,7 +293218,7 @@
  },
  "2027-01-02": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "mix",
@@ -295339,7 +295455,7 @@
  },
  "2027-01-03": {
   "frozen": false,
-  "created": "2026-12-27T13:54+00:00",
+  "created": "2026-12-27T14:51+00:00",
   "coupons": [
    {
     "kind": "mix",
